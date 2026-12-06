@@ -36,6 +36,13 @@ test('Storage errors retain in-memory work and expose a recoverable save failure
 test('A stale tab cannot overwrite another tab’s books',()=>{
   const disk=storage(),s=new StudioStore(disk);s.persist();const original=disk.values.get(STORAGE_KEY);s.stale=true;assert.throws(()=>s.commit(()=>s.book.title='Stale'),/otherTab/);assert.equal(disk.values.get(STORAGE_KEY),original);assert.equal(s.book.title,'My first ABC');
 });
+test('A second tab cannot overwrite books before its storage notification arrives',()=>{
+  const disk=storage(),first=new StudioStore(disk);first.persist();const second=new StudioStore(disk);
+  first.commit(()=>first.book.title='Newer book');const saved=disk.values.get(STORAGE_KEY);
+  second.commit(()=>second.book.title='Older tab edit');
+  assert.equal(disk.values.get(STORAGE_KEY),saved);assert.equal(second.stale,true);assert.equal(second.error,'otherTab');
+  assert.equal(second.book.title,'Older tab edit');
+});
 test('Book and page duplication keep independent content and fresh identifiers',()=>{
   const original=makeBook(),copy=cloneBook(original);assert.notEqual(copy.id,original.id);assert.notEqual(copy.pages[0].id,original.pages[0].id);assert.notEqual(copy.pages[0].blocks[0].id,original.pages[0].blocks[0].id);copy.pages[0].blocks[1].wordIds.pop();assert.equal(original.pages[0].blocks[1].wordIds.length,4);
 });

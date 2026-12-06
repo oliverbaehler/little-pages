@@ -1,0 +1,537 @@
+{
+  "version": 1,
+  "id": "007-places-travel-accessibility",
+  "source": {
+    "name": "Little Pages curated places, travel, and accessibility",
+    "license": "Apache-2.0",
+    "attribution": "Original authored five-language vocabulary using existing Unicode emoji cues. Travel, community places, assistance animals, and household objects retain their distinct meanings.",
+    "references": [
+      "https://www.dictionnaire-academie.fr/article/A9S3402",
+      "https://www.treccani.it/vocabolario/ricerca/FILOBUS/",
+      "https://www.duden.de/rechtschreibung/Puempel",
+      "https://www.treccani.it/vocabolario/sturalavandini/"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "noun.guide-dog",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦮",
+      "translations": {
+        "en": "guide dog",
+        "de": "Blindenhund",
+        "it": "cane guida",
+        "fr": "chien guide",
+        "es": "perro guía"
+      }
+    },
+    {
+      "id": "noun.assistance-dog",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐕‍🦺",
+      "translations": {
+        "en": "assistance dog",
+        "de": "Assistenzhund",
+        "it": "cane da assistenza",
+        "fr": "chien d’assistance",
+        "es": "perro de asistencia"
+      }
+    },
+    {
+      "id": "noun.pickup-truck",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛻",
+      "translations": {
+        "en": "pickup truck",
+        "de": "Pick-up",
+        "it": "pick-up",
+        "fr": "pick-up",
+        "es": "camioneta"
+      }
+    },
+    {
+      "id": "noun.trolleybus",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🚎",
+      "translations": {
+        "en": "trolleybus",
+        "de": "Oberleitungsbus",
+        "it": "filobus",
+        "fr": "trolleybus",
+        "es": "trolebús"
+      }
+    },
+    {
+      "id": "noun.monorail",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🚝",
+      "translations": {
+        "en": "monorail",
+        "de": "Einschienenbahn",
+        "it": "monorotaia",
+        "fr": "monorail",
+        "es": "monorraíl"
+      }
+    },
+    {
+      "id": "noun.high-speed-train",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🚄",
+      "translations": {
+        "en": "high-speed train",
+        "de": "Hochgeschwindigkeitszug",
+        "it": "treno ad alta velocità",
+        "fr": "train à grande vitesse",
+        "es": "tren de alta velocidad"
+      }
+    },
+    {
+      "id": "noun.mountain-railway",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🚞",
+      "translations": {
+        "en": "mountain railway",
+        "de": "Bergbahn",
+        "it": "ferrovia di montagna",
+        "fr": "chemin de fer de montagne",
+        "es": "ferrocarril de montaña"
+      }
+    },
+    {
+      "id": "noun.motorboat",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛥️",
+      "translations": {
+        "en": "motorboat",
+        "de": "Motorboot",
+        "it": "barca a motore",
+        "fr": "bateau à moteur",
+        "es": "lancha motora"
+      }
+    },
+    {
+      "id": "noun.motor-scooter",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛵",
+      "translations": {
+        "en": "motor scooter",
+        "de": "Motorroller",
+        "it": "scooter",
+        "fr": "scooter",
+        "es": "motoneta"
+      }
+    },
+    {
+      "id": "noun.flying-saucer",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛸",
+      "translations": {
+        "en": "flying saucer",
+        "de": "fliegende Untertasse",
+        "it": "disco volante",
+        "fr": "soucoupe volante",
+        "es": "platillo volante"
+      }
+    },
+    {
+      "id": "noun.motorway",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛣️",
+      "translations": {
+        "en": "motorway",
+        "de": "Autobahn",
+        "it": "autostrada",
+        "fr": "autoroute",
+        "es": "autopista"
+      }
+    },
+    {
+      "id": "noun.luggage",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🧳",
+      "translations": {
+        "en": "luggage",
+        "de": "Gepäck",
+        "it": "bagaglio",
+        "fr": "bagages",
+        "es": "equipaje"
+      }
+    },
+    {
+      "id": "noun.bank",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🏦",
+      "translations": {
+        "en": "bank",
+        "de": "Bank",
+        "it": "banca",
+        "fr": "banque",
+        "es": "banco"
+      }
+    },
+    {
+      "id": "noun.department-store",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🏬",
+      "translations": {
+        "en": "department store",
+        "de": "Kaufhaus",
+        "it": "grande magazzino",
+        "fr": "grand magasin",
+        "es": "grandes almacenes"
+      }
+    },
+    {
+      "id": "noun.convenience-store",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🏪",
+      "translations": {
+        "en": "convenience store",
+        "de": "Minimarkt",
+        "it": "minimarket",
+        "fr": "supérette",
+        "es": "tienda de conveniencia"
+      }
+    },
+    {
+      "id": "noun.factory",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🏭",
+      "translations": {
+        "en": "factory",
+        "de": "Fabrik",
+        "it": "fabbrica",
+        "fr": "usine",
+        "es": "fábrica"
+      }
+    },
+    {
+      "id": "noun.office",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🏢",
+      "translations": {
+        "en": "office",
+        "de": "Büro",
+        "it": "ufficio",
+        "fr": "bureau",
+        "es": "oficina"
+      }
+    },
+    {
+      "id": "noun.city",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🏙️",
+      "translations": {
+        "en": "city",
+        "de": "Stadt",
+        "it": "città",
+        "fr": "ville",
+        "es": "ciudad"
+      }
+    },
+    {
+      "id": "noun.village",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🏘️",
+      "translations": {
+        "en": "village",
+        "de": "Dorf",
+        "it": "villaggio",
+        "fr": "village",
+        "es": "pueblo"
+      }
+    },
+    {
+      "id": "noun.church",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "⛪",
+      "translations": {
+        "en": "church",
+        "de": "Kirche",
+        "it": "chiesa",
+        "fr": "église",
+        "es": "iglesia"
+      }
+    },
+    {
+      "id": "noun.mosque",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🕌",
+      "translations": {
+        "en": "mosque",
+        "de": "Moschee",
+        "it": "moschea",
+        "fr": "mosquée",
+        "es": "mezquita"
+      }
+    },
+    {
+      "id": "noun.synagogue",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🕍",
+      "translations": {
+        "en": "synagogue",
+        "de": "Synagoge",
+        "it": "sinagoga",
+        "fr": "synagogue",
+        "es": "sinagoga"
+      }
+    },
+    {
+      "id": "noun.hindu-temple",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛕",
+      "translations": {
+        "en": "Hindu temple",
+        "de": "Hindutempel",
+        "it": "tempio induista",
+        "fr": "temple hindou",
+        "es": "templo hindú"
+      }
+    },
+    {
+      "id": "noun.campsite",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🏕️",
+      "translations": {
+        "en": "campsite",
+        "de": "Campingplatz",
+        "it": "campeggio",
+        "fr": "terrain de camping",
+        "es": "zona de acampada"
+      }
+    },
+    {
+      "id": "noun.construction-site",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🏗️",
+      "translations": {
+        "en": "construction site",
+        "de": "Baustelle",
+        "it": "cantiere",
+        "fr": "chantier",
+        "es": "obra en construcción"
+      }
+    },
+    {
+      "id": "noun.parking-lot",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🅿️",
+      "translations": {
+        "en": "parking lot",
+        "de": "Parkplatz",
+        "it": "parcheggio",
+        "fr": "parking",
+        "es": "aparcamiento"
+      }
+    },
+    {
+      "id": "noun.petrol-station",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "⛽",
+      "translations": {
+        "en": "petrol station",
+        "de": "Tankstelle",
+        "it": "distributore di benzina",
+        "fr": "station-service",
+        "es": "gasolinera"
+      }
+    },
+    {
+      "id": "noun.bus-stop",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🚏",
+      "translations": {
+        "en": "bus stop",
+        "de": "Bushaltestelle",
+        "it": "fermata dell’autobus",
+        "fr": "arrêt de bus",
+        "es": "parada de autobús"
+      }
+    },
+    {
+      "id": "noun.circus",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🎪",
+      "translations": {
+        "en": "circus",
+        "de": "Zirkus",
+        "it": "circo",
+        "fr": "cirque",
+        "es": "circo"
+      }
+    },
+    {
+      "id": "noun.cinema",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🎦",
+      "translations": {
+        "en": "cinema",
+        "de": "Kino",
+        "it": "cinema",
+        "fr": "cinéma",
+        "es": "cine"
+      }
+    },
+    {
+      "id": "noun.theater",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🎭",
+      "translations": {
+        "en": "theater",
+        "de": "Theater",
+        "it": "teatro",
+        "fr": "théâtre",
+        "es": "teatro"
+      }
+    },
+    {
+      "id": "noun.roller-coaster",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🎢",
+      "translations": {
+        "en": "roller coaster",
+        "de": "Achterbahn",
+        "it": "montagne russe",
+        "fr": "montagnes russes",
+        "es": "montaña rusa"
+      }
+    },
+    {
+      "id": "noun.elevator",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🛗",
+      "translations": {
+        "en": "elevator",
+        "de": "Aufzug",
+        "it": "ascensore",
+        "fr": "ascenseur",
+        "es": "ascensor"
+      }
+    },
+    {
+      "id": "noun.playground-slide",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🛝",
+      "translations": {
+        "en": "playground slide",
+        "de": "Rutsche",
+        "it": "scivolo",
+        "fr": "toboggan",
+        "es": "tobogán"
+      }
+    },
+    {
+      "id": "noun.road-barrier",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🚧",
+      "translations": {
+        "en": "road barrier",
+        "de": "Straßenabsperrung",
+        "it": "barriera stradale",
+        "fr": "barrière routière",
+        "es": "barrera vial"
+      }
+    },
+    {
+      "id": "noun.ring",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "💍",
+      "translations": {
+        "en": "ring",
+        "de": "Ring",
+        "it": "anello",
+        "fr": "bague",
+        "es": "anillo"
+      }
+    },
+    {
+      "id": "noun.bead-necklace",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "📿",
+      "translations": {
+        "en": "bead necklace",
+        "de": "Perlenkette",
+        "it": "collana di perline",
+        "fr": "collier de perles",
+        "es": "collar de cuentas"
+      }
+    },
+    {
+      "id": "noun.plunger",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🪠",
+      "translations": {
+        "en": "plunger",
+        "de": "Pümpel",
+        "it": "sturalavandini a ventosa",
+        "fr": "ventouse de débouchage",
+        "es": "desatascador de ventosa"
+      }
+    },
+    {
+      "id": "noun.toilet-paper",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🧻",
+      "translations": {
+        "en": "toilet paper",
+        "de": "Toilettenpapier",
+        "it": "carta igienica",
+        "fr": "papier toilette",
+        "es": "papel higiénico"
+      }
+    },
+    {
+      "id": "noun.fireworks",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🎆",
+      "translations": {
+        "en": "fireworks",
+        "de": "Feuerwerk",
+        "it": "fuochi d’artificio",
+        "fr": "feu d’artifice",
+        "es": "fuegos artificiales"
+      }
+    }
+  ]
+}

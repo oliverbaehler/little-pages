@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "id": "019-more-woodland-and-world-mammals",
+  "source": {
+    "name": "Little Pages more woodland, mountain, and world mammals",
+    "license": "Apache-2.0",
+    "attribution": "Original five-language animal labels with original SVG teaching illustrations in dist/animal-art.js. References support name and representative visible-feature review; third-party definitions and pictures are not copied. Illustrations are simplified examples, with representative adult or male plumage where appropriate. Emoji are fallback category cues.",
+    "references": [
+      "https://www.wildlifetrusts.org/wildlife-explorer/mammals",
+      "https://www.fundeu.es/consulta/walabi/",
+      "https://diccet.com/2020/10/14/wombat/"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "noun.edible-dormouse",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐭",
+      "translations": {
+        "en": "edible dormouse",
+        "de": "Siebenschläfer",
+        "it": "ghiro",
+        "fr": "loir gris",
+        "es": "lirón gris"
+      }
+    },
+    {
+      "id": "noun.hazel-dormouse",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐭",
+      "translations": {
+        "en": "hazel dormouse",
+        "de": "Haselmaus",
+        "it": "moscardino",
+        "fr": "muscardin",
+        "es": "lirón avellano"
+      }
+    },
+    {
+      "id": "noun.chamois",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐐",
+      "translations": {
+        "en": "chamois",
+        "de": "Gämse",
+        "it": "camoscio",
+        "fr": "chamois",
+        "es": "rebeco"
+      }
+    },
+    {
+      "id": "noun.ibex",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐐",
+      "translations": {
+        "en": "ibex",
+        "de": "Steinbock",
+        "it": "stambecco",
+        "fr": "bouquetin",
+        "es": "íbice"
+      }
+    },
+    {
+      "id": "noun.marmot",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐹",
+      "translations": {
+        "en": "marmot",
+        "de": "Murmeltier",
+        "it": "marmotta",
+        "fr": "marmotte",
+        "es": "marmota"
+      }
+    },
+    {
+      "id": "noun.wildcat",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐈",
+      "translations": {
+        "en": "wildcat",
+        "de": "Wildkatze",
+        "it": "gatto selvatico",
+        "fr": "chat sauvage",
+        "es": "gato montés"
+      }
+    },
+    {
+      "id": "noun.polecat",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦦",
+      "translations": {
+        "en": "polecat",
+        "de": "Iltis",
+        "it": "puzzola",
+        "fr": "putois",
+        "es": "turón"
+      }
+    },
+    {
+      "id": "noun.mink",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦦",
+      "translations": {
+        "en": "mink",
+        "de": "Nerz",
+        "it": "visone",
+        "fr": "vison",
+        "es": "visón"
+      }
+    },
+    {
+      "id": "noun.muskrat",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐀",
+      "translations": {
+        "en": "muskrat",
+        "de": "Bisamratte",
+        "it": "topo muschiato",
+        "fr": "rat musqué",
+        "es": "rata almizclera"
+      }
+    },
+    {
+      "id": "noun.coypu",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐀",
+      "translations": {
+        "en": "coypu",
+        "de": "Nutria",
+        "it": "nutria",
+        "fr": "ragondin",
+        "es": "coipú"
+      }
+    },
+    {
+      "id": "noun.capybara",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐾",
+      "translations": {
+        "en": "capybara",
+        "de": "Wasserschwein",
+        "it": "capibara",
+        "fr": "capybara",
+        "es": "capibara"
+      }
+    },
+    {
+      "id": "noun.tapir",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐾",
+      "translations": {
+        "en": "tapir",
+        "de": "Tapir",
+        "it": "tapiro",
+        "fr": "tapir",
+        "es": "tapir"
+      }
+    },
+    {
+      "id": "noun.anteater",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐾",
+      "translations": {
+        "en": "anteater",
+        "de": "Ameisenbär",
+        "it": "formichiere",
+        "fr": "fourmilier",
+        "es": "oso hormiguero"
+      }
+    },
+    {
+      "id": "noun.wombat",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐾",
+      "translations": {
+        "en": "wombat",
+        "de": "Wombat",
+        "it": "vombato",
+        "fr": "wombat",
+        "es": "uómbat"
+      }
+    },
+    {
+      "id": "noun.wallaby",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦘",
+      "translations": {
+        "en": "wallaby",
+        "de": "Wallaby",
+        "it": "wallaby",
+        "fr": "wallaby",
+        "es": "ualabí"
+      }
+    },
+    {
+      "id": "noun.platypus",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦦",
+      "translations": {
+        "en": "platypus",
+        "de": "Schnabeltier",
+        "it": "ornitorinco",
+        "fr": "ornithorynque",
+        "es": "ornitorrinco"
+      }
+    }
+  ]
+}

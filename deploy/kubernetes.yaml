@@ -1,0 +1,108 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: little-pages
+data:
+  HOST: "0.0.0.0"
+  PORT: "4173"
+  PGPOOL_MAX: "5"
+  COOKIE_SECURE: "true"
+  PUBLIC_ORIGIN: "https://little-pages.example.invalid"
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: little-pages-migrate-v1
+spec:
+  backoffLimit: 3
+  template:
+    spec:
+      restartPolicy: OnFailure
+      containers:
+        - name: migrate
+          image: little-pages:local
+          imagePullPolicy: IfNotPresent
+          command: ["node", "scripts/db.mjs", "setup", "--no-snapshot"]
+          envFrom:
+            - configMapRef:
+                name: little-pages
+            - secretRef:
+                name: little-pages-database
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              memory: 512Mi
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: little-pages
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: little-pages
+  template:
+    metadata:
+      labels:
+        app: little-pages
+    spec:
+      terminationGracePeriodSeconds: 20
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1000
+        runAsGroup: 1000
+      containers:
+        - name: app
+          image: little-pages:local
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 4173
+          envFrom:
+            - configMapRef:
+                name: little-pages
+            - secretRef:
+                name: little-pages-database
+          startupProbe:
+            httpGet:
+              path: /healthz
+              port: http
+            failureThreshold: 30
+            periodSeconds: 2
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+            periodSeconds: 10
+          readinessProbe:
+            httpGet:
+              path: /readyz
+              port: http
+            periodSeconds: 5
+            timeoutSeconds: 5
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              memory: 512Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: little-pages
+spec:
+  selector:
+    app: little-pages
+  ports:
+    - name: http
+      port: 80
+      targetPort: http

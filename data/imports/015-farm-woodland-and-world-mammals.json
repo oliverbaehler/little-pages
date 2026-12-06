@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "id": "015-farm-woodland-and-world-mammals",
+  "source": {
+    "name": "Little Pages farm, woodland, and world mammals",
+    "license": "Apache-2.0",
+    "attribution": "Original five-language animal labels with original SVG teaching illustrations in dist/animal-art.js. Source references support name and visible-feature review; definitions and third-party pictures are not copied. Illustrations show simplified examples rather than field-identification plates. Emoji are fallback category cues.",
+    "references": [
+      "https://www.wildlifetrusts.org/wildlife-explorer/mammals"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "noun.alpaca",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦙",
+      "translations": {
+        "en": "alpaca",
+        "de": "Alpaka",
+        "it": "alpaca",
+        "fr": "alpaga",
+        "es": "alpaca"
+      }
+    },
+    {
+      "id": "noun.guinea-pig",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐹",
+      "translations": {
+        "en": "guinea pig",
+        "de": "Meerschweinchen",
+        "it": "porcellino d’India",
+        "fr": "cochon d’Inde",
+        "es": "cobaya"
+      }
+    },
+    {
+      "id": "noun.ferret",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦦",
+      "translations": {
+        "en": "ferret",
+        "de": "Frettchen",
+        "it": "furetto",
+        "fr": "furet",
+        "es": "hurón"
+      }
+    },
+    {
+      "id": "noun.pony",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐴",
+      "translations": {
+        "en": "pony",
+        "de": "Pony",
+        "it": "pony",
+        "fr": "poney",
+        "es": "poni"
+      }
+    },
+    {
+      "id": "noun.hare",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐇",
+      "translations": {
+        "en": "hare",
+        "de": "Hase",
+        "it": "lepre",
+        "fr": "lièvre",
+        "es": "liebre"
+      }
+    },
+    {
+      "id": "noun.roe-deer",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦌",
+      "translations": {
+        "en": "roe deer",
+        "de": "Reh",
+        "it": "capriolo",
+        "fr": "chevreuil",
+        "es": "corzo"
+      }
+    },
+    {
+      "id": "noun.red-deer",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦌",
+      "translations": {
+        "en": "red deer",
+        "de": "Rothirsch",
+        "it": "cervo nobile",
+        "fr": "cerf élaphe",
+        "es": "ciervo rojo"
+      }
+    },
+    {
+      "id": "noun.fallow-deer",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦌",
+      "translations": {
+        "en": "fallow deer",
+        "de": "Damhirsch",
+        "it": "daino",
+        "fr": "daim",
+        "es": "gamo"
+      }
+    },
+    {
+      "id": "noun.reindeer",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦌",
+      "translations": {
+        "en": "reindeer",
+        "de": "Rentier",
+        "it": "renna",
+        "fr": "renne",
+        "es": "reno"
+      }
+    },
+    {
+      "id": "noun.moose",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦌",
+      "translations": {
+        "en": "moose",
+        "de": "Elch",
+        "it": "alce",
+        "fr": "élan",
+        "es": "alce"
+      }
+    },
+    {
+      "id": "noun.mole",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐀",
+      "translations": {
+        "en": "mole",
+        "de": "Maulwurf",
+        "it": "talpa",
+        "fr": "taupe",
+        "es": "topo"
+      }
+    },
+    {
+      "id": "noun.shrew",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐁",
+      "translations": {
+        "en": "shrew",
+        "de": "Spitzmaus",
+        "it": "toporagno",
+        "fr": "musaraigne",
+        "es": "musaraña"
+      }
+    },
+    {
+      "id": "noun.vole",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐁",
+      "translations": {
+        "en": "vole",
+        "de": "Wühlmaus",
+        "it": "arvicola",
+        "fr": "campagnol",
+        "es": "topillo"
+      }
+    },
+    {
+      "id": "noun.rat",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐀",
+      "translations": {
+        "en": "rat",
+        "de": "Ratte",
+        "it": "ratto",
+        "fr": "rat",
+        "es": "rata"
+      }
+    },
+    {
+      "id": "noun.weasel",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦦",
+      "translations": {
+        "en": "weasel",
+        "de": "Mauswiesel",
+        "it": "donnola",
+        "fr": "belette",
+        "es": "comadreja"
+      }
+    },
+    {
+      "id": "noun.stoat",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦦",
+      "translations": {
+        "en": "stoat",
+        "de": "Hermelin",
+        "it": "ermellino",
+        "fr": "hermine",
+        "es": "armiño"
+      }
+    },
+    {
+      "id": "noun.pine-marten",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦦",
+      "translations": {
+        "en": "pine marten",
+        "de": "Baummarder",
+        "it": "martora",
+        "fr": "martre des pins",
+        "es": "marta"
+      }
+    },
+    {
+      "id": "noun.red-panda",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐼",
+      "translations": {
+        "en": "red panda",
+        "de": "Kleiner Panda",
+        "it": "panda rosso",
+        "fr": "panda roux",
+        "es": "panda rojo"
+      }
+    },
+    {
+      "id": "noun.meerkat",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐾",
+      "translations": {
+        "en": "meerkat",
+        "de": "Erdmännchen",
+        "it": "suricato",
+        "fr": "suricate",
+        "es": "suricata"
+      }
+    },
+    {
+      "id": "noun.hyena",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐾",
+      "translations": {
+        "en": "hyena",
+        "de": "Hyäne",
+        "it": "iena",
+        "fr": "hyène",
+        "es": "hiena"
+      }
+    },
+    {
+      "id": "noun.cheetah",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐆",
+      "translations": {
+        "en": "cheetah",
+        "de": "Gepard",
+        "it": "ghepardo",
+        "fr": "guépard",
+        "es": "guepardo"
+      }
+    },
+    {
+      "id": "noun.lynx",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐈",
+      "translations": {
+        "en": "lynx",
+        "de": "Luchs",
+        "it": "lince",
+        "fr": "lynx",
+        "es": "lince"
+      }
+    },
+    {
+      "id": "noun.porcupine",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦔",
+      "translations": {
+        "en": "porcupine",
+        "de": "Stachelschwein",
+        "it": "istrice",
+        "fr": "porc-épic",
+        "es": "puercoespín"
+      }
+    },
+    {
+      "id": "noun.armadillo",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐾",
+      "translations": {
+        "en": "armadillo",
+        "de": "Gürteltier",
+        "it": "armadillo",
+        "fr": "tatou",
+        "es": "armadillo"
+      }
+    },
+    {
+      "id": "noun.lemur",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐒",
+      "translations": {
+        "en": "lemur",
+        "de": "Lemur",
+        "it": "lemure",
+        "fr": "lémurien",
+        "es": "lémur"
+      }
+    },
+    {
+      "id": "noun.chimpanzee",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐒",
+      "translations": {
+        "en": "chimpanzee",
+        "de": "Schimpanse",
+        "it": "scimpanzé",
+        "fr": "chimpanzé",
+        "es": "chimpancé"
+      }
+    }
+  ]
+}

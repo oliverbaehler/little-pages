@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "id": "022-butterflies-and-pond-insects",
+  "source": {
+    "name": "Little Pages butterflies, beetles, and pond insects",
+    "license": "Apache-2.0",
+    "attribution": "Original five-language animal labels and original SVG teaching drawings in dist/animal-art.js. References support spelling, sense, and representative visible-feature review; definitions and third-party pictures are not copied. Drawings are simplified examples, including representative adult or male plumage where appropriate. Emoji are fallback category cues.",
+    "references": [
+      "https://www.wildlifetrusts.org/wildlife-explorer/invertebrates/bugs/common-backswimmer",
+      "https://www.wildlifetrusts.org/wildlife-explorer/invertebrates/bugs/lesser-water-boatman",
+      "https://www.wildlifetrusts.org/wildlife/how-identify/identify-moths",
+      "https://www.wildlifetrusts.org/wildlife-explorer/invertebrates/flies/daddy-longlegs",
+      "https://butterfly-conservation.org/sites/default/files/habitat-farm-id-guide-web.pdf"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "noun.orange-tip",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦋",
+      "translations": {
+        "en": "orange-tip butterfly",
+        "de": "Aurorafalter",
+        "it": "aurora",
+        "fr": "aurore",
+        "es": "aurora"
+      }
+    },
+    {
+      "id": "noun.brimstone",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦋",
+      "translations": {
+        "en": "brimstone butterfly",
+        "de": "Zitronenfalter",
+        "it": "cedronella",
+        "fr": "citron",
+        "es": "limonera"
+      }
+    },
+    {
+      "id": "noun.comma-butterfly",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦋",
+      "translations": {
+        "en": "comma butterfly",
+        "de": "C-Falter",
+        "it": "vanessa c-bianco",
+        "fr": "robert-le-diable",
+        "es": "mariposa C blanca"
+      }
+    },
+    {
+      "id": "noun.small-copper",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦋",
+      "translations": {
+        "en": "small copper",
+        "de": "Kleiner Feuerfalter",
+        "it": "argo bronzeo",
+        "fr": "cuivré commun",
+        "es": "manto bicolor"
+      }
+    },
+    {
+      "id": "noun.hummingbird-hawk-moth",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦋",
+      "translations": {
+        "en": "hummingbird hawk-moth",
+        "de": "Taubenschwänzchen",
+        "it": "sfinge del galio",
+        "fr": "moro-sphinx",
+        "es": "esfinge colibrí"
+      }
+    },
+    {
+      "id": "noun.caddisfly",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪰",
+      "translations": {
+        "en": "caddisfly",
+        "de": "Köcherfliege",
+        "it": "tricottero",
+        "fr": "phrygane",
+        "es": "frigánea"
+      }
+    },
+    {
+      "id": "noun.mayfly",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪰",
+      "translations": {
+        "en": "mayfly",
+        "de": "Eintagsfliege",
+        "it": "effimera",
+        "fr": "éphémère",
+        "es": "efímera"
+      }
+    },
+    {
+      "id": "noun.stonefly",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪰",
+      "translations": {
+        "en": "stonefly",
+        "de": "Steinfliege",
+        "it": "plecottero",
+        "fr": "plécoptère",
+        "es": "plecóptero"
+      }
+    },
+    {
+      "id": "noun.cranefly",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪰",
+      "translations": {
+        "en": "crane fly",
+        "de": "Schnake",
+        "it": "tipula",
+        "fr": "tipule",
+        "es": "típula"
+      }
+    },
+    {
+      "id": "noun.green-bottle-fly",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪰",
+      "translations": {
+        "en": "green bottle fly",
+        "de": "Goldfliege",
+        "it": "moscone verde",
+        "fr": "mouche verte",
+        "es": "mosca verde"
+      }
+    },
+    {
+      "id": "noun.click-beetle",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪲",
+      "translations": {
+        "en": "click beetle",
+        "de": "Schnellkäfer",
+        "it": "elateride",
+        "fr": "taupin",
+        "es": "elatérido"
+      }
+    },
+    {
+      "id": "noun.longhorn-beetle",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪲",
+      "translations": {
+        "en": "longhorn beetle",
+        "de": "Bockkäfer",
+        "it": "cerambicide",
+        "fr": "capricorne",
+        "es": "cerambícido"
+      }
+    },
+    {
+      "id": "noun.jewel-beetle",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪲",
+      "translations": {
+        "en": "jewel beetle",
+        "de": "Prachtkäfer",
+        "it": "buprestide",
+        "fr": "bupreste",
+        "es": "bupréstido"
+      }
+    },
+    {
+      "id": "noun.tiger-beetle",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪲",
+      "translations": {
+        "en": "tiger beetle",
+        "de": "Sandlaufkäfer",
+        "it": "cicindela",
+        "fr": "cicindèle",
+        "es": "cicindela"
+      }
+    },
+    {
+      "id": "noun.backswimmer",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪰",
+      "translations": {
+        "en": "backswimmer",
+        "de": "Rückenschwimmer",
+        "it": "notonetta",
+        "fr": "notonecte",
+        "es": "notonecta"
+      }
+    },
+    {
+      "id": "noun.water-boatman",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪰",
+      "translations": {
+        "en": "water boatman",
+        "de": "Ruderwanze",
+        "it": "corixide",
+        "fr": "corise",
+        "es": "coríxido"
+      }
+    }
+  ]
+}

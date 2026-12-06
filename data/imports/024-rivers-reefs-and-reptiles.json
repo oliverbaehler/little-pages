@@ -1,0 +1,275 @@
+{
+  "version": 1,
+  "id": "024-rivers-reefs-and-reptiles",
+  "source": {
+    "name": "Little Pages river fish, reef animals, and reptiles",
+    "license": "Apache-2.0",
+    "attribution": "Original five-language animal labels and original SVG teaching drawings in dist/animal-art.js. References support spelling, sense, and representative visible-feature review; definitions and third-party pictures are not copied. Drawings are simplified examples, including representative adult or male plumage where appropriate. Emoji are fallback category cues.",
+    "references": [
+      "https://www.wildlifetrusts.org/wildlife-explorer/marine",
+      "https://www.wildlifetrusts.org/wildlife-explorer/reptiles"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "noun.tench",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "tench",
+        "de": "Schleie",
+        "it": "tinca",
+        "fr": "tanche",
+        "es": "tenca"
+      }
+    },
+    {
+      "id": "noun.bream",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "bream",
+        "de": "Brasse",
+        "it": "abramide",
+        "fr": "brème",
+        "es": "brema"
+      }
+    },
+    {
+      "id": "noun.cod",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "cod",
+        "de": "Kabeljau",
+        "it": "merluzzo",
+        "fr": "cabillaud",
+        "es": "bacalao"
+      }
+    },
+    {
+      "id": "noun.haddock",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "haddock",
+        "de": "Schellfisch",
+        "it": "eglefino",
+        "fr": "églefin",
+        "es": "eglefino"
+      }
+    },
+    {
+      "id": "noun.herring",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "herring",
+        "de": "Hering",
+        "it": "aringa",
+        "fr": "hareng",
+        "es": "arenque"
+      }
+    },
+    {
+      "id": "noun.sardine",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "sardine",
+        "de": "Sardine",
+        "it": "sardina",
+        "fr": "sardine",
+        "es": "sardina"
+      }
+    },
+    {
+      "id": "noun.anchovy",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "anchovy",
+        "de": "Sardelle",
+        "it": "acciuga",
+        "fr": "anchois",
+        "es": "anchoa"
+      }
+    },
+    {
+      "id": "noun.mackerel",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "mackerel",
+        "de": "Makrele",
+        "it": "sgombro",
+        "fr": "maquereau",
+        "es": "caballa"
+      }
+    },
+    {
+      "id": "noun.sea-bass",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "sea bass",
+        "de": "Wolfsbarsch",
+        "it": "branzino",
+        "fr": "bar",
+        "es": "lubina"
+      }
+    },
+    {
+      "id": "noun.moray",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "moray",
+        "de": "Muräne",
+        "it": "murena",
+        "fr": "murène",
+        "es": "morena"
+      }
+    },
+    {
+      "id": "noun.lionfish",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐠",
+      "translations": {
+        "en": "lionfish",
+        "de": "Rotfeuerfisch",
+        "it": "pesce leone",
+        "fr": "poisson-lion",
+        "es": "pez león"
+      }
+    },
+    {
+      "id": "noun.pufferfish",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐡",
+      "translations": {
+        "en": "pufferfish",
+        "de": "Kugelfisch",
+        "it": "pesce palla",
+        "fr": "poisson-globe",
+        "es": "pez globo"
+      }
+    },
+    {
+      "id": "noun.flying-fish",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "flying fish",
+        "de": "Fliegender Fisch",
+        "it": "pesce volante",
+        "fr": "poisson volant",
+        "es": "pez volador"
+      }
+    },
+    {
+      "id": "noun.nautilus",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐚",
+      "translations": {
+        "en": "nautilus",
+        "de": "Nautilus",
+        "it": "nautilo",
+        "fr": "nautile",
+        "es": "nautilo"
+      }
+    },
+    {
+      "id": "noun.horseshoe-crab",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦀",
+      "translations": {
+        "en": "horseshoe crab",
+        "de": "Pfeilschwanzkrebs",
+        "it": "limulo",
+        "fr": "limule",
+        "es": "cangrejo herradura"
+      }
+    },
+    {
+      "id": "noun.crayfish",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦞",
+      "translations": {
+        "en": "crayfish",
+        "de": "Flusskrebs",
+        "it": "gambero di fiume",
+        "fr": "écrevisse",
+        "es": "cangrejo de río"
+      }
+    },
+    {
+      "id": "noun.sandhopper",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦐",
+      "translations": {
+        "en": "sandhopper",
+        "de": "Strandfloh",
+        "it": "pulce di mare",
+        "fr": "puce de mer",
+        "es": "pulga de mar"
+      }
+    },
+    {
+      "id": "noun.adder",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐍",
+      "translations": {
+        "en": "adder",
+        "de": "Kreuzotter",
+        "it": "marasso",
+        "fr": "vipère péliade",
+        "es": "víbora europea"
+      }
+    },
+    {
+      "id": "noun.sand-lizard",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦎",
+      "translations": {
+        "en": "sand lizard",
+        "de": "Zauneidechse",
+        "it": "lucertola agile",
+        "fr": "lézard des souches",
+        "es": "lagarto ágil"
+      }
+    },
+    {
+      "id": "noun.fire-salamander",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦎",
+      "translations": {
+        "en": "fire salamander",
+        "de": "Feuersalamander",
+        "it": "salamandra pezzata",
+        "fr": "salamandre tachetée",
+        "es": "salamandra común"
+      }
+    }
+  ]
+}

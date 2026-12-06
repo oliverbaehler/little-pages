@@ -1,0 +1,531 @@
+{
+  "version": 1,
+  "id": "006-calendar-and-sequencing",
+  "source": {
+    "name": "Little Pages curated calendar, sequencing, and reference words",
+    "license": "Apache-2.0",
+    "attribution": "Original authored five-language vocabulary with Unicode calendar and symbolic cues. Weekday/month capitalization follows each language; grammatical entries are dictionary/default forms requiring agreement and context in sentences."
+  },
+  "concepts": [
+    {
+      "id": "noun.monday",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "📅",
+      "translations": {
+        "en": "Monday",
+        "de": "Montag",
+        "it": "lunedì",
+        "fr": "lundi",
+        "es": "lunes"
+      }
+    },
+    {
+      "id": "noun.tuesday",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "📅",
+      "translations": {
+        "en": "Tuesday",
+        "de": "Dienstag",
+        "it": "martedì",
+        "fr": "mardi",
+        "es": "martes"
+      }
+    },
+    {
+      "id": "noun.wednesday",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "📅",
+      "translations": {
+        "en": "Wednesday",
+        "de": "Mittwoch",
+        "it": "mercoledì",
+        "fr": "mercredi",
+        "es": "miércoles"
+      }
+    },
+    {
+      "id": "noun.thursday",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "📅",
+      "translations": {
+        "en": "Thursday",
+        "de": "Donnerstag",
+        "it": "giovedì",
+        "fr": "jeudi",
+        "es": "jueves"
+      }
+    },
+    {
+      "id": "noun.friday",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "📅",
+      "translations": {
+        "en": "Friday",
+        "de": "Freitag",
+        "it": "venerdì",
+        "fr": "vendredi",
+        "es": "viernes"
+      }
+    },
+    {
+      "id": "noun.saturday",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "📅",
+      "translations": {
+        "en": "Saturday",
+        "de": "Samstag",
+        "it": "sabato",
+        "fr": "samedi",
+        "es": "sábado"
+      }
+    },
+    {
+      "id": "noun.sunday",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "📅",
+      "translations": {
+        "en": "Sunday",
+        "de": "Sonntag",
+        "it": "domenica",
+        "fr": "dimanche",
+        "es": "domingo"
+      }
+    },
+    {
+      "id": "noun.january",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🗓️",
+      "translations": {
+        "en": "January",
+        "de": "Januar",
+        "it": "gennaio",
+        "fr": "janvier",
+        "es": "enero"
+      }
+    },
+    {
+      "id": "noun.february",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🗓️",
+      "translations": {
+        "en": "February",
+        "de": "Februar",
+        "it": "febbraio",
+        "fr": "février",
+        "es": "febrero"
+      }
+    },
+    {
+      "id": "noun.march",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🗓️",
+      "translations": {
+        "en": "March",
+        "de": "März",
+        "it": "marzo",
+        "fr": "mars",
+        "es": "marzo"
+      }
+    },
+    {
+      "id": "noun.april",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🗓️",
+      "translations": {
+        "en": "April",
+        "de": "April",
+        "it": "aprile",
+        "fr": "avril",
+        "es": "abril"
+      }
+    },
+    {
+      "id": "noun.may",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🗓️",
+      "translations": {
+        "en": "May",
+        "de": "Mai",
+        "it": "maggio",
+        "fr": "mai",
+        "es": "mayo"
+      }
+    },
+    {
+      "id": "noun.june",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🗓️",
+      "translations": {
+        "en": "June",
+        "de": "Juni",
+        "it": "giugno",
+        "fr": "juin",
+        "es": "junio"
+      }
+    },
+    {
+      "id": "noun.july",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🗓️",
+      "translations": {
+        "en": "July",
+        "de": "Juli",
+        "it": "luglio",
+        "fr": "juillet",
+        "es": "julio"
+      }
+    },
+    {
+      "id": "noun.august",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🗓️",
+      "translations": {
+        "en": "August",
+        "de": "August",
+        "it": "agosto",
+        "fr": "août",
+        "es": "agosto"
+      }
+    },
+    {
+      "id": "noun.september",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🗓️",
+      "translations": {
+        "en": "September",
+        "de": "September",
+        "it": "settembre",
+        "fr": "septembre",
+        "es": "septiembre"
+      }
+    },
+    {
+      "id": "noun.october",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🗓️",
+      "translations": {
+        "en": "October",
+        "de": "Oktober",
+        "it": "ottobre",
+        "fr": "octobre",
+        "es": "octubre"
+      }
+    },
+    {
+      "id": "noun.november",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🗓️",
+      "translations": {
+        "en": "November",
+        "de": "November",
+        "it": "novembre",
+        "fr": "novembre",
+        "es": "noviembre"
+      }
+    },
+    {
+      "id": "noun.december",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🗓️",
+      "translations": {
+        "en": "December",
+        "de": "Dezember",
+        "it": "dicembre",
+        "fr": "décembre",
+        "es": "diciembre"
+      }
+    },
+    {
+      "id": "noun.weekend",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "📆",
+      "translations": {
+        "en": "weekend",
+        "de": "Wochenende",
+        "it": "fine settimana",
+        "fr": "week-end",
+        "es": "fin de semana"
+      }
+    },
+    {
+      "id": "adverb.first",
+      "pos": "adverb",
+      "topic": "everyday",
+      "emoji": "🥇",
+      "translations": {
+        "en": "first",
+        "de": "zuerst",
+        "it": "prima",
+        "fr": "d’abord",
+        "es": "primero"
+      }
+    },
+    {
+      "id": "adverb.then",
+      "pos": "adverb",
+      "topic": "everyday",
+      "emoji": "➡️",
+      "translations": {
+        "en": "then",
+        "de": "dann",
+        "it": "poi",
+        "fr": "ensuite",
+        "es": "luego"
+      }
+    },
+    {
+      "id": "adverb.finally",
+      "pos": "adverb",
+      "topic": "everyday",
+      "emoji": "🏁",
+      "translations": {
+        "en": "finally",
+        "de": "schließlich",
+        "it": "infine",
+        "fr": "enfin",
+        "es": "finalmente"
+      }
+    },
+    {
+      "id": "adverb.once",
+      "pos": "adverb",
+      "topic": "everyday",
+      "emoji": "1️⃣",
+      "translations": {
+        "en": "once",
+        "de": "einmal",
+        "it": "una volta",
+        "fr": "une fois",
+        "es": "una vez"
+      }
+    },
+    {
+      "id": "adverb.twice",
+      "pos": "adverb",
+      "topic": "everyday",
+      "emoji": "2️⃣",
+      "translations": {
+        "en": "twice",
+        "de": "zweimal",
+        "it": "due volte",
+        "fr": "deux fois",
+        "es": "dos veces"
+      }
+    },
+    {
+      "id": "adverb.already",
+      "pos": "adverb",
+      "topic": "everyday",
+      "emoji": "✅",
+      "translations": {
+        "en": "already",
+        "de": "schon",
+        "it": "già",
+        "fr": "déjà",
+        "es": "ya"
+      }
+    },
+    {
+      "id": "adverb.still",
+      "pos": "adverb",
+      "topic": "everyday",
+      "emoji": "⏳",
+      "translations": {
+        "en": "still",
+        "de": "noch",
+        "it": "ancora",
+        "fr": "encore",
+        "es": "todavía"
+      }
+    },
+    {
+      "id": "adverb.perhaps",
+      "pos": "adverb",
+      "topic": "everyday",
+      "emoji": "🤔",
+      "translations": {
+        "en": "perhaps",
+        "de": "vielleicht",
+        "it": "forse",
+        "fr": "peut-être",
+        "es": "quizás"
+      }
+    },
+    {
+      "id": "adverb.somewhere",
+      "pos": "adverb",
+      "topic": "position",
+      "emoji": "📍",
+      "translations": {
+        "en": "somewhere",
+        "de": "irgendwo",
+        "it": "da qualche parte",
+        "fr": "quelque part",
+        "es": "en algún lugar"
+      }
+    },
+    {
+      "id": "adverb.instead",
+      "pos": "adverb",
+      "topic": "everyday",
+      "emoji": "🔄",
+      "translations": {
+        "en": "instead",
+        "de": "stattdessen",
+        "it": "invece",
+        "fr": "à la place",
+        "es": "en su lugar"
+      }
+    },
+    {
+      "id": "pronoun.nobody",
+      "pos": "pronoun",
+      "topic": "grammar",
+      "emoji": "🚫",
+      "translations": {
+        "en": "nobody",
+        "de": "niemand",
+        "it": "nessuno",
+        "fr": "personne",
+        "es": "nadie"
+      }
+    },
+    {
+      "id": "pronoun.something",
+      "pos": "pronoun",
+      "topic": "grammar",
+      "emoji": "📦",
+      "translations": {
+        "en": "something",
+        "de": "etwas",
+        "it": "qualcosa",
+        "fr": "quelque chose",
+        "es": "algo"
+      }
+    },
+    {
+      "id": "pronoun.nothing",
+      "pos": "pronoun",
+      "topic": "grammar",
+      "emoji": "🚫",
+      "translations": {
+        "en": "nothing",
+        "de": "nichts",
+        "it": "niente",
+        "fr": "rien",
+        "es": "nada"
+      }
+    },
+    {
+      "id": "pronoun.everything",
+      "pos": "pronoun",
+      "topic": "grammar",
+      "emoji": "🌍",
+      "translations": {
+        "en": "everything",
+        "de": "alles",
+        "it": "tutto",
+        "fr": "tout",
+        "es": "todo"
+      }
+    },
+    {
+      "id": "determiner.both",
+      "pos": "determiner",
+      "topic": "grammar",
+      "emoji": "👯",
+      "translations": {
+        "en": "both",
+        "de": "beide",
+        "it": "entrambi",
+        "fr": "les deux",
+        "es": "ambos"
+      }
+    },
+    {
+      "id": "determiner.many",
+      "pos": "determiner",
+      "topic": "grammar",
+      "emoji": "🔢",
+      "translations": {
+        "en": "many",
+        "de": "viele",
+        "it": "molti",
+        "fr": "beaucoup de",
+        "es": "muchos"
+      }
+    },
+    {
+      "id": "determiner.few",
+      "pos": "determiner",
+      "topic": "grammar",
+      "emoji": "🔢",
+      "translations": {
+        "en": "few",
+        "de": "wenige",
+        "it": "pochi",
+        "fr": "peu de",
+        "es": "pocos"
+      }
+    },
+    {
+      "id": "determiner.another",
+      "pos": "determiner",
+      "topic": "grammar",
+      "emoji": "🔄",
+      "translations": {
+        "en": "another",
+        "de": "ein weiterer",
+        "it": "un altro",
+        "fr": "un autre",
+        "es": "otro"
+      }
+    },
+    {
+      "id": "conjunction.while",
+      "pos": "conjunction",
+      "topic": "grammar",
+      "emoji": "⏳",
+      "translations": {
+        "en": "while",
+        "de": "während",
+        "it": "mentre",
+        "fr": "pendant que",
+        "es": "mientras"
+      }
+    },
+    {
+      "id": "conjunction.although",
+      "pos": "conjunction",
+      "topic": "grammar",
+      "emoji": "🧩",
+      "translations": {
+        "en": "although",
+        "de": "obwohl",
+        "it": "sebbene",
+        "fr": "bien que",
+        "es": "aunque"
+      }
+    }
+  ]
+}

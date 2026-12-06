@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "id": "020-more-pond-and-coastal-animals",
+  "source": {
+    "name": "Little Pages more pond, river, coastal, and reptile animals",
+    "license": "Apache-2.0",
+    "attribution": "Original five-language animal labels with original SVG teaching illustrations in dist/animal-art.js. References support name and representative visible-feature review; third-party definitions and pictures are not copied. Illustrations are simplified examples, with representative adult or male plumage where appropriate. Emoji are fallback category cues.",
+    "references": [
+      "https://www.wildlifetrusts.org/wildlife-explorer/marine",
+      "https://www.wildlifetrusts.org/wildlife-explorer/reptiles",
+      "https://www.wildlifetrusts.org/wildlife-explorer/amphibians",
+      "https://www.treccani.it/enciclopedia/balani/"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "noun.pike",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "pike",
+        "de": "Hecht",
+        "it": "luccio",
+        "fr": "brochet",
+        "es": "lucio"
+      }
+    },
+    {
+      "id": "noun.perch",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "perch",
+        "de": "Barsch",
+        "it": "pesce persico",
+        "fr": "perche",
+        "es": "perca"
+      }
+    },
+    {
+      "id": "noun.carp",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "carp",
+        "de": "Karpfen",
+        "it": "carpa",
+        "fr": "carpe",
+        "es": "carpa"
+      }
+    },
+    {
+      "id": "noun.stickleback",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "stickleback",
+        "de": "Stichling",
+        "it": "spinarello",
+        "fr": "épinoche",
+        "es": "espinoso"
+      }
+    },
+    {
+      "id": "noun.tuna",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "tuna",
+        "de": "Thunfisch",
+        "it": "tonno",
+        "fr": "thon",
+        "es": "atún"
+      }
+    },
+    {
+      "id": "noun.swordfish",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "swordfish",
+        "de": "Schwertfisch",
+        "it": "pesce spada",
+        "fr": "espadon",
+        "es": "pez espada"
+      }
+    },
+    {
+      "id": "noun.hammerhead-shark",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦈",
+      "translations": {
+        "en": "hammerhead shark",
+        "de": "Hammerhai",
+        "it": "squalo martello",
+        "fr": "requin-marteau",
+        "es": "tiburón martillo"
+      }
+    },
+    {
+      "id": "noun.manta-ray",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "manta ray",
+        "de": "Mantarochen",
+        "it": "manta",
+        "fr": "raie manta",
+        "es": "mantarraya"
+      }
+    },
+    {
+      "id": "noun.scallop",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦪",
+      "translations": {
+        "en": "scallop",
+        "de": "Jakobsmuschel",
+        "it": "capasanta",
+        "fr": "coquille Saint-Jacques",
+        "es": "vieira"
+      }
+    },
+    {
+      "id": "noun.limpet",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐚",
+      "translations": {
+        "en": "limpet",
+        "de": "Napfschnecke",
+        "it": "patella",
+        "fr": "patelle",
+        "es": "lapa"
+      }
+    },
+    {
+      "id": "noun.acorn-barnacle",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐚",
+      "translations": {
+        "en": "acorn barnacle",
+        "de": "Seepocke",
+        "it": "balano",
+        "fr": "balane",
+        "es": "bálano"
+      }
+    },
+    {
+      "id": "noun.sea-sponge",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪸",
+      "translations": {
+        "en": "sea sponge",
+        "de": "Meeresschwamm",
+        "it": "spugna di mare",
+        "fr": "éponge de mer",
+        "es": "esponja de mar"
+      }
+    },
+    {
+      "id": "noun.leech",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪱",
+      "translations": {
+        "en": "leech",
+        "de": "Blutegel",
+        "it": "sanguisuga",
+        "fr": "sangsue",
+        "es": "sanguijuela"
+      }
+    },
+    {
+      "id": "noun.slow-worm",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦎",
+      "translations": {
+        "en": "slow worm",
+        "de": "Blindschleiche",
+        "it": "orbettino",
+        "fr": "orvet",
+        "es": "lución"
+      }
+    },
+    {
+      "id": "noun.grass-snake",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐍",
+      "translations": {
+        "en": "grass snake",
+        "de": "Ringelnatter",
+        "it": "biscia d’acqua",
+        "fr": "couleuvre à collier",
+        "es": "culebra de collar"
+      }
+    },
+    {
+      "id": "noun.tree-frog",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐸",
+      "translations": {
+        "en": "tree frog",
+        "de": "Laubfrosch",
+        "it": "raganella",
+        "fr": "rainette",
+        "es": "rana arborícola"
+      }
+    }
+  ]
+}

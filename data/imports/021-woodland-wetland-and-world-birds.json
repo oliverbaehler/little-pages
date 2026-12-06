@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "id": "021-woodland-wetland-and-world-birds",
+  "source": {
+    "name": "Little Pages woodland, wetland, and world birds",
+    "license": "Apache-2.0",
+    "attribution": "Original five-language animal labels and original SVG teaching drawings in dist/animal-art.js. References support spelling, sense, and representative visible-feature review; definitions and third-party pictures are not copied. Drawings are simplified examples, including representative adult or male plumage where appropriate. Emoji are fallback category cues.",
+    "references": [
+      "https://www.lipu.it/uccelli/conoscerli-proteggerli/lui-piccolo",
+      "https://www.lipu.it/uccelli/conoscerli-proteggerli/sterpazzola",
+      "https://www.rspb.org.uk/birds-and-wildlife/yellow-wagtail"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "noun.grey-wagtail",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "grey wagtail",
+        "de": "Gebirgsstelze",
+        "it": "ballerina gialla",
+        "fr": "bergeronnette des ruisseaux",
+        "es": "lavandera cascadeña"
+      }
+    },
+    {
+      "id": "noun.yellow-wagtail",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "yellow wagtail",
+        "de": "Schafstelze",
+        "it": "cutrettola",
+        "fr": "bergeronnette printanière",
+        "es": "lavandera boyera"
+      }
+    },
+    {
+      "id": "noun.reed-warbler",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "reed warbler",
+        "de": "Teichrohrsänger",
+        "it": "cannaiola comune",
+        "fr": "rousserolle effarvatte",
+        "es": "carricero común"
+      }
+    },
+    {
+      "id": "noun.chiffchaff",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "chiffchaff",
+        "de": "Zilpzalp",
+        "it": "luì piccolo",
+        "fr": "pouillot véloce",
+        "es": "mosquitero común"
+      }
+    },
+    {
+      "id": "noun.willow-warbler",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "willow warbler",
+        "de": "Fitis",
+        "it": "luì grosso",
+        "fr": "pouillot fitis",
+        "es": "mosquitero musical"
+      }
+    },
+    {
+      "id": "noun.whitethroat",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "whitethroat",
+        "de": "Dorngrasmücke",
+        "it": "sterpazzola",
+        "fr": "fauvette grisette",
+        "es": "curruca zarcera"
+      }
+    },
+    {
+      "id": "noun.reed-bunting",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "reed bunting",
+        "de": "Rohrammer",
+        "it": "migliarino di palude",
+        "fr": "bruant des roseaux",
+        "es": "escribano palustre"
+      }
+    },
+    {
+      "id": "noun.linnet",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "linnet",
+        "de": "Bluthänfling",
+        "it": "fanello",
+        "fr": "linotte mélodieuse",
+        "es": "pardillo común"
+      }
+    },
+    {
+      "id": "noun.brambling",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "brambling",
+        "de": "Bergfink",
+        "it": "peppola",
+        "fr": "pinson du Nord",
+        "es": "pinzón real"
+      }
+    },
+    {
+      "id": "noun.sand-martin",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "sand martin",
+        "de": "Uferschwalbe",
+        "it": "topino",
+        "fr": "hirondelle de rivage",
+        "es": "avión zapador"
+      }
+    },
+    {
+      "id": "noun.common-tern",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "common tern",
+        "de": "Flussseeschwalbe",
+        "it": "sterna comune",
+        "fr": "sterne pierregarin",
+        "es": "charrán común"
+      }
+    },
+    {
+      "id": "noun.oystercatcher",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "oystercatcher",
+        "de": "Austernfischer",
+        "it": "beccaccia di mare",
+        "fr": "huîtrier pie",
+        "es": "ostrero euroasiático"
+      }
+    },
+    {
+      "id": "noun.curlew",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "curlew",
+        "de": "Großer Brachvogel",
+        "it": "chiurlo maggiore",
+        "fr": "courlis cendré",
+        "es": "zarapito real"
+      }
+    },
+    {
+      "id": "noun.snipe",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "snipe",
+        "de": "Bekassine",
+        "it": "beccaccino",
+        "fr": "bécassine des marais",
+        "es": "agachadiza común"
+      }
+    },
+    {
+      "id": "noun.woodcock",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "woodcock",
+        "de": "Waldschnepfe",
+        "it": "beccaccia",
+        "fr": "bécasse des bois",
+        "es": "chocha perdiz"
+      }
+    },
+    {
+      "id": "noun.avocet",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "avocet",
+        "de": "Säbelschnäbler",
+        "it": "avocetta",
+        "fr": "avocette élégante",
+        "es": "avoceta común"
+      }
+    },
+    {
+      "id": "noun.pintail",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦆",
+      "translations": {
+        "en": "pintail",
+        "de": "Spießente",
+        "it": "codone",
+        "fr": "canard pilet",
+        "es": "ánade rabudo"
+      }
+    },
+    {
+      "id": "noun.teal",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦆",
+      "translations": {
+        "en": "teal",
+        "de": "Krickente",
+        "it": "alzavola",
+        "fr": "sarcelle d’hiver",
+        "es": "cerceta común"
+      }
+    },
+    {
+      "id": "noun.wigeon",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦆",
+      "translations": {
+        "en": "wigeon",
+        "de": "Pfeifente",
+        "it": "fischione",
+        "fr": "canard siffleur",
+        "es": "silbón europeo"
+      }
+    },
+    {
+      "id": "noun.goshawk",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦅",
+      "translations": {
+        "en": "goshawk",
+        "de": "Habicht",
+        "it": "astore",
+        "fr": "autour des palombes",
+        "es": "azor común"
+      }
+    },
+    {
+      "id": "noun.sparrowhawk",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦅",
+      "translations": {
+        "en": "sparrowhawk",
+        "de": "Sperber",
+        "it": "sparviere",
+        "fr": "épervier d’Europe",
+        "es": "gavilán común"
+      }
+    },
+    {
+      "id": "noun.peregrine-falcon",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦅",
+      "translations": {
+        "en": "peregrine falcon",
+        "de": "Wanderfalke",
+        "it": "falco pellegrino",
+        "fr": "faucon pèlerin",
+        "es": "halcón peregrino"
+      }
+    },
+    {
+      "id": "noun.blue-jay",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "blue jay",
+        "de": "Blauhäher",
+        "it": "ghiandaia azzurra",
+        "fr": "geai bleu",
+        "es": "arrendajo azul"
+      }
+    },
+    {
+      "id": "noun.northern-cardinal",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "northern cardinal",
+        "de": "Rotkardinal",
+        "it": "cardinale rosso",
+        "fr": "cardinal rouge",
+        "es": "cardenal rojo"
+      }
+    }
+  ]
+}

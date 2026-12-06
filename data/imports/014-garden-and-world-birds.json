@@ -1,0 +1,540 @@
+{
+  "version": 1,
+  "id": "014-garden-and-world-birds",
+  "source": {
+    "name": "Little Pages common garden, woodland, water, and world birds",
+    "license": "Apache-2.0",
+    "attribution": "Original five-language animal labels with original SVG teaching illustrations in dist/animal-art.js. Source references support name and visible-feature review; definitions and third-party pictures are not copied. Illustrations show simplified examples rather than field-identification plates. Emoji are fallback category cues.",
+    "references": [
+      "https://www.rspb.org.uk/birds-and-wildlife/blue-tit",
+      "https://www.rspb.org.uk/whats-happening/big-garden-birdwatch/types-of-uk-finches-and-tits",
+      "https://seo.org/ave/herrerillo-comun/",
+      "https://www.lipu.it/uccelli/conoscerli-proteggerli/cinciarella",
+      "https://www.lipu.it/uccelli/conoscerli-proteggerli/balestruccio",
+      "https://www.lipu.it/uccelli/conoscerli-proteggerli/ciuffolotto",
+      "https://www.lpo.fr/decouvrir-la-nature/fiches-especes/fiches-especes/oiseaux/troglodyte-mignon"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "noun.house-sparrow",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "house sparrow",
+        "de": "Haussperling",
+        "it": "passero domestico",
+        "fr": "moineau domestique",
+        "es": "gorrión común"
+      }
+    },
+    {
+      "id": "noun.robin",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "robin",
+        "de": "Rotkehlchen",
+        "it": "pettirosso",
+        "fr": "rouge-gorge familier",
+        "es": "petirrojo europeo"
+      }
+    },
+    {
+      "id": "noun.blue-tit",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "blue tit",
+        "de": "Blaumeise",
+        "it": "cinciarella",
+        "fr": "mésange bleue",
+        "es": "herrerillo común"
+      }
+    },
+    {
+      "id": "noun.great-tit",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "great tit",
+        "de": "Kohlmeise",
+        "it": "cinciallegra",
+        "fr": "mésange charbonnière",
+        "es": "carbonero común"
+      }
+    },
+    {
+      "id": "noun.chaffinch",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "chaffinch",
+        "de": "Buchfink",
+        "it": "fringuello",
+        "fr": "pinson des arbres",
+        "es": "pinzón vulgar"
+      }
+    },
+    {
+      "id": "noun.goldfinch",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "goldfinch",
+        "de": "Stieglitz",
+        "it": "cardellino",
+        "fr": "chardonneret élégant",
+        "es": "jilguero europeo"
+      }
+    },
+    {
+      "id": "noun.greenfinch",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "greenfinch",
+        "de": "Grünfink",
+        "it": "verdone",
+        "fr": "verdier d’Europe",
+        "es": "verderón común"
+      }
+    },
+    {
+      "id": "noun.bullfinch",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "bullfinch",
+        "de": "Gimpel",
+        "it": "ciuffolotto",
+        "fr": "bouvreuil pivoine",
+        "es": "camachuelo común"
+      }
+    },
+    {
+      "id": "noun.wren",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "wren",
+        "de": "Zaunkönig",
+        "it": "scricciolo",
+        "fr": "troglodyte mignon",
+        "es": "chochín común"
+      }
+    },
+    {
+      "id": "noun.starling",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "starling",
+        "de": "Star",
+        "it": "storno",
+        "fr": "étourneau sansonnet",
+        "es": "estornino pinto"
+      }
+    },
+    {
+      "id": "noun.magpie",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "magpie",
+        "de": "Elster",
+        "it": "gazza",
+        "fr": "pie bavarde",
+        "es": "urraca común"
+      }
+    },
+    {
+      "id": "noun.carrion-crow",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦‍⬛",
+      "translations": {
+        "en": "carrion crow",
+        "de": "Rabenkrähe",
+        "it": "cornacchia nera",
+        "fr": "corneille noire",
+        "es": "corneja negra"
+      }
+    },
+    {
+      "id": "noun.raven",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦‍⬛",
+      "translations": {
+        "en": "raven",
+        "de": "Kolkrabe",
+        "it": "corvo imperiale",
+        "fr": "grand corbeau",
+        "es": "cuervo grande"
+      }
+    },
+    {
+      "id": "noun.jay",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "jay",
+        "de": "Eichelhäher",
+        "it": "ghiandaia",
+        "fr": "geai des chênes",
+        "es": "arrendajo euroasiático"
+      }
+    },
+    {
+      "id": "noun.woodpecker",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "woodpecker",
+        "de": "Specht",
+        "it": "picchio",
+        "fr": "pic",
+        "es": "pájaro carpintero"
+      }
+    },
+    {
+      "id": "noun.great-spotted-woodpecker",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "great spotted woodpecker",
+        "de": "Buntspecht",
+        "it": "picchio rosso maggiore",
+        "fr": "pic épeiche",
+        "es": "pico picapinos"
+      }
+    },
+    {
+      "id": "noun.kingfisher",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "kingfisher",
+        "de": "Eisvogel",
+        "it": "martin pescatore",
+        "fr": "martin-pêcheur d’Europe",
+        "es": "martín pescador común"
+      }
+    },
+    {
+      "id": "noun.grey-heron",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "grey heron",
+        "de": "Graureiher",
+        "it": "airone cenerino",
+        "fr": "héron cendré",
+        "es": "garza real"
+      }
+    },
+    {
+      "id": "noun.stork",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "stork",
+        "de": "Storch",
+        "it": "cicogna",
+        "fr": "cigogne",
+        "es": "cigüeña"
+      }
+    },
+    {
+      "id": "noun.swallow",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "swallow",
+        "de": "Schwalbe",
+        "it": "rondine",
+        "fr": "hirondelle",
+        "es": "golondrina"
+      }
+    },
+    {
+      "id": "noun.house-martin",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "house martin",
+        "de": "Mehlschwalbe",
+        "it": "balestruccio",
+        "fr": "hirondelle de fenêtre",
+        "es": "avión común"
+      }
+    },
+    {
+      "id": "noun.swift",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "swift",
+        "de": "Mauersegler",
+        "it": "rondone",
+        "fr": "martinet noir",
+        "es": "vencejo común"
+      }
+    },
+    {
+      "id": "noun.cuckoo",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "cuckoo",
+        "de": "Kuckuck",
+        "it": "cuculo",
+        "fr": "coucou",
+        "es": "cuco"
+      }
+    },
+    {
+      "id": "noun.wood-pigeon",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "wood pigeon",
+        "de": "Ringeltaube",
+        "it": "colombaccio",
+        "fr": "pigeon ramier",
+        "es": "paloma torcaz"
+      }
+    },
+    {
+      "id": "noun.mallard",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦆",
+      "translations": {
+        "en": "mallard",
+        "de": "Stockente",
+        "it": "germano reale",
+        "fr": "canard colvert",
+        "es": "ánade azulón"
+      }
+    },
+    {
+      "id": "noun.coot",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦆",
+      "translations": {
+        "en": "coot",
+        "de": "Blässhuhn",
+        "it": "folaga",
+        "fr": "foulque macroule",
+        "es": "focha común"
+      }
+    },
+    {
+      "id": "noun.moorhen",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦆",
+      "translations": {
+        "en": "moorhen",
+        "de": "Teichhuhn",
+        "it": "gallinella d’acqua",
+        "fr": "gallinule poule-d’eau",
+        "es": "gallineta común"
+      }
+    },
+    {
+      "id": "noun.gull",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "gull",
+        "de": "Möwe",
+        "it": "gabbiano",
+        "fr": "mouette",
+        "es": "gaviota"
+      }
+    },
+    {
+      "id": "noun.pheasant",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "pheasant",
+        "de": "Fasan",
+        "it": "fagiano",
+        "fr": "faisan",
+        "es": "faisán"
+      }
+    },
+    {
+      "id": "noun.grey-partridge",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "grey partridge",
+        "de": "Rebhuhn",
+        "it": "starna",
+        "fr": "perdrix grise",
+        "es": "perdiz pardilla"
+      }
+    },
+    {
+      "id": "noun.kestrel",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦅",
+      "translations": {
+        "en": "kestrel",
+        "de": "Turmfalke",
+        "it": "gheppio",
+        "fr": "faucon crécerelle",
+        "es": "cernícalo vulgar"
+      }
+    },
+    {
+      "id": "noun.buzzard",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦅",
+      "translations": {
+        "en": "buzzard",
+        "de": "Mäusebussard",
+        "it": "poiana",
+        "fr": "buse variable",
+        "es": "busardo ratonero"
+      }
+    },
+    {
+      "id": "noun.osprey",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦅",
+      "translations": {
+        "en": "osprey",
+        "de": "Fischadler",
+        "it": "falco pescatore",
+        "fr": "balbuzard pêcheur",
+        "es": "águila pescadora"
+      }
+    },
+    {
+      "id": "noun.barn-owl",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦉",
+      "translations": {
+        "en": "barn owl",
+        "de": "Schleiereule",
+        "it": "barbagianni",
+        "fr": "effraie des clochers",
+        "es": "lechuza común"
+      }
+    },
+    {
+      "id": "noun.ostrich",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "ostrich",
+        "de": "Strauß",
+        "it": "struzzo",
+        "fr": "autruche",
+        "es": "avestruz"
+      }
+    },
+    {
+      "id": "noun.emu",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "emu",
+        "de": "Emu",
+        "it": "emù",
+        "fr": "émeu",
+        "es": "emú"
+      }
+    },
+    {
+      "id": "noun.pelican",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "pelican",
+        "de": "Pelikan",
+        "it": "pellicano",
+        "fr": "pélican",
+        "es": "pelícano"
+      }
+    },
+    {
+      "id": "noun.puffin",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐧",
+      "translations": {
+        "en": "puffin",
+        "de": "Papageitaucher",
+        "it": "pulcinella di mare",
+        "fr": "macareux moine",
+        "es": "frailecillo atlántico"
+      }
+    },
+    {
+      "id": "noun.toucan",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "toucan",
+        "de": "Tukan",
+        "it": "tucano",
+        "fr": "toucan",
+        "es": "tucán"
+      }
+    },
+    {
+      "id": "noun.hummingbird",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "hummingbird",
+        "de": "Kolibri",
+        "it": "colibrì",
+        "fr": "colibri",
+        "es": "colibrí"
+      }
+    }
+  ]
+}

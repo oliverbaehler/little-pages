@@ -1,0 +1,531 @@
+{
+  "version": 1,
+  "id": "005-actions-and-opposites",
+  "source": {
+    "name": "Little Pages curated actions and descriptions",
+    "license": "Apache-2.0",
+    "attribution": "Original authored five-language dictionary forms with Unicode emoji cues. No conjugations or generated example sentences are supplied; physical processes and reflexive verbs retain their specific meanings."
+  },
+  "concepts": [
+    {
+      "id": "verb.balance",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "⚖️",
+      "translations": {
+        "en": "balance",
+        "de": "balancieren",
+        "it": "stare in equilibrio",
+        "fr": "garder l’équilibre",
+        "es": "mantener el equilibrio"
+      }
+    },
+    {
+      "id": "verb.weigh",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "⚖️",
+      "translations": {
+        "en": "weigh",
+        "de": "wiegen",
+        "it": "pesare",
+        "fr": "peser",
+        "es": "pesar"
+      }
+    },
+    {
+      "id": "verb.measure",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "📏",
+      "translations": {
+        "en": "measure",
+        "de": "messen",
+        "it": "misurare",
+        "fr": "mesurer",
+        "es": "medir"
+      }
+    },
+    {
+      "id": "verb.mix",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🥣",
+      "translations": {
+        "en": "mix",
+        "de": "mischen",
+        "it": "mescolare",
+        "fr": "mélanger",
+        "es": "mezclar"
+      }
+    },
+    {
+      "id": "verb.fold",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "📄",
+      "translations": {
+        "en": "fold",
+        "de": "falten",
+        "it": "piegare",
+        "fr": "plier",
+        "es": "doblar"
+      }
+    },
+    {
+      "id": "verb.glue",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🧴",
+      "translations": {
+        "en": "glue",
+        "de": "kleben",
+        "it": "incollare",
+        "fr": "coller",
+        "es": "pegar"
+      }
+    },
+    {
+      "id": "verb.dig",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "⛏️",
+      "translations": {
+        "en": "dig",
+        "de": "graben",
+        "it": "scavare",
+        "fr": "creuser",
+        "es": "cavar"
+      }
+    },
+    {
+      "id": "verb.hop",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🐇",
+      "translations": {
+        "en": "hop",
+        "de": "hüpfen",
+        "it": "saltellare",
+        "fr": "sautiller",
+        "es": "dar saltitos"
+      }
+    },
+    {
+      "id": "verb.slide",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🛝",
+      "translations": {
+        "en": "slide",
+        "de": "rutschen",
+        "it": "scivolare",
+        "fr": "glisser",
+        "es": "deslizarse"
+      }
+    },
+    {
+      "id": "verb.spin",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "💫",
+      "translations": {
+        "en": "spin",
+        "de": "sich drehen",
+        "it": "girare",
+        "fr": "tourner",
+        "es": "girar"
+      }
+    },
+    {
+      "id": "verb.float-water",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🛟",
+      "translations": {
+        "en": "float on water",
+        "de": "auf dem Wasser treiben",
+        "it": "galleggiare",
+        "fr": "flotter",
+        "es": "flotar"
+      }
+    },
+    {
+      "id": "verb.sink",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🪨",
+      "translations": {
+        "en": "sink",
+        "de": "sinken",
+        "it": "affondare",
+        "fr": "couler",
+        "es": "hundirse"
+      }
+    },
+    {
+      "id": "verb.melt",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🧊",
+      "translations": {
+        "en": "melt",
+        "de": "schmelzen",
+        "it": "sciogliersi",
+        "fr": "fondre",
+        "es": "derretirse"
+      }
+    },
+    {
+      "id": "verb.freeze",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🥶",
+      "translations": {
+        "en": "freeze",
+        "de": "gefrieren",
+        "it": "congelarsi",
+        "fr": "geler",
+        "es": "congelarse"
+      }
+    },
+    {
+      "id": "verb.boil",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "♨️",
+      "translations": {
+        "en": "boil",
+        "de": "kochen",
+        "it": "bollire",
+        "fr": "bouillir",
+        "es": "hervir"
+      }
+    },
+    {
+      "id": "verb.whistle",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "😗",
+      "translations": {
+        "en": "whistle",
+        "de": "pfeifen",
+        "it": "fischiare",
+        "fr": "siffler",
+        "es": "silbar"
+      }
+    },
+    {
+      "id": "verb.cough",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "😷",
+      "translations": {
+        "en": "cough",
+        "de": "husten",
+        "it": "tossire",
+        "fr": "tousser",
+        "es": "toser"
+      }
+    },
+    {
+      "id": "verb.snore",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "😴",
+      "translations": {
+        "en": "snore",
+        "de": "schnarchen",
+        "it": "russare",
+        "fr": "ronfler",
+        "es": "roncar"
+      }
+    },
+    {
+      "id": "verb.dream",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "💭",
+      "translations": {
+        "en": "dream",
+        "de": "träumen",
+        "it": "sognare",
+        "fr": "rêver",
+        "es": "soñar"
+      }
+    },
+    {
+      "id": "verb.forget",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🤔",
+      "translations": {
+        "en": "forget",
+        "de": "vergessen",
+        "it": "dimenticare",
+        "fr": "oublier",
+        "es": "olvidar"
+      }
+    },
+    {
+      "id": "verb.understand",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "💡",
+      "translations": {
+        "en": "understand",
+        "de": "verstehen",
+        "it": "capire",
+        "fr": "comprendre",
+        "es": "entender"
+      }
+    },
+    {
+      "id": "verb.explain",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🧑‍🏫",
+      "translations": {
+        "en": "explain",
+        "de": "erklären",
+        "it": "spiegare",
+        "fr": "expliquer",
+        "es": "explicar"
+      }
+    },
+    {
+      "id": "verb.practice",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🎯",
+      "translations": {
+        "en": "practice",
+        "de": "üben",
+        "it": "esercitarsi",
+        "fr": "s’exercer",
+        "es": "practicar"
+      }
+    },
+    {
+      "id": "verb.check",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "✅",
+      "translations": {
+        "en": "check",
+        "de": "überprüfen",
+        "it": "controllare",
+        "fr": "vérifier",
+        "es": "comprobar"
+      }
+    },
+    {
+      "id": "verb.win",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🏆",
+      "translations": {
+        "en": "win",
+        "de": "gewinnen",
+        "it": "vincere",
+        "fr": "gagner",
+        "es": "ganar"
+      }
+    },
+    {
+      "id": "verb.lose",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "😞",
+      "translations": {
+        "en": "lose",
+        "de": "verlieren",
+        "it": "perdere",
+        "fr": "perdre",
+        "es": "perder"
+      }
+    },
+    {
+      "id": "verb.swap",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🔄",
+      "translations": {
+        "en": "swap",
+        "de": "tauschen",
+        "it": "scambiare",
+        "fr": "échanger",
+        "es": "intercambiar"
+      }
+    },
+    {
+      "id": "verb.buy",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🛒",
+      "translations": {
+        "en": "buy",
+        "de": "kaufen",
+        "it": "comprare",
+        "fr": "acheter",
+        "es": "comprar"
+      }
+    },
+    {
+      "id": "verb.pay",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "💳",
+      "translations": {
+        "en": "pay",
+        "de": "bezahlen",
+        "it": "pagare",
+        "fr": "payer",
+        "es": "pagar"
+      }
+    },
+    {
+      "id": "verb.sell",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🏷️",
+      "translations": {
+        "en": "sell",
+        "de": "verkaufen",
+        "it": "vendere",
+        "fr": "vendre",
+        "es": "vender"
+      }
+    },
+    {
+      "id": "adjective.open",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🚪",
+      "translations": {
+        "en": "open",
+        "de": "offen",
+        "it": "aperto",
+        "fr": "ouvert",
+        "es": "abierto"
+      }
+    },
+    {
+      "id": "adjective.closed",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🔒",
+      "translations": {
+        "en": "closed",
+        "de": "geschlossen",
+        "it": "chiuso",
+        "fr": "fermé",
+        "es": "cerrado"
+      }
+    },
+    {
+      "id": "adjective.broken",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "💔",
+      "translations": {
+        "en": "broken",
+        "de": "kaputt",
+        "it": "rotto",
+        "fr": "cassé",
+        "es": "roto"
+      }
+    },
+    {
+      "id": "adjective.fresh",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🥬",
+      "translations": {
+        "en": "fresh",
+        "de": "frisch",
+        "it": "fresco",
+        "fr": "frais",
+        "es": "fresco"
+      }
+    },
+    {
+      "id": "adjective.deep",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🌊",
+      "translations": {
+        "en": "deep",
+        "de": "tief",
+        "it": "profondo",
+        "fr": "profond",
+        "es": "profundo"
+      }
+    },
+    {
+      "id": "adjective.flat",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "📏",
+      "translations": {
+        "en": "flat",
+        "de": "flach",
+        "it": "piatto",
+        "fr": "plat",
+        "es": "plano"
+      }
+    },
+    {
+      "id": "adjective.generous",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🎁",
+      "translations": {
+        "en": "generous",
+        "de": "großzügig",
+        "it": "generoso",
+        "fr": "généreux",
+        "es": "generoso"
+      }
+    },
+    {
+      "id": "adverb.gently",
+      "pos": "adverb",
+      "topic": "describing",
+      "emoji": "🪶",
+      "translations": {
+        "en": "gently",
+        "de": "sanft",
+        "it": "delicatamente",
+        "fr": "doucement",
+        "es": "suavemente"
+      }
+    },
+    {
+      "id": "adverb.loudly",
+      "pos": "adverb",
+      "topic": "describing",
+      "emoji": "📣",
+      "translations": {
+        "en": "loudly",
+        "de": "laut",
+        "it": "forte",
+        "fr": "fort",
+        "es": "fuerte"
+      }
+    },
+    {
+      "id": "adverb.safely",
+      "pos": "adverb",
+      "topic": "describing",
+      "emoji": "🦺",
+      "translations": {
+        "en": "safely",
+        "de": "sicher",
+        "it": "in sicurezza",
+        "fr": "en toute sécurité",
+        "es": "con seguridad"
+      }
+    }
+  ]
+}

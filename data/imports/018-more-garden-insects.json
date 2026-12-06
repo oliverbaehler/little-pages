@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "id": "018-more-garden-insects",
+  "source": {
+    "name": "Little Pages more garden bees, butterflies, and small insects",
+    "license": "Apache-2.0",
+    "attribution": "Original five-language animal labels with original SVG teaching illustrations in dist/animal-art.js. References support name and representative visible-feature review; third-party definitions and pictures are not copied. Illustrations are simplified examples, with representative adult or male plumage where appropriate. Emoji are fallback category cues.",
+    "references": [
+      "https://www.wildlifetrusts.org/wildlife-explorer/invertebrates",
+      "https://www.nabu.de/tiere-und-pflanzen/insekten-und-spinnen/",
+      "https://www.butterfly-conservation.org/butterflies",
+      "https://doi.org/10.2305/IUCN.UK.2025-1.RLTS.T174440A211430492.en",
+      "https://parconord.milano.it/scopri-il-parco/natura-del-parco/gli-animali/gli-insetti-del-parco-nord/",
+      "https://www.treccani.it/vocabolario/pentatomidi/"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "noun.carpenter-bee",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐝",
+      "translations": {
+        "en": "carpenter bee",
+        "de": "Holzbiene",
+        "it": "ape legnaiola",
+        "fr": "abeille charpentière",
+        "es": "abeja carpintera"
+      }
+    },
+    {
+      "id": "noun.mason-bee",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐝",
+      "translations": {
+        "en": "mason bee",
+        "de": "Mauerbiene",
+        "it": "osmia",
+        "fr": "osmie",
+        "es": "osmia"
+      }
+    },
+    {
+      "id": "noun.honeybee",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐝",
+      "translations": {
+        "en": "honeybee",
+        "de": "Honigbiene",
+        "it": "ape domestica",
+        "fr": "abeille mellifère",
+        "es": "abeja de la miel"
+      }
+    },
+    {
+      "id": "noun.red-admiral",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦋",
+      "translations": {
+        "en": "red admiral",
+        "de": "Admiral",
+        "it": "vanessa atalanta",
+        "fr": "vulcain",
+        "es": "atalanta"
+      }
+    },
+    {
+      "id": "noun.peacock-butterfly",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦋",
+      "translations": {
+        "en": "peacock butterfly",
+        "de": "Tagpfauenauge",
+        "it": "vanessa io",
+        "fr": "paon-du-jour",
+        "es": "mariposa pavo real"
+      }
+    },
+    {
+      "id": "noun.small-tortoiseshell",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦋",
+      "translations": {
+        "en": "small tortoiseshell",
+        "de": "Kleiner Fuchs",
+        "it": "vanessa dell’ortica",
+        "fr": "petite tortue",
+        "es": "ortiguera"
+      }
+    },
+    {
+      "id": "noun.large-white",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦋",
+      "translations": {
+        "en": "large white",
+        "de": "Großer Kohlweißling",
+        "it": "cavolaia maggiore",
+        "fr": "piéride du chou",
+        "es": "blanca de la col"
+      }
+    },
+    {
+      "id": "noun.swallowtail-butterfly",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦋",
+      "translations": {
+        "en": "swallowtail butterfly",
+        "de": "Schwalbenschwanz",
+        "it": "macaone",
+        "fr": "machaon",
+        "es": "macaón"
+      }
+    },
+    {
+      "id": "noun.painted-lady",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦋",
+      "translations": {
+        "en": "painted lady",
+        "de": "Distelfalter",
+        "it": "vanessa del cardo",
+        "fr": "belle-dame",
+        "es": "vanesa de los cardos"
+      }
+    },
+    {
+      "id": "noun.common-blue",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦋",
+      "translations": {
+        "en": "common blue",
+        "de": "Hauhechelbläuling",
+        "it": "argo azzurro",
+        "fr": "azuré de la bugrane",
+        "es": "ícaro"
+      }
+    },
+    {
+      "id": "noun.weevil",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪲",
+      "translations": {
+        "en": "weevil",
+        "de": "Rüsselkäfer",
+        "it": "punteruolo",
+        "fr": "charançon",
+        "es": "gorgojo"
+      }
+    },
+    {
+      "id": "noun.rhinoceros-beetle",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪲",
+      "translations": {
+        "en": "rhinoceros beetle",
+        "de": "Nashornkäfer",
+        "it": "scarabeo rinoceronte",
+        "fr": "scarabée rhinocéros",
+        "es": "escarabajo rinoceronte"
+      }
+    },
+    {
+      "id": "noun.shield-bug",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪲",
+      "translations": {
+        "en": "shield bug",
+        "de": "Baumwanze",
+        "it": "pentatomide",
+        "fr": "pentatome",
+        "es": "pentatómido"
+      }
+    },
+    {
+      "id": "noun.firebug",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪲",
+      "translations": {
+        "en": "firebug",
+        "de": "Feuerwanze",
+        "it": "cimice rosso-nera",
+        "fr": "gendarme",
+        "es": "chinche de la malva"
+      }
+    },
+    {
+      "id": "noun.antlion",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪰",
+      "translations": {
+        "en": "antlion",
+        "de": "Ameisenlöwe",
+        "it": "formicaleone",
+        "fr": "fourmilion",
+        "es": "hormiga león"
+      }
+    },
+    {
+      "id": "noun.mosquito-larva",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐛",
+      "translations": {
+        "en": "mosquito larva",
+        "de": "Mückenlarve",
+        "it": "larva di zanzara",
+        "fr": "larve de moustique",
+        "es": "larva de mosquito"
+      }
+    }
+  ]
+}

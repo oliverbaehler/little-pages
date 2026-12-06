@@ -1,0 +1,2891 @@
+{
+  "version": 1,
+  "id": "025-countries-and-swiss-cantons",
+  "source": {
+    "name": "Little Pages countries and Swiss cantons",
+    "license": "Unicode-3.0; public-domain national flags and official cantonal insignia",
+    "attribution": "Country labels from Unicode CLDR/ICU; canton proper names reviewed from CLDR subdivisions with official Swiss German orthography. All concepts have complete local SVG flags/coats of arms. Asset provenance, authors, source URLs, licenses, hashes, and modifications are retained in data/geography.json and dist/assets/geography/CREDITS.json.",
+    "references": [
+      "https://www.un.org/en/about-us/member-states",
+      "https://www.un.org/en/node/123012",
+      "https://www.unicode.org/license.txt",
+      "https://commons.wikimedia.org/wiki/Flags_and_arms_of_cantons_of_Switzerland",
+      "https://github.com/hampusborgos/country-flags/blob/c09927e63705529bbf59ca6684cd9b23225dddad/README.md"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "noun.canton-zh",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Zürich",
+        "de": "Zürich",
+        "it": "Zurigo",
+        "fr": "Zurich",
+        "es": "Zúrich"
+      }
+    },
+    {
+      "id": "noun.canton-be",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Bern",
+        "de": "Bern",
+        "it": "Berna",
+        "fr": "Berne",
+        "es": "Berna"
+      }
+    },
+    {
+      "id": "noun.canton-lu",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Lucerne",
+        "de": "Luzern",
+        "it": "Lucerna",
+        "fr": "Lucerne",
+        "es": "Lucerna"
+      }
+    },
+    {
+      "id": "noun.canton-ur",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Uri",
+        "de": "Uri",
+        "it": "Uri",
+        "fr": "Uri",
+        "es": "Uri"
+      }
+    },
+    {
+      "id": "noun.canton-sz",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Schwyz",
+        "de": "Schwyz",
+        "it": "Svitto",
+        "fr": "Schwytz",
+        "es": "Schwyz"
+      }
+    },
+    {
+      "id": "noun.canton-ow",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Obwalden",
+        "de": "Obwalden",
+        "it": "Obvaldo",
+        "fr": "Obwald",
+        "es": "Obwalden"
+      }
+    },
+    {
+      "id": "noun.canton-nw",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Nidwalden",
+        "de": "Nidwalden",
+        "it": "Nidvaldo",
+        "fr": "Nidwald",
+        "es": "Nidwalden"
+      }
+    },
+    {
+      "id": "noun.canton-gl",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Glarus",
+        "de": "Glarus",
+        "it": "Glarona",
+        "fr": "Glaris",
+        "es": "Glaris"
+      }
+    },
+    {
+      "id": "noun.canton-zg",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Zug",
+        "de": "Zug",
+        "it": "Zugo",
+        "fr": "Zoug",
+        "es": "Zug"
+      }
+    },
+    {
+      "id": "noun.canton-fr",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Fribourg",
+        "de": "Freiburg",
+        "it": "Friburgo",
+        "fr": "Fribourg",
+        "es": "Friburgo"
+      }
+    },
+    {
+      "id": "noun.canton-so",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Solothurn",
+        "de": "Solothurn",
+        "it": "Soletta",
+        "fr": "Soleure",
+        "es": "Soleura"
+      }
+    },
+    {
+      "id": "noun.canton-bs",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Basel-Stadt",
+        "de": "Basel-Stadt",
+        "it": "Basilea Città",
+        "fr": "Bâle-Ville",
+        "es": "Basilea-Ciudad"
+      }
+    },
+    {
+      "id": "noun.canton-bl",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Basel-Landschaft",
+        "de": "Basel-Landschaft",
+        "it": "Basilea Campagna",
+        "fr": "Bâle-Campagne",
+        "es": "Basilea-Campiña"
+      }
+    },
+    {
+      "id": "noun.canton-sh",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Schaffhausen",
+        "de": "Schaffhausen",
+        "it": "Sciaffusa",
+        "fr": "Schaffhouse",
+        "es": "Schaffhausen"
+      }
+    },
+    {
+      "id": "noun.canton-ar",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Appenzell Ausserrhoden",
+        "de": "Appenzell Ausserrhoden",
+        "it": "Appenzello Esterno",
+        "fr": "Appenzell Rhodes-Extérieures",
+        "es": "Appenzell Rodas Exteriores"
+      }
+    },
+    {
+      "id": "noun.canton-ai",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Appenzell Innerrhoden",
+        "de": "Appenzell Innerrhoden",
+        "it": "Appenzello Interno",
+        "fr": "Appenzell Rhodes-Intérieures",
+        "es": "Appenzell Rodas Interiores"
+      }
+    },
+    {
+      "id": "noun.canton-sg",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "St. Gallen",
+        "de": "St. Gallen",
+        "it": "San Gallo",
+        "fr": "Saint-Gall",
+        "es": "San Galo"
+      }
+    },
+    {
+      "id": "noun.canton-gr",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Graubünden",
+        "de": "Graubünden",
+        "it": "Grigioni",
+        "fr": "Grisons",
+        "es": "Grisones"
+      }
+    },
+    {
+      "id": "noun.canton-ag",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Aargau",
+        "de": "Aargau",
+        "it": "Argovia",
+        "fr": "Argovie",
+        "es": "Argovia"
+      }
+    },
+    {
+      "id": "noun.canton-tg",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Thurgau",
+        "de": "Thurgau",
+        "it": "Turgovia",
+        "fr": "Thurgovie",
+        "es": "Turgovia"
+      }
+    },
+    {
+      "id": "noun.canton-ti",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Ticino",
+        "de": "Tessin",
+        "it": "Ticino",
+        "fr": "Tessin",
+        "es": "Tesino"
+      }
+    },
+    {
+      "id": "noun.canton-vd",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Vaud",
+        "de": "Waadt",
+        "it": "Vaud",
+        "fr": "Vaud",
+        "es": "Vaud"
+      }
+    },
+    {
+      "id": "noun.canton-vs",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Valais",
+        "de": "Wallis",
+        "it": "Vallese",
+        "fr": "Valais",
+        "es": "Valais"
+      }
+    },
+    {
+      "id": "noun.canton-ne",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Neuchâtel",
+        "de": "Neuenburg",
+        "it": "Neuchâtel",
+        "fr": "Neuchâtel",
+        "es": "Neuchâtel"
+      }
+    },
+    {
+      "id": "noun.canton-ge",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Geneva",
+        "de": "Genf",
+        "it": "Ginevra",
+        "fr": "Genève",
+        "es": "Ginebra"
+      }
+    },
+    {
+      "id": "noun.canton-ju",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "Jura",
+        "de": "Jura",
+        "it": "Giura",
+        "fr": "Jura",
+        "es": "Jura"
+      }
+    },
+    {
+      "id": "noun.country-ad",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇦🇩",
+      "translations": {
+        "en": "Andorra",
+        "de": "Andorra",
+        "it": "Andorra",
+        "fr": "Andorre",
+        "es": "Andorra"
+      }
+    },
+    {
+      "id": "noun.country-ae",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇦🇪",
+      "translations": {
+        "en": "United Arab Emirates",
+        "de": "Vereinigte Arabische Emirate",
+        "it": "Emirati Arabi Uniti",
+        "fr": "Émirats arabes unis",
+        "es": "Emiratos Árabes Unidos"
+      }
+    },
+    {
+      "id": "noun.country-af",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇦🇫",
+      "translations": {
+        "en": "Afghanistan",
+        "de": "Afghanistan",
+        "it": "Afghanistan",
+        "fr": "Afghanistan",
+        "es": "Afganistán"
+      }
+    },
+    {
+      "id": "noun.country-ag",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇦🇬",
+      "translations": {
+        "en": "Antigua & Barbuda",
+        "de": "Antigua und Barbuda",
+        "it": "Antigua e Barbuda",
+        "fr": "Antigua-et-Barbuda",
+        "es": "Antigua y Barbuda"
+      }
+    },
+    {
+      "id": "noun.country-al",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇦🇱",
+      "translations": {
+        "en": "Albania",
+        "de": "Albanien",
+        "it": "Albania",
+        "fr": "Albanie",
+        "es": "Albania"
+      }
+    },
+    {
+      "id": "noun.country-am",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇦🇲",
+      "translations": {
+        "en": "Armenia",
+        "de": "Armenien",
+        "it": "Armenia",
+        "fr": "Arménie",
+        "es": "Armenia"
+      }
+    },
+    {
+      "id": "noun.country-ao",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇦🇴",
+      "translations": {
+        "en": "Angola",
+        "de": "Angola",
+        "it": "Angola",
+        "fr": "Angola",
+        "es": "Angola"
+      }
+    },
+    {
+      "id": "noun.country-ar",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇦🇷",
+      "translations": {
+        "en": "Argentina",
+        "de": "Argentinien",
+        "it": "Argentina",
+        "fr": "Argentine",
+        "es": "Argentina"
+      }
+    },
+    {
+      "id": "noun.country-at",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇦🇹",
+      "translations": {
+        "en": "Austria",
+        "de": "Österreich",
+        "it": "Austria",
+        "fr": "Autriche",
+        "es": "Austria"
+      }
+    },
+    {
+      "id": "noun.country-au",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇦🇺",
+      "translations": {
+        "en": "Australia",
+        "de": "Australien",
+        "it": "Australia",
+        "fr": "Australie",
+        "es": "Australia"
+      }
+    },
+    {
+      "id": "noun.country-az",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇦🇿",
+      "translations": {
+        "en": "Azerbaijan",
+        "de": "Aserbaidschan",
+        "it": "Azerbaigian",
+        "fr": "Azerbaïdjan",
+        "es": "Azerbaiyán"
+      }
+    },
+    {
+      "id": "noun.country-ba",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇧🇦",
+      "translations": {
+        "en": "Bosnia & Herzegovina",
+        "de": "Bosnien und Herzegowina",
+        "it": "Bosnia ed Erzegovina",
+        "fr": "Bosnie-Herzégovine",
+        "es": "Bosnia y Herzegovina"
+      }
+    },
+    {
+      "id": "noun.country-bb",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇧🇧",
+      "translations": {
+        "en": "Barbados",
+        "de": "Barbados",
+        "it": "Barbados",
+        "fr": "Barbade",
+        "es": "Barbados"
+      }
+    },
+    {
+      "id": "noun.country-bd",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇧🇩",
+      "translations": {
+        "en": "Bangladesh",
+        "de": "Bangladesch",
+        "it": "Bangladesh",
+        "fr": "Bangladesh",
+        "es": "Bangladés"
+      }
+    },
+    {
+      "id": "noun.country-be",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇧🇪",
+      "translations": {
+        "en": "Belgium",
+        "de": "Belgien",
+        "it": "Belgio",
+        "fr": "Belgique",
+        "es": "Bélgica"
+      }
+    },
+    {
+      "id": "noun.country-bf",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇧🇫",
+      "translations": {
+        "en": "Burkina Faso",
+        "de": "Burkina Faso",
+        "it": "Burkina Faso",
+        "fr": "Burkina Faso",
+        "es": "Burkina Faso"
+      }
+    },
+    {
+      "id": "noun.country-bg",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇧🇬",
+      "translations": {
+        "en": "Bulgaria",
+        "de": "Bulgarien",
+        "it": "Bulgaria",
+        "fr": "Bulgarie",
+        "es": "Bulgaria"
+      }
+    },
+    {
+      "id": "noun.country-bh",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇧🇭",
+      "translations": {
+        "en": "Bahrain",
+        "de": "Bahrain",
+        "it": "Bahrein",
+        "fr": "Bahreïn",
+        "es": "Baréin"
+      }
+    },
+    {
+      "id": "noun.country-bi",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇧🇮",
+      "translations": {
+        "en": "Burundi",
+        "de": "Burundi",
+        "it": "Burundi",
+        "fr": "Burundi",
+        "es": "Burundi"
+      }
+    },
+    {
+      "id": "noun.country-bj",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇧🇯",
+      "translations": {
+        "en": "Benin",
+        "de": "Benin",
+        "it": "Benin",
+        "fr": "Bénin",
+        "es": "Benín"
+      }
+    },
+    {
+      "id": "noun.country-bn",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇧🇳",
+      "translations": {
+        "en": "Brunei",
+        "de": "Brunei Darussalam",
+        "it": "Brunei",
+        "fr": "Brunei",
+        "es": "Brunéi"
+      }
+    },
+    {
+      "id": "noun.country-bo",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇧🇴",
+      "translations": {
+        "en": "Bolivia",
+        "de": "Bolivien",
+        "it": "Bolivia",
+        "fr": "Bolivie",
+        "es": "Bolivia"
+      }
+    },
+    {
+      "id": "noun.country-br",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇧🇷",
+      "translations": {
+        "en": "Brazil",
+        "de": "Brasilien",
+        "it": "Brasile",
+        "fr": "Brésil",
+        "es": "Brasil"
+      }
+    },
+    {
+      "id": "noun.country-bs",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇧🇸",
+      "translations": {
+        "en": "Bahamas",
+        "de": "Bahamas",
+        "it": "Bahamas",
+        "fr": "Bahamas",
+        "es": "Bahamas"
+      }
+    },
+    {
+      "id": "noun.country-bt",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇧🇹",
+      "translations": {
+        "en": "Bhutan",
+        "de": "Bhutan",
+        "it": "Bhutan",
+        "fr": "Bhoutan",
+        "es": "Bután"
+      }
+    },
+    {
+      "id": "noun.country-bw",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇧🇼",
+      "translations": {
+        "en": "Botswana",
+        "de": "Botsuana",
+        "it": "Botswana",
+        "fr": "Botswana",
+        "es": "Botsuana"
+      }
+    },
+    {
+      "id": "noun.country-by",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇧🇾",
+      "translations": {
+        "en": "Belarus",
+        "de": "Belarus",
+        "it": "Bielorussia",
+        "fr": "Biélorussie",
+        "es": "Bielorrusia"
+      }
+    },
+    {
+      "id": "noun.country-bz",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇧🇿",
+      "translations": {
+        "en": "Belize",
+        "de": "Belize",
+        "it": "Belize",
+        "fr": "Belize",
+        "es": "Belice"
+      }
+    },
+    {
+      "id": "noun.country-ca",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇨🇦",
+      "translations": {
+        "en": "Canada",
+        "de": "Kanada",
+        "it": "Canada",
+        "fr": "Canada",
+        "es": "Canadá"
+      }
+    },
+    {
+      "id": "noun.country-cd",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇨🇩",
+      "translations": {
+        "en": "Congo - Kinshasa",
+        "de": "Kongo-Kinshasa",
+        "it": "Congo - Kinshasa",
+        "fr": "Congo-Kinshasa",
+        "es": "República Democrática del Congo"
+      }
+    },
+    {
+      "id": "noun.country-cf",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇨🇫",
+      "translations": {
+        "en": "Central African Republic",
+        "de": "Zentralafrikanische Republik",
+        "it": "Repubblica Centrafricana",
+        "fr": "République centrafricaine",
+        "es": "República Centroafricana"
+      }
+    },
+    {
+      "id": "noun.country-cg",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇨🇬",
+      "translations": {
+        "en": "Congo - Brazzaville",
+        "de": "Kongo-Brazzaville",
+        "it": "Congo-Brazzaville",
+        "fr": "Congo-Brazzaville",
+        "es": "Congo"
+      }
+    },
+    {
+      "id": "noun.country-ch",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇨🇭",
+      "translations": {
+        "en": "Switzerland",
+        "de": "Schweiz",
+        "it": "Svizzera",
+        "fr": "Suisse",
+        "es": "Suiza"
+      }
+    },
+    {
+      "id": "noun.country-ci",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇨🇮",
+      "translations": {
+        "en": "Côte d’Ivoire",
+        "de": "Côte d’Ivoire",
+        "it": "Costa d’Avorio",
+        "fr": "Côte d’Ivoire",
+        "es": "Côte d’Ivoire"
+      }
+    },
+    {
+      "id": "noun.country-cl",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇨🇱",
+      "translations": {
+        "en": "Chile",
+        "de": "Chile",
+        "it": "Cile",
+        "fr": "Chili",
+        "es": "Chile"
+      }
+    },
+    {
+      "id": "noun.country-cm",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇨🇲",
+      "translations": {
+        "en": "Cameroon",
+        "de": "Kamerun",
+        "it": "Camerun",
+        "fr": "Cameroun",
+        "es": "Camerún"
+      }
+    },
+    {
+      "id": "noun.country-cn",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇨🇳",
+      "translations": {
+        "en": "China",
+        "de": "China",
+        "it": "Cina",
+        "fr": "Chine",
+        "es": "China"
+      }
+    },
+    {
+      "id": "noun.country-co",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇨🇴",
+      "translations": {
+        "en": "Colombia",
+        "de": "Kolumbien",
+        "it": "Colombia",
+        "fr": "Colombie",
+        "es": "Colombia"
+      }
+    },
+    {
+      "id": "noun.country-cr",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇨🇷",
+      "translations": {
+        "en": "Costa Rica",
+        "de": "Costa Rica",
+        "it": "Costa Rica",
+        "fr": "Costa Rica",
+        "es": "Costa Rica"
+      }
+    },
+    {
+      "id": "noun.country-cu",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇨🇺",
+      "translations": {
+        "en": "Cuba",
+        "de": "Kuba",
+        "it": "Cuba",
+        "fr": "Cuba",
+        "es": "Cuba"
+      }
+    },
+    {
+      "id": "noun.country-cv",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇨🇻",
+      "translations": {
+        "en": "Cape Verde",
+        "de": "Cabo Verde",
+        "it": "Capo Verde",
+        "fr": "Cap-Vert",
+        "es": "Cabo Verde"
+      }
+    },
+    {
+      "id": "noun.country-cy",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇨🇾",
+      "translations": {
+        "en": "Cyprus",
+        "de": "Zypern",
+        "it": "Cipro",
+        "fr": "Chypre",
+        "es": "Chipre"
+      }
+    },
+    {
+      "id": "noun.country-cz",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇨🇿",
+      "translations": {
+        "en": "Czechia",
+        "de": "Tschechien",
+        "it": "Cechia",
+        "fr": "Tchéquie",
+        "es": "Chequia"
+      }
+    },
+    {
+      "id": "noun.country-de",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇩🇪",
+      "translations": {
+        "en": "Germany",
+        "de": "Deutschland",
+        "it": "Germania",
+        "fr": "Allemagne",
+        "es": "Alemania"
+      }
+    },
+    {
+      "id": "noun.country-dj",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇩🇯",
+      "translations": {
+        "en": "Djibouti",
+        "de": "Dschibuti",
+        "it": "Gibuti",
+        "fr": "Djibouti",
+        "es": "Yibuti"
+      }
+    },
+    {
+      "id": "noun.country-dk",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇩🇰",
+      "translations": {
+        "en": "Denmark",
+        "de": "Dänemark",
+        "it": "Danimarca",
+        "fr": "Danemark",
+        "es": "Dinamarca"
+      }
+    },
+    {
+      "id": "noun.country-dm",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇩🇲",
+      "translations": {
+        "en": "Dominica",
+        "de": "Dominica",
+        "it": "Dominica",
+        "fr": "Dominique",
+        "es": "Dominica"
+      }
+    },
+    {
+      "id": "noun.country-do",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇩🇴",
+      "translations": {
+        "en": "Dominican Republic",
+        "de": "Dominikanische Republik",
+        "it": "Repubblica Dominicana",
+        "fr": "République dominicaine",
+        "es": "República Dominicana"
+      }
+    },
+    {
+      "id": "noun.country-dz",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇩🇿",
+      "translations": {
+        "en": "Algeria",
+        "de": "Algerien",
+        "it": "Algeria",
+        "fr": "Algérie",
+        "es": "Argelia"
+      }
+    },
+    {
+      "id": "noun.country-ec",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇪🇨",
+      "translations": {
+        "en": "Ecuador",
+        "de": "Ecuador",
+        "it": "Ecuador",
+        "fr": "Équateur",
+        "es": "Ecuador"
+      }
+    },
+    {
+      "id": "noun.country-ee",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇪🇪",
+      "translations": {
+        "en": "Estonia",
+        "de": "Estland",
+        "it": "Estonia",
+        "fr": "Estonie",
+        "es": "Estonia"
+      }
+    },
+    {
+      "id": "noun.country-eg",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇪🇬",
+      "translations": {
+        "en": "Egypt",
+        "de": "Ägypten",
+        "it": "Egitto",
+        "fr": "Égypte",
+        "es": "Egipto"
+      }
+    },
+    {
+      "id": "noun.country-er",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇪🇷",
+      "translations": {
+        "en": "Eritrea",
+        "de": "Eritrea",
+        "it": "Eritrea",
+        "fr": "Érythrée",
+        "es": "Eritrea"
+      }
+    },
+    {
+      "id": "noun.country-es",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇪🇸",
+      "translations": {
+        "en": "Spain",
+        "de": "Spanien",
+        "it": "Spagna",
+        "fr": "Espagne",
+        "es": "España"
+      }
+    },
+    {
+      "id": "noun.country-et",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇪🇹",
+      "translations": {
+        "en": "Ethiopia",
+        "de": "Äthiopien",
+        "it": "Etiopia",
+        "fr": "Éthiopie",
+        "es": "Etiopía"
+      }
+    },
+    {
+      "id": "noun.country-fi",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇫🇮",
+      "translations": {
+        "en": "Finland",
+        "de": "Finnland",
+        "it": "Finlandia",
+        "fr": "Finlande",
+        "es": "Finlandia"
+      }
+    },
+    {
+      "id": "noun.country-fj",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇫🇯",
+      "translations": {
+        "en": "Fiji",
+        "de": "Fidschi",
+        "it": "Figi",
+        "fr": "Fidji",
+        "es": "Fiyi"
+      }
+    },
+    {
+      "id": "noun.country-fm",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇫🇲",
+      "translations": {
+        "en": "Micronesia",
+        "de": "Mikronesien",
+        "it": "Micronesia",
+        "fr": "Micronésie",
+        "es": "Micronesia"
+      }
+    },
+    {
+      "id": "noun.country-fr",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇫🇷",
+      "translations": {
+        "en": "France",
+        "de": "Frankreich",
+        "it": "Francia",
+        "fr": "France",
+        "es": "Francia"
+      }
+    },
+    {
+      "id": "noun.country-ga",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇬🇦",
+      "translations": {
+        "en": "Gabon",
+        "de": "Gabun",
+        "it": "Gabon",
+        "fr": "Gabon",
+        "es": "Gabón"
+      }
+    },
+    {
+      "id": "noun.country-gb",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇬🇧",
+      "translations": {
+        "en": "United Kingdom",
+        "de": "Vereinigtes Königreich",
+        "it": "Regno Unito",
+        "fr": "Royaume-Uni",
+        "es": "Reino Unido"
+      }
+    },
+    {
+      "id": "noun.country-gd",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇬🇩",
+      "translations": {
+        "en": "Grenada",
+        "de": "Grenada",
+        "it": "Grenada",
+        "fr": "Grenade",
+        "es": "Granada"
+      }
+    },
+    {
+      "id": "noun.country-ge",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇬🇪",
+      "translations": {
+        "en": "Georgia",
+        "de": "Georgien",
+        "it": "Georgia",
+        "fr": "Géorgie",
+        "es": "Georgia"
+      }
+    },
+    {
+      "id": "noun.country-gh",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇬🇭",
+      "translations": {
+        "en": "Ghana",
+        "de": "Ghana",
+        "it": "Ghana",
+        "fr": "Ghana",
+        "es": "Ghana"
+      }
+    },
+    {
+      "id": "noun.country-gm",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇬🇲",
+      "translations": {
+        "en": "Gambia",
+        "de": "Gambia",
+        "it": "Gambia",
+        "fr": "Gambie",
+        "es": "Gambia"
+      }
+    },
+    {
+      "id": "noun.country-gn",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇬🇳",
+      "translations": {
+        "en": "Guinea",
+        "de": "Guinea",
+        "it": "Guinea",
+        "fr": "Guinée",
+        "es": "Guinea"
+      }
+    },
+    {
+      "id": "noun.country-gq",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇬🇶",
+      "translations": {
+        "en": "Equatorial Guinea",
+        "de": "Äquatorialguinea",
+        "it": "Guinea Equatoriale",
+        "fr": "Guinée équatoriale",
+        "es": "Guinea Ecuatorial"
+      }
+    },
+    {
+      "id": "noun.country-gr",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇬🇷",
+      "translations": {
+        "en": "Greece",
+        "de": "Griechenland",
+        "it": "Grecia",
+        "fr": "Grèce",
+        "es": "Grecia"
+      }
+    },
+    {
+      "id": "noun.country-gt",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇬🇹",
+      "translations": {
+        "en": "Guatemala",
+        "de": "Guatemala",
+        "it": "Guatemala",
+        "fr": "Guatemala",
+        "es": "Guatemala"
+      }
+    },
+    {
+      "id": "noun.country-gw",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇬🇼",
+      "translations": {
+        "en": "Guinea-Bissau",
+        "de": "Guinea-Bissau",
+        "it": "Guinea-Bissau",
+        "fr": "Guinée-Bissau",
+        "es": "Guinea-Bisáu"
+      }
+    },
+    {
+      "id": "noun.country-gy",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇬🇾",
+      "translations": {
+        "en": "Guyana",
+        "de": "Guyana",
+        "it": "Guyana",
+        "fr": "Guyana",
+        "es": "Guyana"
+      }
+    },
+    {
+      "id": "noun.country-hn",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇭🇳",
+      "translations": {
+        "en": "Honduras",
+        "de": "Honduras",
+        "it": "Honduras",
+        "fr": "Honduras",
+        "es": "Honduras"
+      }
+    },
+    {
+      "id": "noun.country-hr",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇭🇷",
+      "translations": {
+        "en": "Croatia",
+        "de": "Kroatien",
+        "it": "Croazia",
+        "fr": "Croatie",
+        "es": "Croacia"
+      }
+    },
+    {
+      "id": "noun.country-ht",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇭🇹",
+      "translations": {
+        "en": "Haiti",
+        "de": "Haiti",
+        "it": "Haiti",
+        "fr": "Haïti",
+        "es": "Haití"
+      }
+    },
+    {
+      "id": "noun.country-hu",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇭🇺",
+      "translations": {
+        "en": "Hungary",
+        "de": "Ungarn",
+        "it": "Ungheria",
+        "fr": "Hongrie",
+        "es": "Hungría"
+      }
+    },
+    {
+      "id": "noun.country-id",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇮🇩",
+      "translations": {
+        "en": "Indonesia",
+        "de": "Indonesien",
+        "it": "Indonesia",
+        "fr": "Indonésie",
+        "es": "Indonesia"
+      }
+    },
+    {
+      "id": "noun.country-ie",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇮🇪",
+      "translations": {
+        "en": "Ireland",
+        "de": "Irland",
+        "it": "Irlanda",
+        "fr": "Irlande",
+        "es": "Irlanda"
+      }
+    },
+    {
+      "id": "noun.country-il",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇮🇱",
+      "translations": {
+        "en": "Israel",
+        "de": "Israel",
+        "it": "Israele",
+        "fr": "Israël",
+        "es": "Israel"
+      }
+    },
+    {
+      "id": "noun.country-in",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇮🇳",
+      "translations": {
+        "en": "India",
+        "de": "Indien",
+        "it": "India",
+        "fr": "Inde",
+        "es": "India"
+      }
+    },
+    {
+      "id": "noun.country-iq",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇮🇶",
+      "translations": {
+        "en": "Iraq",
+        "de": "Irak",
+        "it": "Iraq",
+        "fr": "Irak",
+        "es": "Irak"
+      }
+    },
+    {
+      "id": "noun.country-ir",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇮🇷",
+      "translations": {
+        "en": "Iran",
+        "de": "Iran",
+        "it": "Iran",
+        "fr": "Iran",
+        "es": "Irán"
+      }
+    },
+    {
+      "id": "noun.country-is",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇮🇸",
+      "translations": {
+        "en": "Iceland",
+        "de": "Island",
+        "it": "Islanda",
+        "fr": "Islande",
+        "es": "Islandia"
+      }
+    },
+    {
+      "id": "noun.country-it",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇮🇹",
+      "translations": {
+        "en": "Italy",
+        "de": "Italien",
+        "it": "Italia",
+        "fr": "Italie",
+        "es": "Italia"
+      }
+    },
+    {
+      "id": "noun.country-jm",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇯🇲",
+      "translations": {
+        "en": "Jamaica",
+        "de": "Jamaika",
+        "it": "Giamaica",
+        "fr": "Jamaïque",
+        "es": "Jamaica"
+      }
+    },
+    {
+      "id": "noun.country-jo",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇯🇴",
+      "translations": {
+        "en": "Jordan",
+        "de": "Jordanien",
+        "it": "Giordania",
+        "fr": "Jordanie",
+        "es": "Jordania"
+      }
+    },
+    {
+      "id": "noun.country-jp",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇯🇵",
+      "translations": {
+        "en": "Japan",
+        "de": "Japan",
+        "it": "Giappone",
+        "fr": "Japon",
+        "es": "Japón"
+      }
+    },
+    {
+      "id": "noun.country-ke",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇰🇪",
+      "translations": {
+        "en": "Kenya",
+        "de": "Kenia",
+        "it": "Kenya",
+        "fr": "Kenya",
+        "es": "Kenia"
+      }
+    },
+    {
+      "id": "noun.country-kg",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇰🇬",
+      "translations": {
+        "en": "Kyrgyzstan",
+        "de": "Kirgisistan",
+        "it": "Kirghizistan",
+        "fr": "Kirghizstan",
+        "es": "Kirguistán"
+      }
+    },
+    {
+      "id": "noun.country-kh",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇰🇭",
+      "translations": {
+        "en": "Cambodia",
+        "de": "Kambodscha",
+        "it": "Cambogia",
+        "fr": "Cambodge",
+        "es": "Camboya"
+      }
+    },
+    {
+      "id": "noun.country-ki",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇰🇮",
+      "translations": {
+        "en": "Kiribati",
+        "de": "Kiribati",
+        "it": "Kiribati",
+        "fr": "Kiribati",
+        "es": "Kiribati"
+      }
+    },
+    {
+      "id": "noun.country-km",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇰🇲",
+      "translations": {
+        "en": "Comoros",
+        "de": "Komoren",
+        "it": "Comore",
+        "fr": "Comores",
+        "es": "Comoras"
+      }
+    },
+    {
+      "id": "noun.country-kn",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇰🇳",
+      "translations": {
+        "en": "St. Kitts & Nevis",
+        "de": "St. Kitts und Nevis",
+        "it": "Saint Kitts e Nevis",
+        "fr": "Saint-Christophe-et-Niévès",
+        "es": "San Cristóbal y Nieves"
+      }
+    },
+    {
+      "id": "noun.country-kp",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇰🇵",
+      "translations": {
+        "en": "North Korea",
+        "de": "Nordkorea",
+        "it": "Corea del Nord",
+        "fr": "Corée du Nord",
+        "es": "Corea del Norte"
+      }
+    },
+    {
+      "id": "noun.country-kr",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇰🇷",
+      "translations": {
+        "en": "South Korea",
+        "de": "Südkorea",
+        "it": "Corea del Sud",
+        "fr": "Corée du Sud",
+        "es": "Corea del Sur"
+      }
+    },
+    {
+      "id": "noun.country-kw",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇰🇼",
+      "translations": {
+        "en": "Kuwait",
+        "de": "Kuwait",
+        "it": "Kuwait",
+        "fr": "Koweït",
+        "es": "Kuwait"
+      }
+    },
+    {
+      "id": "noun.country-kz",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇰🇿",
+      "translations": {
+        "en": "Kazakhstan",
+        "de": "Kasachstan",
+        "it": "Kazakistan",
+        "fr": "Kazakhstan",
+        "es": "Kazajistán"
+      }
+    },
+    {
+      "id": "noun.country-la",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇱🇦",
+      "translations": {
+        "en": "Laos",
+        "de": "Laos",
+        "it": "Laos",
+        "fr": "Laos",
+        "es": "Laos"
+      }
+    },
+    {
+      "id": "noun.country-lb",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇱🇧",
+      "translations": {
+        "en": "Lebanon",
+        "de": "Libanon",
+        "it": "Libano",
+        "fr": "Liban",
+        "es": "Líbano"
+      }
+    },
+    {
+      "id": "noun.country-lc",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇱🇨",
+      "translations": {
+        "en": "St. Lucia",
+        "de": "St. Lucia",
+        "it": "Saint Lucia",
+        "fr": "Sainte-Lucie",
+        "es": "Santa Lucía"
+      }
+    },
+    {
+      "id": "noun.country-li",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇱🇮",
+      "translations": {
+        "en": "Liechtenstein",
+        "de": "Liechtenstein",
+        "it": "Liechtenstein",
+        "fr": "Liechtenstein",
+        "es": "Liechtenstein"
+      }
+    },
+    {
+      "id": "noun.country-lk",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇱🇰",
+      "translations": {
+        "en": "Sri Lanka",
+        "de": "Sri Lanka",
+        "it": "Sri Lanka",
+        "fr": "Sri Lanka",
+        "es": "Sri Lanka"
+      }
+    },
+    {
+      "id": "noun.country-lr",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇱🇷",
+      "translations": {
+        "en": "Liberia",
+        "de": "Liberia",
+        "it": "Liberia",
+        "fr": "Liberia",
+        "es": "Liberia"
+      }
+    },
+    {
+      "id": "noun.country-ls",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇱🇸",
+      "translations": {
+        "en": "Lesotho",
+        "de": "Lesotho",
+        "it": "Lesotho",
+        "fr": "Lesotho",
+        "es": "Lesoto"
+      }
+    },
+    {
+      "id": "noun.country-lt",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇱🇹",
+      "translations": {
+        "en": "Lithuania",
+        "de": "Litauen",
+        "it": "Lituania",
+        "fr": "Lituanie",
+        "es": "Lituania"
+      }
+    },
+    {
+      "id": "noun.country-lu",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇱🇺",
+      "translations": {
+        "en": "Luxembourg",
+        "de": "Luxemburg",
+        "it": "Lussemburgo",
+        "fr": "Luxembourg",
+        "es": "Luxemburgo"
+      }
+    },
+    {
+      "id": "noun.country-lv",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇱🇻",
+      "translations": {
+        "en": "Latvia",
+        "de": "Lettland",
+        "it": "Lettonia",
+        "fr": "Lettonie",
+        "es": "Letonia"
+      }
+    },
+    {
+      "id": "noun.country-ly",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇱🇾",
+      "translations": {
+        "en": "Libya",
+        "de": "Libyen",
+        "it": "Libia",
+        "fr": "Libye",
+        "es": "Libia"
+      }
+    },
+    {
+      "id": "noun.country-ma",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇦",
+      "translations": {
+        "en": "Morocco",
+        "de": "Marokko",
+        "it": "Marocco",
+        "fr": "Maroc",
+        "es": "Marruecos"
+      }
+    },
+    {
+      "id": "noun.country-mc",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇨",
+      "translations": {
+        "en": "Monaco",
+        "de": "Monaco",
+        "it": "Monaco",
+        "fr": "Monaco",
+        "es": "Mónaco"
+      }
+    },
+    {
+      "id": "noun.country-md",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇩",
+      "translations": {
+        "en": "Moldova",
+        "de": "Republik Moldau",
+        "it": "Moldavia",
+        "fr": "Moldavie",
+        "es": "Moldavia"
+      }
+    },
+    {
+      "id": "noun.country-me",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇪",
+      "translations": {
+        "en": "Montenegro",
+        "de": "Montenegro",
+        "it": "Montenegro",
+        "fr": "Monténégro",
+        "es": "Montenegro"
+      }
+    },
+    {
+      "id": "noun.country-mg",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇬",
+      "translations": {
+        "en": "Madagascar",
+        "de": "Madagaskar",
+        "it": "Madagascar",
+        "fr": "Madagascar",
+        "es": "Madagascar"
+      }
+    },
+    {
+      "id": "noun.country-mh",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇭",
+      "translations": {
+        "en": "Marshall Islands",
+        "de": "Marshallinseln",
+        "it": "Isole Marshall",
+        "fr": "Îles Marshall",
+        "es": "Islas Marshall"
+      }
+    },
+    {
+      "id": "noun.country-mk",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇰",
+      "translations": {
+        "en": "North Macedonia",
+        "de": "Nordmazedonien",
+        "it": "Macedonia del Nord",
+        "fr": "Macédoine du Nord",
+        "es": "Macedonia del Norte"
+      }
+    },
+    {
+      "id": "noun.country-ml",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇱",
+      "translations": {
+        "en": "Mali",
+        "de": "Mali",
+        "it": "Mali",
+        "fr": "Mali",
+        "es": "Mali"
+      }
+    },
+    {
+      "id": "noun.country-mm",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇲",
+      "translations": {
+        "en": "Myanmar (Burma)",
+        "de": "Myanmar",
+        "it": "Myanmar (Birmania)",
+        "fr": "Myanmar (Birmanie)",
+        "es": "Myanmar (Birmania)"
+      }
+    },
+    {
+      "id": "noun.country-mn",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇳",
+      "translations": {
+        "en": "Mongolia",
+        "de": "Mongolei",
+        "it": "Mongolia",
+        "fr": "Mongolie",
+        "es": "Mongolia"
+      }
+    },
+    {
+      "id": "noun.country-mr",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇷",
+      "translations": {
+        "en": "Mauritania",
+        "de": "Mauretanien",
+        "it": "Mauritania",
+        "fr": "Mauritanie",
+        "es": "Mauritania"
+      }
+    },
+    {
+      "id": "noun.country-mt",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇹",
+      "translations": {
+        "en": "Malta",
+        "de": "Malta",
+        "it": "Malta",
+        "fr": "Malte",
+        "es": "Malta"
+      }
+    },
+    {
+      "id": "noun.country-mu",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇺",
+      "translations": {
+        "en": "Mauritius",
+        "de": "Mauritius",
+        "it": "Mauritius",
+        "fr": "Maurice",
+        "es": "Mauricio"
+      }
+    },
+    {
+      "id": "noun.country-mv",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇻",
+      "translations": {
+        "en": "Maldives",
+        "de": "Malediven",
+        "it": "Maldive",
+        "fr": "Maldives",
+        "es": "Maldivas"
+      }
+    },
+    {
+      "id": "noun.country-mw",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇼",
+      "translations": {
+        "en": "Malawi",
+        "de": "Malawi",
+        "it": "Malawi",
+        "fr": "Malawi",
+        "es": "Malaui"
+      }
+    },
+    {
+      "id": "noun.country-mx",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇽",
+      "translations": {
+        "en": "Mexico",
+        "de": "Mexiko",
+        "it": "Messico",
+        "fr": "Mexique",
+        "es": "México"
+      }
+    },
+    {
+      "id": "noun.country-my",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇾",
+      "translations": {
+        "en": "Malaysia",
+        "de": "Malaysia",
+        "it": "Malaysia",
+        "fr": "Malaisie",
+        "es": "Malasia"
+      }
+    },
+    {
+      "id": "noun.country-mz",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇲🇿",
+      "translations": {
+        "en": "Mozambique",
+        "de": "Mosambik",
+        "it": "Mozambico",
+        "fr": "Mozambique",
+        "es": "Mozambique"
+      }
+    },
+    {
+      "id": "noun.country-na",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇳🇦",
+      "translations": {
+        "en": "Namibia",
+        "de": "Namibia",
+        "it": "Namibia",
+        "fr": "Namibie",
+        "es": "Namibia"
+      }
+    },
+    {
+      "id": "noun.country-ne",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇳🇪",
+      "translations": {
+        "en": "Niger",
+        "de": "Niger",
+        "it": "Niger",
+        "fr": "Niger",
+        "es": "Níger"
+      }
+    },
+    {
+      "id": "noun.country-ng",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇳🇬",
+      "translations": {
+        "en": "Nigeria",
+        "de": "Nigeria",
+        "it": "Nigeria",
+        "fr": "Nigeria",
+        "es": "Nigeria"
+      }
+    },
+    {
+      "id": "noun.country-ni",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇳🇮",
+      "translations": {
+        "en": "Nicaragua",
+        "de": "Nicaragua",
+        "it": "Nicaragua",
+        "fr": "Nicaragua",
+        "es": "Nicaragua"
+      }
+    },
+    {
+      "id": "noun.country-nl",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇳🇱",
+      "translations": {
+        "en": "Netherlands",
+        "de": "Niederlande",
+        "it": "Paesi Bassi",
+        "fr": "Pays-Bas",
+        "es": "Países Bajos"
+      }
+    },
+    {
+      "id": "noun.country-no",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇳🇴",
+      "translations": {
+        "en": "Norway",
+        "de": "Norwegen",
+        "it": "Norvegia",
+        "fr": "Norvège",
+        "es": "Noruega"
+      }
+    },
+    {
+      "id": "noun.country-np",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇳🇵",
+      "translations": {
+        "en": "Nepal",
+        "de": "Nepal",
+        "it": "Nepal",
+        "fr": "Népal",
+        "es": "Nepal"
+      }
+    },
+    {
+      "id": "noun.country-nr",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇳🇷",
+      "translations": {
+        "en": "Nauru",
+        "de": "Nauru",
+        "it": "Nauru",
+        "fr": "Nauru",
+        "es": "Nauru"
+      }
+    },
+    {
+      "id": "noun.country-nz",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇳🇿",
+      "translations": {
+        "en": "New Zealand",
+        "de": "Neuseeland",
+        "it": "Nuova Zelanda",
+        "fr": "Nouvelle-Zélande",
+        "es": "Nueva Zelanda"
+      }
+    },
+    {
+      "id": "noun.country-om",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇴🇲",
+      "translations": {
+        "en": "Oman",
+        "de": "Oman",
+        "it": "Oman",
+        "fr": "Oman",
+        "es": "Omán"
+      }
+    },
+    {
+      "id": "noun.country-pa",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇵🇦",
+      "translations": {
+        "en": "Panama",
+        "de": "Panama",
+        "it": "Panama",
+        "fr": "Panama",
+        "es": "Panamá"
+      }
+    },
+    {
+      "id": "noun.country-pe",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇵🇪",
+      "translations": {
+        "en": "Peru",
+        "de": "Peru",
+        "it": "Perù",
+        "fr": "Pérou",
+        "es": "Perú"
+      }
+    },
+    {
+      "id": "noun.country-pg",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇵🇬",
+      "translations": {
+        "en": "Papua New Guinea",
+        "de": "Papua-Neuguinea",
+        "it": "Papua Nuova Guinea",
+        "fr": "Papouasie-Nouvelle-Guinée",
+        "es": "Papúa Nueva Guinea"
+      }
+    },
+    {
+      "id": "noun.country-ph",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇵🇭",
+      "translations": {
+        "en": "Philippines",
+        "de": "Philippinen",
+        "it": "Filippine",
+        "fr": "Philippines",
+        "es": "Filipinas"
+      }
+    },
+    {
+      "id": "noun.country-pk",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇵🇰",
+      "translations": {
+        "en": "Pakistan",
+        "de": "Pakistan",
+        "it": "Pakistan",
+        "fr": "Pakistan",
+        "es": "Pakistán"
+      }
+    },
+    {
+      "id": "noun.country-pl",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇵🇱",
+      "translations": {
+        "en": "Poland",
+        "de": "Polen",
+        "it": "Polonia",
+        "fr": "Pologne",
+        "es": "Polonia"
+      }
+    },
+    {
+      "id": "noun.country-ps",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇵🇸",
+      "translations": {
+        "en": "Palestine",
+        "de": "Palästina",
+        "it": "Palestina",
+        "fr": "Palestine",
+        "es": "Palestina"
+      }
+    },
+    {
+      "id": "noun.country-pt",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇵🇹",
+      "translations": {
+        "en": "Portugal",
+        "de": "Portugal",
+        "it": "Portogallo",
+        "fr": "Portugal",
+        "es": "Portugal"
+      }
+    },
+    {
+      "id": "noun.country-pw",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇵🇼",
+      "translations": {
+        "en": "Palau",
+        "de": "Palau",
+        "it": "Palau",
+        "fr": "Palaos",
+        "es": "Palaos"
+      }
+    },
+    {
+      "id": "noun.country-py",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇵🇾",
+      "translations": {
+        "en": "Paraguay",
+        "de": "Paraguay",
+        "it": "Paraguay",
+        "fr": "Paraguay",
+        "es": "Paraguay"
+      }
+    },
+    {
+      "id": "noun.country-qa",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇶🇦",
+      "translations": {
+        "en": "Qatar",
+        "de": "Katar",
+        "it": "Qatar",
+        "fr": "Qatar",
+        "es": "Catar"
+      }
+    },
+    {
+      "id": "noun.country-ro",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇷🇴",
+      "translations": {
+        "en": "Romania",
+        "de": "Rumänien",
+        "it": "Romania",
+        "fr": "Roumanie",
+        "es": "Rumanía"
+      }
+    },
+    {
+      "id": "noun.country-rs",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇷🇸",
+      "translations": {
+        "en": "Serbia",
+        "de": "Serbien",
+        "it": "Serbia",
+        "fr": "Serbie",
+        "es": "Serbia"
+      }
+    },
+    {
+      "id": "noun.country-ru",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇷🇺",
+      "translations": {
+        "en": "Russia",
+        "de": "Russland",
+        "it": "Russia",
+        "fr": "Russie",
+        "es": "Rusia"
+      }
+    },
+    {
+      "id": "noun.country-rw",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇷🇼",
+      "translations": {
+        "en": "Rwanda",
+        "de": "Ruanda",
+        "it": "Ruanda",
+        "fr": "Rwanda",
+        "es": "Ruanda"
+      }
+    },
+    {
+      "id": "noun.country-sa",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇦",
+      "translations": {
+        "en": "Saudi Arabia",
+        "de": "Saudi-Arabien",
+        "it": "Arabia Saudita",
+        "fr": "Arabie saoudite",
+        "es": "Arabia Saudí"
+      }
+    },
+    {
+      "id": "noun.country-sb",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇧",
+      "translations": {
+        "en": "Solomon Islands",
+        "de": "Salomonen",
+        "it": "Isole Salomone",
+        "fr": "Îles Salomon",
+        "es": "Islas Salomón"
+      }
+    },
+    {
+      "id": "noun.country-sc",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇨",
+      "translations": {
+        "en": "Seychelles",
+        "de": "Seychellen",
+        "it": "Seychelles",
+        "fr": "Seychelles",
+        "es": "Seychelles"
+      }
+    },
+    {
+      "id": "noun.country-sd",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇩",
+      "translations": {
+        "en": "Sudan",
+        "de": "Sudan",
+        "it": "Sudan",
+        "fr": "Soudan",
+        "es": "Sudán"
+      }
+    },
+    {
+      "id": "noun.country-se",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇪",
+      "translations": {
+        "en": "Sweden",
+        "de": "Schweden",
+        "it": "Svezia",
+        "fr": "Suède",
+        "es": "Suecia"
+      }
+    },
+    {
+      "id": "noun.country-sg",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇬",
+      "translations": {
+        "en": "Singapore",
+        "de": "Singapur",
+        "it": "Singapore",
+        "fr": "Singapour",
+        "es": "Singapur"
+      }
+    },
+    {
+      "id": "noun.country-si",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇮",
+      "translations": {
+        "en": "Slovenia",
+        "de": "Slowenien",
+        "it": "Slovenia",
+        "fr": "Slovénie",
+        "es": "Eslovenia"
+      }
+    },
+    {
+      "id": "noun.country-sk",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇰",
+      "translations": {
+        "en": "Slovakia",
+        "de": "Slowakei",
+        "it": "Slovacchia",
+        "fr": "Slovaquie",
+        "es": "Eslovaquia"
+      }
+    },
+    {
+      "id": "noun.country-sl",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇱",
+      "translations": {
+        "en": "Sierra Leone",
+        "de": "Sierra Leone",
+        "it": "Sierra Leone",
+        "fr": "Sierra Leone",
+        "es": "Sierra Leona"
+      }
+    },
+    {
+      "id": "noun.country-sm",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇲",
+      "translations": {
+        "en": "San Marino",
+        "de": "San Marino",
+        "it": "San Marino",
+        "fr": "Saint-Marin",
+        "es": "San Marino"
+      }
+    },
+    {
+      "id": "noun.country-sn",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇳",
+      "translations": {
+        "en": "Senegal",
+        "de": "Senegal",
+        "it": "Senegal",
+        "fr": "Sénégal",
+        "es": "Senegal"
+      }
+    },
+    {
+      "id": "noun.country-so",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇴",
+      "translations": {
+        "en": "Somalia",
+        "de": "Somalia",
+        "it": "Somalia",
+        "fr": "Somalie",
+        "es": "Somalia"
+      }
+    },
+    {
+      "id": "noun.country-sr",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇷",
+      "translations": {
+        "en": "Suriname",
+        "de": "Suriname",
+        "it": "Suriname",
+        "fr": "Suriname",
+        "es": "Surinam"
+      }
+    },
+    {
+      "id": "noun.country-ss",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇸",
+      "translations": {
+        "en": "South Sudan",
+        "de": "Südsudan",
+        "it": "Sud Sudan",
+        "fr": "Soudan du Sud",
+        "es": "Sudán del Sur"
+      }
+    },
+    {
+      "id": "noun.country-st",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇹",
+      "translations": {
+        "en": "São Tomé & Príncipe",
+        "de": "São Tomé und Príncipe",
+        "it": "São Tomé e Príncipe",
+        "fr": "Sao Tomé-et-Principe",
+        "es": "Santo Tomé y Príncipe"
+      }
+    },
+    {
+      "id": "noun.country-sv",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇻",
+      "translations": {
+        "en": "El Salvador",
+        "de": "El Salvador",
+        "it": "El Salvador",
+        "fr": "Salvador",
+        "es": "El Salvador"
+      }
+    },
+    {
+      "id": "noun.country-sy",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇾",
+      "translations": {
+        "en": "Syria",
+        "de": "Syrien",
+        "it": "Siria",
+        "fr": "Syrie",
+        "es": "Siria"
+      }
+    },
+    {
+      "id": "noun.country-sz",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇸🇿",
+      "translations": {
+        "en": "Eswatini",
+        "de": "Eswatini",
+        "it": "Eswatini",
+        "fr": "Eswatini",
+        "es": "Esuatini"
+      }
+    },
+    {
+      "id": "noun.country-td",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇹🇩",
+      "translations": {
+        "en": "Chad",
+        "de": "Tschad",
+        "it": "Ciad",
+        "fr": "Tchad",
+        "es": "Chad"
+      }
+    },
+    {
+      "id": "noun.country-tg",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇹🇬",
+      "translations": {
+        "en": "Togo",
+        "de": "Togo",
+        "it": "Togo",
+        "fr": "Togo",
+        "es": "Togo"
+      }
+    },
+    {
+      "id": "noun.country-th",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇹🇭",
+      "translations": {
+        "en": "Thailand",
+        "de": "Thailand",
+        "it": "Thailandia",
+        "fr": "Thaïlande",
+        "es": "Tailandia"
+      }
+    },
+    {
+      "id": "noun.country-tj",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇹🇯",
+      "translations": {
+        "en": "Tajikistan",
+        "de": "Tadschikistan",
+        "it": "Tagikistan",
+        "fr": "Tadjikistan",
+        "es": "Tayikistán"
+      }
+    },
+    {
+      "id": "noun.country-tl",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇹🇱",
+      "translations": {
+        "en": "Timor-Leste",
+        "de": "Timor-Leste",
+        "it": "Timor Est",
+        "fr": "Timor oriental",
+        "es": "Timor-Leste"
+      }
+    },
+    {
+      "id": "noun.country-tm",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇹🇲",
+      "translations": {
+        "en": "Turkmenistan",
+        "de": "Turkmenistan",
+        "it": "Turkmenistan",
+        "fr": "Turkménistan",
+        "es": "Turkmenistán"
+      }
+    },
+    {
+      "id": "noun.country-tn",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇹🇳",
+      "translations": {
+        "en": "Tunisia",
+        "de": "Tunesien",
+        "it": "Tunisia",
+        "fr": "Tunisie",
+        "es": "Túnez"
+      }
+    },
+    {
+      "id": "noun.country-to",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇹🇴",
+      "translations": {
+        "en": "Tonga",
+        "de": "Tonga",
+        "it": "Tonga",
+        "fr": "Tonga",
+        "es": "Tonga"
+      }
+    },
+    {
+      "id": "noun.country-tr",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇹🇷",
+      "translations": {
+        "en": "Türkiye",
+        "de": "Türkei",
+        "it": "Turchia",
+        "fr": "Turquie",
+        "es": "Turquía"
+      }
+    },
+    {
+      "id": "noun.country-tt",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇹🇹",
+      "translations": {
+        "en": "Trinidad & Tobago",
+        "de": "Trinidad und Tobago",
+        "it": "Trinidad e Tobago",
+        "fr": "Trinité-et-Tobago",
+        "es": "Trinidad y Tobago"
+      }
+    },
+    {
+      "id": "noun.country-tv",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇹🇻",
+      "translations": {
+        "en": "Tuvalu",
+        "de": "Tuvalu",
+        "it": "Tuvalu",
+        "fr": "Tuvalu",
+        "es": "Tuvalu"
+      }
+    },
+    {
+      "id": "noun.country-tz",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇹🇿",
+      "translations": {
+        "en": "Tanzania",
+        "de": "Tansania",
+        "it": "Tanzania",
+        "fr": "Tanzanie",
+        "es": "Tanzania"
+      }
+    },
+    {
+      "id": "noun.country-ua",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇺🇦",
+      "translations": {
+        "en": "Ukraine",
+        "de": "Ukraine",
+        "it": "Ucraina",
+        "fr": "Ukraine",
+        "es": "Ucrania"
+      }
+    },
+    {
+      "id": "noun.country-ug",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇺🇬",
+      "translations": {
+        "en": "Uganda",
+        "de": "Uganda",
+        "it": "Uganda",
+        "fr": "Ouganda",
+        "es": "Uganda"
+      }
+    },
+    {
+      "id": "noun.country-us",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇺🇸",
+      "translations": {
+        "en": "United States",
+        "de": "Vereinigte Staaten",
+        "it": "Stati Uniti",
+        "fr": "États-Unis",
+        "es": "Estados Unidos"
+      }
+    },
+    {
+      "id": "noun.country-uy",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇺🇾",
+      "translations": {
+        "en": "Uruguay",
+        "de": "Uruguay",
+        "it": "Uruguay",
+        "fr": "Uruguay",
+        "es": "Uruguay"
+      }
+    },
+    {
+      "id": "noun.country-uz",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇺🇿",
+      "translations": {
+        "en": "Uzbekistan",
+        "de": "Usbekistan",
+        "it": "Uzbekistan",
+        "fr": "Ouzbékistan",
+        "es": "Uzbekistán"
+      }
+    },
+    {
+      "id": "noun.country-va",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇻🇦",
+      "translations": {
+        "en": "Vatican City",
+        "de": "Vatikanstadt",
+        "it": "Città del Vaticano",
+        "fr": "État de la Cité du Vatican",
+        "es": "Ciudad del Vaticano"
+      }
+    },
+    {
+      "id": "noun.country-vc",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇻🇨",
+      "translations": {
+        "en": "St. Vincent & Grenadines",
+        "de": "St. Vincent und die Grenadinen",
+        "it": "Saint Vincent e Grenadine",
+        "fr": "Saint-Vincent-et-les Grenadines",
+        "es": "San Vicente y las Granadinas"
+      }
+    },
+    {
+      "id": "noun.country-ve",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇻🇪",
+      "translations": {
+        "en": "Venezuela",
+        "de": "Venezuela",
+        "it": "Venezuela",
+        "fr": "Venezuela",
+        "es": "Venezuela"
+      }
+    },
+    {
+      "id": "noun.country-vn",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇻🇳",
+      "translations": {
+        "en": "Vietnam",
+        "de": "Vietnam",
+        "it": "Vietnam",
+        "fr": "Viêt Nam",
+        "es": "Vietnam"
+      }
+    },
+    {
+      "id": "noun.country-vu",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇻🇺",
+      "translations": {
+        "en": "Vanuatu",
+        "de": "Vanuatu",
+        "it": "Vanuatu",
+        "fr": "Vanuatu",
+        "es": "Vanuatu"
+      }
+    },
+    {
+      "id": "noun.country-ws",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇼🇸",
+      "translations": {
+        "en": "Samoa",
+        "de": "Samoa",
+        "it": "Samoa",
+        "fr": "Samoa",
+        "es": "Samoa"
+      }
+    },
+    {
+      "id": "noun.country-ye",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇾🇪",
+      "translations": {
+        "en": "Yemen",
+        "de": "Jemen",
+        "it": "Yemen",
+        "fr": "Yémen",
+        "es": "Yemen"
+      }
+    },
+    {
+      "id": "noun.country-za",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇿🇦",
+      "translations": {
+        "en": "South Africa",
+        "de": "Südafrika",
+        "it": "Sudafrica",
+        "fr": "Afrique du Sud",
+        "es": "Sudáfrica"
+      }
+    },
+    {
+      "id": "noun.country-zm",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇿🇲",
+      "translations": {
+        "en": "Zambia",
+        "de": "Sambia",
+        "it": "Zambia",
+        "fr": "Zambie",
+        "es": "Zambia"
+      }
+    },
+    {
+      "id": "noun.country-zw",
+      "pos": "noun",
+      "topic": "places",
+      "emoji": "🇿🇼",
+      "translations": {
+        "en": "Zimbabwe",
+        "de": "Simbabwe",
+        "it": "Zimbabwe",
+        "fr": "Zimbabwe",
+        "es": "Zimbabue"
+      }
+    }
+  ]
+}

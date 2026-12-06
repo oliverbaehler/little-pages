@@ -1,0 +1,531 @@
+{
+  "version": 1,
+  "id": "002-routines-descriptions",
+  "source": {
+    "name": "Little Pages curated routines, descriptions, and useful phrases",
+    "license": "Apache-2.0",
+    "attribution": "Original complete five-language concept translations and authored expressions with Unicode emoji visual cues. No inferred conjugations."
+  },
+  "concepts": [
+    {
+      "id": "noun.fire-extinguisher",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🧯",
+      "translations": {
+        "en": "fire extinguisher",
+        "de": "Feuerlöscher",
+        "it": "estintore",
+        "fr": "extincteur",
+        "es": "extintor"
+      }
+    },
+    {
+      "id": "noun.wrench",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🔧",
+      "translations": {
+        "en": "wrench",
+        "de": "Schraubenschlüssel",
+        "it": "chiave inglese",
+        "fr": "clé à molette",
+        "es": "llave inglesa"
+      }
+    },
+    {
+      "id": "noun.bolt",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🔩",
+      "translations": {
+        "en": "bolt",
+        "de": "Schraubenbolzen",
+        "it": "bullone",
+        "fr": "boulon",
+        "es": "perno"
+      }
+    },
+    {
+      "id": "noun.gear",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "⚙️",
+      "translations": {
+        "en": "gear",
+        "de": "Zahnrad",
+        "it": "ingranaggio",
+        "fr": "engrenage",
+        "es": "engranaje"
+      }
+    },
+    {
+      "id": "noun.chain",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "⛓️",
+      "translations": {
+        "en": "chain",
+        "de": "Kette",
+        "it": "catena",
+        "fr": "chaîne",
+        "es": "cadena"
+      }
+    },
+    {
+      "id": "noun.brick",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🧱",
+      "translations": {
+        "en": "brick",
+        "de": "Ziegelstein",
+        "it": "mattone",
+        "fr": "brique",
+        "es": "ladrillo"
+      }
+    },
+    {
+      "id": "noun.hook",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🪝",
+      "translations": {
+        "en": "hook",
+        "de": "Haken",
+        "it": "gancio",
+        "fr": "crochet",
+        "es": "gancho"
+      }
+    },
+    {
+      "id": "noun.rope",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🪢",
+      "translations": {
+        "en": "rope",
+        "de": "Seil",
+        "it": "corda",
+        "fr": "corde",
+        "es": "cuerda"
+      }
+    },
+    {
+      "id": "noun.crutch",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "🩼",
+      "translations": {
+        "en": "crutch",
+        "de": "Krücke",
+        "it": "stampella",
+        "fr": "béquille",
+        "es": "muleta"
+      }
+    },
+    {
+      "id": "noun.wheelchair",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "🦽",
+      "translations": {
+        "en": "wheelchair",
+        "de": "Rollstuhl",
+        "it": "sedia a rotelle",
+        "fr": "fauteuil roulant",
+        "es": "silla de ruedas"
+      }
+    },
+    {
+      "id": "verb.skateboard",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🛹",
+      "translations": {
+        "en": "skateboard",
+        "de": "Skateboard fahren",
+        "it": "andare sullo skateboard",
+        "fr": "faire du skateboard",
+        "es": "montar en monopatín"
+      }
+    },
+    {
+      "id": "verb.blow-kiss",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "😘",
+      "translations": {
+        "en": "blow a kiss",
+        "de": "einen Luftkuss zuwerfen",
+        "it": "mandare un bacio",
+        "fr": "envoyer un baiser",
+        "es": "lanzar un beso"
+      }
+    },
+    {
+      "id": "verb.wink",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "😉",
+      "translations": {
+        "en": "wink",
+        "de": "zwinkern",
+        "it": "fare l’occhiolino",
+        "fr": "faire un clin d’œil",
+        "es": "guiñar un ojo"
+      }
+    },
+    {
+      "id": "verb.frown",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "☹️",
+      "translations": {
+        "en": "frown",
+        "de": "die Stirn runzeln",
+        "it": "aggrottare la fronte",
+        "fr": "froncer les sourcils",
+        "es": "fruncir el ceño"
+      }
+    },
+    {
+      "id": "verb.shiver",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🥶",
+      "translations": {
+        "en": "shiver",
+        "de": "zittern",
+        "it": "tremare",
+        "fr": "frissonner",
+        "es": "tiritar"
+      }
+    },
+    {
+      "id": "verb.sweat",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🥵",
+      "translations": {
+        "en": "sweat",
+        "de": "schwitzen",
+        "it": "sudare",
+        "fr": "transpirer",
+        "es": "sudar"
+      }
+    },
+    {
+      "id": "verb.relax",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "😌",
+      "translations": {
+        "en": "relax",
+        "de": "sich entspannen",
+        "it": "rilassarsi",
+        "fr": "se détendre",
+        "es": "relajarse"
+      }
+    },
+    {
+      "id": "verb.meditate",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🧘",
+      "translations": {
+        "en": "meditate",
+        "de": "meditieren",
+        "it": "meditare",
+        "fr": "méditer",
+        "es": "meditar"
+      }
+    },
+    {
+      "id": "verb.cartwheel",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🤸",
+      "translations": {
+        "en": "do a cartwheel",
+        "de": "Rad schlagen",
+        "it": "fare la ruota",
+        "fr": "faire la roue",
+        "es": "hacer la rueda"
+      }
+    },
+    {
+      "id": "verb.lift",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🏋️",
+      "translations": {
+        "en": "lift",
+        "de": "heben",
+        "it": "sollevare",
+        "fr": "soulever",
+        "es": "levantar"
+      }
+    },
+    {
+      "id": "adjective.sparkling",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "✨",
+      "translations": {
+        "en": "sparkling",
+        "de": "funkelnd",
+        "it": "scintillante",
+        "fr": "scintillant",
+        "es": "brillante"
+      }
+    },
+    {
+      "id": "adjective.bright",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🔆",
+      "translations": {
+        "en": "bright",
+        "de": "hell",
+        "it": "luminoso",
+        "fr": "lumineux",
+        "es": "luminoso"
+      }
+    },
+    {
+      "id": "adjective.dark",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🌑",
+      "translations": {
+        "en": "dark",
+        "de": "dunkel",
+        "it": "buio",
+        "fr": "sombre",
+        "es": "oscuro"
+      }
+    },
+    {
+      "id": "adjective.transparent",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🫙",
+      "translations": {
+        "en": "transparent",
+        "de": "durchsichtig",
+        "it": "trasparente",
+        "fr": "transparent",
+        "es": "transparente"
+      }
+    },
+    {
+      "id": "adjective.colorful",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🌈",
+      "translations": {
+        "en": "colorful",
+        "de": "bunt",
+        "it": "colorato",
+        "fr": "multicolore",
+        "es": "colorido"
+      }
+    },
+    {
+      "id": "adjective.striped",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🦓",
+      "translations": {
+        "en": "striped",
+        "de": "gestreift",
+        "it": "a strisce",
+        "fr": "rayé",
+        "es": "a rayas"
+      }
+    },
+    {
+      "id": "adjective.spotted",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🐆",
+      "translations": {
+        "en": "spotted",
+        "de": "gefleckt",
+        "it": "maculato",
+        "fr": "tacheté",
+        "es": "moteado"
+      }
+    },
+    {
+      "id": "adjective.sleeping",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "😴",
+      "translations": {
+        "en": "asleep",
+        "de": "schlafend",
+        "it": "addormentato",
+        "fr": "endormi",
+        "es": "dormido"
+      }
+    },
+    {
+      "id": "adjective.awake",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "👀",
+      "translations": {
+        "en": "awake",
+        "de": "wach",
+        "it": "sveglio",
+        "fr": "éveillé",
+        "es": "despierto"
+      }
+    },
+    {
+      "id": "adjective.pointed",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🔺",
+      "translations": {
+        "en": "pointed",
+        "de": "spitz",
+        "it": "appuntito",
+        "fr": "pointu",
+        "es": "puntiagudo"
+      }
+    },
+    {
+      "id": "adverb.late",
+      "pos": "adverb",
+      "topic": "position",
+      "emoji": "🌙",
+      "translations": {
+        "en": "late",
+        "de": "spät",
+        "it": "tardi",
+        "fr": "tard",
+        "es": "tarde"
+      }
+    },
+    {
+      "id": "adverb.nearby",
+      "pos": "adverb",
+      "topic": "position",
+      "emoji": "📍",
+      "translations": {
+        "en": "nearby",
+        "de": "in der Nähe",
+        "it": "qui vicino",
+        "fr": "à proximité",
+        "es": "cerca"
+      }
+    },
+    {
+      "id": "adverb.nowhere",
+      "pos": "adverb",
+      "topic": "position",
+      "emoji": "🚫",
+      "translations": {
+        "en": "nowhere",
+        "de": "nirgends",
+        "it": "da nessuna parte",
+        "fr": "nulle part",
+        "es": "en ninguna parte"
+      }
+    },
+    {
+      "id": "adverb.sideways",
+      "pos": "adverb",
+      "topic": "position",
+      "emoji": "↔️",
+      "translations": {
+        "en": "sideways",
+        "de": "seitwärts",
+        "it": "di lato",
+        "fr": "de côté",
+        "es": "de lado"
+      }
+    },
+    {
+      "id": "adverb.upside-down",
+      "pos": "adverb",
+      "topic": "position",
+      "emoji": "🙃",
+      "translations": {
+        "en": "upside down",
+        "de": "kopfüber",
+        "it": "a testa in giù",
+        "fr": "la tête en bas",
+        "es": "cabeza abajo"
+      }
+    },
+    {
+      "id": "expression.good-luck",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🍀",
+      "translations": {
+        "en": "good luck",
+        "de": "viel Glück",
+        "it": "buona fortuna",
+        "fr": "bonne chance",
+        "es": "buena suerte"
+      }
+    },
+    {
+      "id": "expression.have-fun",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🎈",
+      "translations": {
+        "en": "have fun",
+        "de": "viel Spaß",
+        "it": "buon divertimento",
+        "fr": "amuse-toi",
+        "es": "diviértete"
+      }
+    },
+    {
+      "id": "expression.take-care",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "💛",
+      "translations": {
+        "en": "take care",
+        "de": "pass auf dich auf",
+        "it": "abbi cura di te",
+        "fr": "prends soin de toi",
+        "es": "cuídate"
+      }
+    },
+    {
+      "id": "expression.see-you-tomorrow",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🌅",
+      "translations": {
+        "en": "see you tomorrow",
+        "de": "bis morgen",
+        "it": "a domani",
+        "fr": "à demain",
+        "es": "hasta mañana"
+      }
+    },
+    {
+      "id": "expression.one-more-time",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🔁",
+      "translations": {
+        "en": "one more time",
+        "de": "noch einmal",
+        "it": "ancora una volta",
+        "fr": "encore une fois",
+        "es": "una vez más"
+      }
+    }
+  ]
+}

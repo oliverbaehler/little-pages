@@ -1,0 +1,354 @@
+{
+  "version": 1,
+  "id": "016-pond-sea-and-reptile-animals",
+  "source": {
+    "name": "Little Pages pond, sea, amphibian, and reptile animals",
+    "license": "Apache-2.0",
+    "attribution": "Original five-language animal labels with original SVG teaching illustrations in dist/animal-art.js. Source references support name and visible-feature review; definitions and third-party pictures are not copied. Illustrations show simplified examples rather than field-identification plates. Emoji are fallback category cues.",
+    "references": [
+      "https://www.wildlifetrusts.org/wildlife-explorer/amphibians",
+      "https://www.wildlifetrusts.org/wildlife-explorer/reptiles",
+      "https://www.wildlifetrusts.org/wildlife-explorer/marine"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "noun.toad",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐸",
+      "translations": {
+        "en": "toad",
+        "de": "Kröte",
+        "it": "rospo",
+        "fr": "crapaud",
+        "es": "sapo"
+      }
+    },
+    {
+      "id": "noun.newt",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦎",
+      "translations": {
+        "en": "newt",
+        "de": "Molch",
+        "it": "tritone",
+        "fr": "triton",
+        "es": "tritón"
+      }
+    },
+    {
+      "id": "noun.salamander",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦎",
+      "translations": {
+        "en": "salamander",
+        "de": "Salamander",
+        "it": "salamandra",
+        "fr": "salamandre",
+        "es": "salamandra"
+      }
+    },
+    {
+      "id": "noun.axolotl",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦎",
+      "translations": {
+        "en": "axolotl",
+        "de": "Axolotl",
+        "it": "axolotl",
+        "fr": "axolotl",
+        "es": "ajolote"
+      }
+    },
+    {
+      "id": "noun.tadpole",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐸",
+      "translations": {
+        "en": "tadpole",
+        "de": "Kaulquappe",
+        "it": "girino",
+        "fr": "têtard",
+        "es": "renacuajo"
+      }
+    },
+    {
+      "id": "noun.tortoise",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐢",
+      "translations": {
+        "en": "tortoise",
+        "de": "Landschildkröte",
+        "it": "tartaruga terrestre",
+        "fr": "tortue terrestre",
+        "es": "tortuga terrestre"
+      }
+    },
+    {
+      "id": "noun.gecko",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦎",
+      "translations": {
+        "en": "gecko",
+        "de": "Gecko",
+        "it": "geco",
+        "fr": "gecko",
+        "es": "geco"
+      }
+    },
+    {
+      "id": "noun.iguana",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦎",
+      "translations": {
+        "en": "iguana",
+        "de": "Leguan",
+        "it": "iguana",
+        "fr": "iguane",
+        "es": "iguana"
+      }
+    },
+    {
+      "id": "noun.python",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐍",
+      "translations": {
+        "en": "python",
+        "de": "Python",
+        "it": "pitone",
+        "fr": "python",
+        "es": "pitón"
+      }
+    },
+    {
+      "id": "noun.sea-turtle",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐢",
+      "translations": {
+        "en": "sea turtle",
+        "de": "Meeresschildkröte",
+        "it": "tartaruga marina",
+        "fr": "tortue marine",
+        "es": "tortuga marina"
+      }
+    },
+    {
+      "id": "noun.walrus",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦭",
+      "translations": {
+        "en": "walrus",
+        "de": "Walross",
+        "it": "tricheco",
+        "fr": "morse",
+        "es": "morsa"
+      }
+    },
+    {
+      "id": "noun.sea-lion",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦭",
+      "translations": {
+        "en": "sea lion",
+        "de": "Seelöwe",
+        "it": "leone marino",
+        "fr": "otarie",
+        "es": "león marino"
+      }
+    },
+    {
+      "id": "noun.orca",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐋",
+      "translations": {
+        "en": "orca",
+        "de": "Schwertwal",
+        "it": "orca",
+        "fr": "orque",
+        "es": "orca"
+      }
+    },
+    {
+      "id": "noun.manatee",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦭",
+      "translations": {
+        "en": "manatee",
+        "de": "Manati",
+        "it": "lamantino",
+        "fr": "lamantin",
+        "es": "manatí"
+      }
+    },
+    {
+      "id": "noun.stingray",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "stingray",
+        "de": "Stechrochen",
+        "it": "pastinaca",
+        "fr": "raie pastenague",
+        "es": "raya látigo"
+      }
+    },
+    {
+      "id": "noun.eel",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "eel",
+        "de": "Aal",
+        "it": "anguilla",
+        "fr": "anguille",
+        "es": "anguila"
+      }
+    },
+    {
+      "id": "noun.trout",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "trout",
+        "de": "Forelle",
+        "it": "trota",
+        "fr": "truite",
+        "es": "trucha"
+      }
+    },
+    {
+      "id": "noun.salmon",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐟",
+      "translations": {
+        "en": "salmon",
+        "de": "Lachs",
+        "it": "salmone",
+        "fr": "saumon",
+        "es": "salmón"
+      }
+    },
+    {
+      "id": "noun.clownfish",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐠",
+      "translations": {
+        "en": "clownfish",
+        "de": "Clownfisch",
+        "it": "pesce pagliaccio",
+        "fr": "poisson-clown",
+        "es": "pez payaso"
+      }
+    },
+    {
+      "id": "noun.sea-urchin",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦔",
+      "translations": {
+        "en": "sea urchin",
+        "de": "Seeigel",
+        "it": "riccio di mare",
+        "fr": "oursin",
+        "es": "erizo de mar"
+      }
+    },
+    {
+      "id": "noun.cuttlefish",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦑",
+      "translations": {
+        "en": "cuttlefish",
+        "de": "Sepia",
+        "it": "seppia",
+        "fr": "seiche",
+        "es": "sepia"
+      }
+    },
+    {
+      "id": "noun.clam",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦪",
+      "translations": {
+        "en": "clam",
+        "de": "Venusmuschel",
+        "it": "vongola",
+        "fr": "palourde",
+        "es": "almeja"
+      }
+    },
+    {
+      "id": "noun.mussel",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦪",
+      "translations": {
+        "en": "mussel",
+        "de": "Miesmuschel",
+        "it": "cozza",
+        "fr": "moule",
+        "es": "mejillón"
+      }
+    },
+    {
+      "id": "noun.sea-anemone",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪸",
+      "translations": {
+        "en": "sea anemone",
+        "de": "Seeanemone",
+        "it": "attinia",
+        "fr": "anémone de mer",
+        "es": "anémona de mar"
+      }
+    },
+    {
+      "id": "noun.hermit-crab",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦀",
+      "translations": {
+        "en": "hermit crab",
+        "de": "Einsiedlerkrebs",
+        "it": "paguro",
+        "fr": "bernard-l’ermite",
+        "es": "cangrejo ermitaño"
+      }
+    },
+    {
+      "id": "noun.goldfish",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐠",
+      "translations": {
+        "en": "goldfish",
+        "de": "Goldfisch",
+        "it": "pesce rosso",
+        "fr": "poisson rouge",
+        "es": "pez dorado"
+      }
+    }
+  ]
+}

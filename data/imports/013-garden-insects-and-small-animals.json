@@ -1,0 +1,489 @@
+{
+  "version": 1,
+  "id": "013-garden-insects-and-small-animals",
+  "source": {
+    "name": "Little Pages garden insects and other small animals",
+    "license": "Apache-2.0",
+    "attribution": "Original five-language animal labels with original SVG teaching illustrations in dist/animal-art.js. Source references support name and visible-feature review; definitions and third-party pictures are not copied. Illustrations show simplified examples rather than field-identification plates. Emoji are fallback category cues.",
+    "references": [
+      "https://www.wildlifetrusts.org/wildlife-explorer/invertebrates",
+      "https://insektentrainer.nabu.de/insekt/gemeiner-ohrwurm/",
+      "https://insektentrainer.nabu.de/insekt/florfliege/",
+      "https://www.treccani.it/vocabolario/forbicina/",
+      "https://www.treccani.it/vocabolario/sirfidi/",
+      "https://www.treccani.it/vocabolario/gerridi/",
+      "https://www.treccani.it/vocabolario/migale/",
+      "https://www.mapa.gob.es/es/agricultura/temas/sanidad-vegetal/guiamaiz_tcm30-57958.pdf"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "noun.wasp",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐝",
+      "translations": {
+        "en": "wasp",
+        "de": "Wespe",
+        "it": "vespa",
+        "fr": "guêpe",
+        "es": "avispa"
+      }
+    },
+    {
+      "id": "noun.hornet",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐝",
+      "translations": {
+        "en": "hornet",
+        "de": "Hornisse",
+        "it": "calabrone",
+        "fr": "frelon",
+        "es": "avispón"
+      }
+    },
+    {
+      "id": "noun.bumblebee",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐝",
+      "translations": {
+        "en": "bumblebee",
+        "de": "Hummel",
+        "it": "bombo",
+        "fr": "bourdon",
+        "es": "abejorro"
+      }
+    },
+    {
+      "id": "noun.dragonfly",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪰",
+      "translations": {
+        "en": "dragonfly",
+        "de": "Großlibelle",
+        "it": "libellula",
+        "fr": "libellule",
+        "es": "libélula"
+      }
+    },
+    {
+      "id": "noun.damselfly",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪰",
+      "translations": {
+        "en": "damselfly",
+        "de": "Kleinlibelle",
+        "it": "damigella",
+        "fr": "demoiselle",
+        "es": "caballito del diablo"
+      }
+    },
+    {
+      "id": "noun.grasshopper",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦗",
+      "translations": {
+        "en": "grasshopper",
+        "de": "Heuschrecke",
+        "it": "cavalletta",
+        "fr": "sauterelle",
+        "es": "saltamontes"
+      }
+    },
+    {
+      "id": "noun.cricket",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦗",
+      "translations": {
+        "en": "cricket",
+        "de": "Grille",
+        "it": "grillo",
+        "fr": "grillon",
+        "es": "grillo"
+      }
+    },
+    {
+      "id": "noun.moth",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦋",
+      "translations": {
+        "en": "moth",
+        "de": "Nachtfalter",
+        "it": "falena",
+        "fr": "papillon de nuit",
+        "es": "polilla"
+      }
+    },
+    {
+      "id": "noun.caterpillar",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐛",
+      "translations": {
+        "en": "caterpillar",
+        "de": "Raupe",
+        "it": "bruco",
+        "fr": "chenille",
+        "es": "oruga"
+      }
+    },
+    {
+      "id": "noun.praying-mantis",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦗",
+      "translations": {
+        "en": "praying mantis",
+        "de": "Gottesanbeterin",
+        "it": "mantide religiosa",
+        "fr": "mante religieuse",
+        "es": "mantis religiosa"
+      }
+    },
+    {
+      "id": "noun.stick-insect",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦗",
+      "translations": {
+        "en": "stick insect",
+        "de": "Stabheuschrecke",
+        "it": "insetto stecco",
+        "fr": "phasme bâton",
+        "es": "insecto palo"
+      }
+    },
+    {
+      "id": "noun.earwig",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪲",
+      "translations": {
+        "en": "earwig",
+        "de": "Ohrwurm",
+        "it": "forbicina",
+        "fr": "perce-oreille",
+        "es": "tijereta"
+      }
+    },
+    {
+      "id": "noun.firefly",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪲",
+      "translations": {
+        "en": "firefly",
+        "de": "Leuchtkäfer",
+        "it": "lucciola",
+        "fr": "luciole",
+        "es": "luciérnaga"
+      }
+    },
+    {
+      "id": "noun.stag-beetle",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪲",
+      "translations": {
+        "en": "stag beetle",
+        "de": "Hirschkäfer",
+        "it": "cervo volante",
+        "fr": "lucane cerf-volant",
+        "es": "ciervo volante"
+      }
+    },
+    {
+      "id": "noun.dung-beetle",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪲",
+      "translations": {
+        "en": "dung beetle",
+        "de": "Mistkäfer",
+        "it": "scarabeo stercorario",
+        "fr": "bousier",
+        "es": "escarabajo pelotero"
+      }
+    },
+    {
+      "id": "noun.ground-beetle",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪲",
+      "translations": {
+        "en": "ground beetle",
+        "de": "Laufkäfer",
+        "it": "carabide",
+        "fr": "carabe",
+        "es": "carábido"
+      }
+    },
+    {
+      "id": "noun.maybug",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪲",
+      "translations": {
+        "en": "cockchafer",
+        "de": "Maikäfer",
+        "it": "maggiolino",
+        "fr": "hanneton",
+        "es": "escarabajo de mayo"
+      }
+    },
+    {
+      "id": "noun.water-strider",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪰",
+      "translations": {
+        "en": "water strider",
+        "de": "Wasserläufer",
+        "it": "gerride",
+        "fr": "gerris",
+        "es": "zapatero"
+      }
+    },
+    {
+      "id": "noun.aphid",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪲",
+      "translations": {
+        "en": "aphid",
+        "de": "Blattlaus",
+        "it": "afide",
+        "fr": "puceron",
+        "es": "pulgón"
+      }
+    },
+    {
+      "id": "noun.cicada",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪰",
+      "translations": {
+        "en": "cicada",
+        "de": "Singzikade",
+        "it": "cicala",
+        "fr": "cigale",
+        "es": "cigarra"
+      }
+    },
+    {
+      "id": "noun.lacewing",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪰",
+      "translations": {
+        "en": "lacewing",
+        "de": "Florfliege",
+        "it": "crisopa",
+        "fr": "chrysope",
+        "es": "crisopa"
+      }
+    },
+    {
+      "id": "noun.hoverfly",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪰",
+      "translations": {
+        "en": "hoverfly",
+        "de": "Schwebfliege",
+        "it": "sirfide",
+        "fr": "syrphe",
+        "es": "sírfido"
+      }
+    },
+    {
+      "id": "noun.horsefly",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪰",
+      "translations": {
+        "en": "horsefly",
+        "de": "Bremse",
+        "it": "tafano",
+        "fr": "taon",
+        "es": "tábano"
+      }
+    },
+    {
+      "id": "noun.termite",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐜",
+      "translations": {
+        "en": "termite",
+        "de": "Termite",
+        "it": "termite",
+        "fr": "termite",
+        "es": "termita"
+      }
+    },
+    {
+      "id": "noun.fruit-fly",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪰",
+      "translations": {
+        "en": "fruit fly",
+        "de": "Taufliege",
+        "it": "moscerino della frutta",
+        "fr": "drosophile",
+        "es": "mosca de la fruta"
+      }
+    },
+    {
+      "id": "noun.silverfish",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪲",
+      "translations": {
+        "en": "silverfish",
+        "de": "Silberfischchen",
+        "it": "pesciolino d’argento",
+        "fr": "poisson d’argent",
+        "es": "pececillo de plata"
+      }
+    },
+    {
+      "id": "noun.leaf-insect",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦗",
+      "translations": {
+        "en": "leaf insect",
+        "de": "Wandelndes Blatt",
+        "it": "insetto foglia",
+        "fr": "phasme feuille",
+        "es": "insecto hoja"
+      }
+    },
+    {
+      "id": "noun.leafhopper",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦗",
+      "translations": {
+        "en": "leafhopper",
+        "de": "Zwergzikade",
+        "it": "cicalina",
+        "fr": "cicadelle",
+        "es": "cicadélido"
+      }
+    },
+    {
+      "id": "noun.woodlouse",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪲",
+      "translations": {
+        "en": "woodlouse",
+        "de": "Assel",
+        "it": "porcellino di terra",
+        "fr": "cloporte",
+        "es": "cochinilla de la humedad"
+      }
+    },
+    {
+      "id": "noun.centipede",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐛",
+      "translations": {
+        "en": "centipede",
+        "de": "Hundertfüßer",
+        "it": "centopiedi",
+        "fr": "centipède",
+        "es": "ciempiés"
+      }
+    },
+    {
+      "id": "noun.millipede",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐛",
+      "translations": {
+        "en": "millipede",
+        "de": "Doppelfüßer",
+        "it": "millepiedi",
+        "fr": "diplopode",
+        "es": "milpiés"
+      }
+    },
+    {
+      "id": "noun.tick",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🕷️",
+      "translations": {
+        "en": "tick",
+        "de": "Zecke",
+        "it": "zecca",
+        "fr": "tique",
+        "es": "garrapata"
+      }
+    },
+    {
+      "id": "noun.earthworm",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪱",
+      "translations": {
+        "en": "earthworm",
+        "de": "Regenwurm",
+        "it": "lombrico",
+        "fr": "ver de terre",
+        "es": "lombriz de tierra"
+      }
+    },
+    {
+      "id": "noun.slug",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐌",
+      "translations": {
+        "en": "slug",
+        "de": "Nacktschnecke",
+        "it": "limaccia",
+        "fr": "limace",
+        "es": "babosa"
+      }
+    },
+    {
+      "id": "noun.harvestman",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🕷️",
+      "translations": {
+        "en": "harvestman",
+        "de": "Weberknecht",
+        "it": "opilione",
+        "fr": "opilion",
+        "es": "opilión"
+      }
+    },
+    {
+      "id": "noun.tarantula",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🕷️",
+      "translations": {
+        "en": "tarantula",
+        "de": "Vogelspinne",
+        "it": "migale",
+        "fr": "mygale",
+        "es": "tarántula"
+      }
+    }
+  ]
+}

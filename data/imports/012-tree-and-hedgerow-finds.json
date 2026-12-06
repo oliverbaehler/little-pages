@@ -1,0 +1,307 @@
+{
+  "version": 1,
+  "id": "012-tree-and-hedgerow-finds",
+  "source": {
+    "name": "Little Pages trees and hedgerow finds",
+    "license": "Apache-2.0",
+    "attribution": "Original five-language plant and find labels. Plant/fruit relationships reviewed against Woodland Trust species guides; less common Italian terms checked with Treccani. Game photographs are separately licensed and attributed in dist/assets/nature/CREDITS.md. Visual cues here are emoji; photographs are used in the nature activity.",
+    "references": [
+      "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/how-to-identify-trees/",
+      "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/sweet-chestnut/",
+      "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/blackthorn/",
+      "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/plants/wild-flowers/dog-rose/",
+      "https://www.treccani.it/enciclopedia/faggiola/",
+      "https://www.treccani.it/vocabolario/prugnola/",
+      "https://dle.rae.es/hayuco",
+      "https://dle.rae.es/escaramujo"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "noun.walnut-tree",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌳",
+      "translations": {
+        "en": "walnut tree",
+        "de": "Walnussbaum",
+        "it": "noce",
+        "fr": "noyer",
+        "es": "nogal"
+      }
+    },
+    {
+      "id": "noun.sweet-chestnut-tree",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌳",
+      "translations": {
+        "en": "sweet chestnut tree",
+        "de": "Edelkastanie",
+        "it": "castagno",
+        "fr": "châtaignier",
+        "es": "castaño"
+      }
+    },
+    {
+      "id": "noun.ash-tree",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌳",
+      "translations": {
+        "en": "ash tree",
+        "de": "Esche",
+        "it": "frassino",
+        "fr": "frêne",
+        "es": "fresno"
+      }
+    },
+    {
+      "id": "noun.apple-tree",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌳",
+      "translations": {
+        "en": "apple tree",
+        "de": "Apfelbaum",
+        "it": "melo",
+        "fr": "pommier",
+        "es": "manzano"
+      }
+    },
+    {
+      "id": "noun.pear-tree",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌳",
+      "translations": {
+        "en": "pear tree",
+        "de": "Birnbaum",
+        "it": "pero",
+        "fr": "poirier",
+        "es": "peral"
+      }
+    },
+    {
+      "id": "noun.hazel",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌿",
+      "translations": {
+        "en": "hazel",
+        "de": "Haselstrauch",
+        "it": "nocciolo",
+        "fr": "noisetier",
+        "es": "avellano"
+      }
+    },
+    {
+      "id": "noun.elder",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌿",
+      "translations": {
+        "en": "elder",
+        "de": "Holunder",
+        "it": "sambuco",
+        "fr": "sureau",
+        "es": "saúco"
+      }
+    },
+    {
+      "id": "noun.hawthorn",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌿",
+      "translations": {
+        "en": "hawthorn",
+        "de": "Weißdorn",
+        "it": "biancospino",
+        "fr": "aubépine",
+        "es": "espino albar"
+      }
+    },
+    {
+      "id": "noun.blackthorn",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌿",
+      "translations": {
+        "en": "blackthorn",
+        "de": "Schlehdorn",
+        "it": "prugnolo",
+        "fr": "prunellier",
+        "es": "endrino"
+      }
+    },
+    {
+      "id": "noun.holly",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌿",
+      "translations": {
+        "en": "holly",
+        "de": "Stechpalme",
+        "it": "agrifoglio",
+        "fr": "houx",
+        "es": "acebo"
+      }
+    },
+    {
+      "id": "noun.dog-rose",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌸",
+      "translations": {
+        "en": "dog rose",
+        "de": "Hundsrose",
+        "it": "rosa canina",
+        "fr": "églantier",
+        "es": "rosal silvestre"
+      }
+    },
+    {
+      "id": "noun.walnut",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🥜",
+      "translations": {
+        "en": "walnut",
+        "de": "Walnuss",
+        "it": "noce",
+        "fr": "noix",
+        "es": "nuez"
+      }
+    },
+    {
+      "id": "noun.hazelnut",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌰",
+      "translations": {
+        "en": "hazelnut",
+        "de": "Haselnuss",
+        "it": "nocciola",
+        "fr": "noisette",
+        "es": "avellana"
+      }
+    },
+    {
+      "id": "noun.conker",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌰",
+      "translations": {
+        "en": "conker",
+        "de": "Rosskastaniensamen",
+        "it": "seme di ippocastano",
+        "fr": "marron d’Inde",
+        "es": "castaña de Indias"
+      }
+    },
+    {
+      "id": "noun.beech-nut",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌰",
+      "translations": {
+        "en": "beech nut",
+        "de": "Buchecker",
+        "it": "faggiola",
+        "fr": "faîne",
+        "es": "hayuco"
+      }
+    },
+    {
+      "id": "noun.winged-seed",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌱",
+      "translations": {
+        "en": "winged seed",
+        "de": "Flügelsamen",
+        "it": "seme alato",
+        "fr": "graine ailée",
+        "es": "semilla alada"
+      }
+    },
+    {
+      "id": "noun.elderberry",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🫐",
+      "translations": {
+        "en": "elderberry",
+        "de": "Holunderbeere",
+        "it": "bacca di sambuco",
+        "fr": "baie de sureau",
+        "es": "baya de saúco"
+      }
+    },
+    {
+      "id": "noun.haw",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🔴",
+      "translations": {
+        "en": "haw",
+        "de": "Weißdornfrucht",
+        "it": "frutto del biancospino",
+        "fr": "fruit de l’aubépine",
+        "es": "fruto del espino albar"
+      }
+    },
+    {
+      "id": "noun.sloe",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🫐",
+      "translations": {
+        "en": "sloe",
+        "de": "Schlehe",
+        "it": "prugnola",
+        "fr": "prunelle",
+        "es": "endrina"
+      }
+    },
+    {
+      "id": "noun.holly-berry",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🔴",
+      "translations": {
+        "en": "holly berry",
+        "de": "Stechpalmenbeere",
+        "it": "bacca di agrifoglio",
+        "fr": "baie de houx",
+        "es": "baya de acebo"
+      }
+    },
+    {
+      "id": "noun.rosehip",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🔴",
+      "translations": {
+        "en": "rose hip",
+        "de": "Hagebutte",
+        "it": "cinorrodo",
+        "fr": "cynorrhodon",
+        "es": "escaramujo"
+      }
+    },
+    {
+      "id": "noun.elderflower",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌼",
+      "translations": {
+        "en": "elderflower",
+        "de": "Holunderblüte",
+        "it": "fiore di sambuco",
+        "fr": "fleur de sureau",
+        "es": "flor de saúco"
+      }
+    }
+  ]
+}

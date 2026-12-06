@@ -1,0 +1,435 @@
+{
+  "version": 1,
+  "id": "017-more-garden-and-wetland-birds",
+  "source": {
+    "name": "Little Pages more garden, woodland, and wetland birds",
+    "license": "Apache-2.0",
+    "attribution": "Original five-language animal labels with original SVG teaching illustrations in dist/animal-art.js. References support name and representative visible-feature review; third-party definitions and pictures are not copied. Illustrations are simplified examples, with representative adult or male plumage where appropriate. Emoji are fallback category cues.",
+    "references": [
+      "https://www.rspb.org.uk/whats-happening/big-garden-birdwatch/birds-to-spot",
+      "https://www.rspb.org.uk/birds-and-wildlife/nuthatch",
+      "https://www.lipu.it/uccelli/conoscerli-proteggerli/regolo",
+      "https://www.lipu.it/uccelli/conoscerli-proteggerli/fiorrancino",
+      "https://www.lipu.it/uccelli/conoscerli-proteggerli/rampichino-comune",
+      "https://atlasaves.seo.org/ave/agateador-europeo/"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "noun.long-tailed-tit",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "long-tailed tit",
+        "de": "Schwanzmeise",
+        "it": "codibugnolo",
+        "fr": "mésange à longue queue",
+        "es": "mito común"
+      }
+    },
+    {
+      "id": "noun.coal-tit",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "coal tit",
+        "de": "Tannenmeise",
+        "it": "cincia mora",
+        "fr": "mésange noire",
+        "es": "carbonero garrapinos"
+      }
+    },
+    {
+      "id": "noun.nuthatch",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "nuthatch",
+        "de": "Kleiber",
+        "it": "picchio muratore",
+        "fr": "sittelle torchepot",
+        "es": "trepador azul"
+      }
+    },
+    {
+      "id": "noun.short-toed-treecreeper",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "short-toed treecreeper",
+        "de": "Gartenbaumläufer",
+        "it": "rampichino comune",
+        "fr": "grimpereau des jardins",
+        "es": "agateador europeo"
+      }
+    },
+    {
+      "id": "noun.dunnock",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "dunnock",
+        "de": "Heckenbraunelle",
+        "it": "passera scopaiola",
+        "fr": "accenteur mouchet",
+        "es": "acentor común"
+      }
+    },
+    {
+      "id": "noun.blackcap",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "blackcap",
+        "de": "Mönchsgrasmücke",
+        "it": "capinera",
+        "fr": "fauvette à tête noire",
+        "es": "curruca capirotada"
+      }
+    },
+    {
+      "id": "noun.song-thrush",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "song thrush",
+        "de": "Singdrossel",
+        "it": "tordo bottaccio",
+        "fr": "grive musicienne",
+        "es": "zorzal común"
+      }
+    },
+    {
+      "id": "noun.mistle-thrush",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "mistle thrush",
+        "de": "Misteldrossel",
+        "it": "tordela",
+        "fr": "grive draine",
+        "es": "zorzal charlo"
+      }
+    },
+    {
+      "id": "noun.nightingale",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "nightingale",
+        "de": "Nachtigall",
+        "it": "usignolo",
+        "fr": "rossignol philomèle",
+        "es": "ruiseñor común"
+      }
+    },
+    {
+      "id": "noun.goldcrest",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "goldcrest",
+        "de": "Wintergoldhähnchen",
+        "it": "regolo",
+        "fr": "roitelet huppé",
+        "es": "reyezuelo sencillo"
+      }
+    },
+    {
+      "id": "noun.firecrest",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "firecrest",
+        "de": "Sommergoldhähnchen",
+        "it": "fiorrancino",
+        "fr": "roitelet triple bandeau",
+        "es": "reyezuelo listado"
+      }
+    },
+    {
+      "id": "noun.white-wagtail",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "white wagtail",
+        "de": "Bachstelze",
+        "it": "ballerina bianca",
+        "fr": "bergeronnette grise",
+        "es": "lavandera blanca"
+      }
+    },
+    {
+      "id": "noun.yellowhammer",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "yellowhammer",
+        "de": "Goldammer",
+        "it": "zigolo giallo",
+        "fr": "bruant jaune",
+        "es": "escribano cerillo"
+      }
+    },
+    {
+      "id": "noun.skylark",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "skylark",
+        "de": "Feldlerche",
+        "it": "allodola",
+        "fr": "alouette des champs",
+        "es": "alondra común"
+      }
+    },
+    {
+      "id": "noun.common-redstart",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "redstart",
+        "de": "Gartenrotschwanz",
+        "it": "codirosso comune",
+        "fr": "rougequeue à front blanc",
+        "es": "colirrojo real"
+      }
+    },
+    {
+      "id": "noun.collared-dove",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🕊️",
+      "translations": {
+        "en": "collared dove",
+        "de": "Türkentaube",
+        "it": "tortora dal collare",
+        "fr": "tourterelle turque",
+        "es": "tórtola turca"
+      }
+    },
+    {
+      "id": "noun.jackdaw",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦‍⬛",
+      "translations": {
+        "en": "jackdaw",
+        "de": "Dohle",
+        "it": "taccola",
+        "fr": "choucas des tours",
+        "es": "grajilla occidental"
+      }
+    },
+    {
+      "id": "noun.rook",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦‍⬛",
+      "translations": {
+        "en": "rook",
+        "de": "Saatkrähe",
+        "it": "corvo comune",
+        "fr": "corbeau freux",
+        "es": "graja"
+      }
+    },
+    {
+      "id": "noun.lapwing",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "lapwing",
+        "de": "Kiebitz",
+        "it": "pavoncella",
+        "fr": "vanneau huppé",
+        "es": "avefría europea"
+      }
+    },
+    {
+      "id": "noun.cormorant",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "cormorant",
+        "de": "Kormoran",
+        "it": "cormorano",
+        "fr": "grand cormoran",
+        "es": "cormorán grande"
+      }
+    },
+    {
+      "id": "noun.great-crested-grebe",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦆",
+      "translations": {
+        "en": "great crested grebe",
+        "de": "Haubentaucher",
+        "it": "svasso maggiore",
+        "fr": "grèbe huppé",
+        "es": "somormujo lavanco"
+      }
+    },
+    {
+      "id": "noun.spoonbill",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "spoonbill",
+        "de": "Löffler",
+        "it": "spatola",
+        "fr": "spatule blanche",
+        "es": "espátula común"
+      }
+    },
+    {
+      "id": "noun.red-kite",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦅",
+      "translations": {
+        "en": "red kite",
+        "de": "Rotmilan",
+        "it": "nibbio reale",
+        "fr": "milan royal",
+        "es": "milano real"
+      }
+    },
+    {
+      "id": "noun.hoopoe",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "hoopoe",
+        "de": "Wiedehopf",
+        "it": "upupa",
+        "fr": "huppe fasciée",
+        "es": "abubilla"
+      }
+    },
+    {
+      "id": "noun.black-redstart",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "black redstart",
+        "de": "Hausrotschwanz",
+        "it": "codirosso spazzacamino",
+        "fr": "rougequeue noir",
+        "es": "colirrojo tizón"
+      }
+    },
+    {
+      "id": "noun.siskin",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "siskin",
+        "de": "Erlenzeisig",
+        "it": "lucherino",
+        "fr": "tarin des aulnes",
+        "es": "lúgano"
+      }
+    },
+    {
+      "id": "noun.serin",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "serin",
+        "de": "Girlitz",
+        "it": "verzellino",
+        "fr": "serin cini",
+        "es": "verdecillo"
+      }
+    },
+    {
+      "id": "noun.hawfinch",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "hawfinch",
+        "de": "Kernbeißer",
+        "it": "frosone",
+        "fr": "grosbec casse-noyaux",
+        "es": "picogordo"
+      }
+    },
+    {
+      "id": "noun.tree-sparrow",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "tree sparrow",
+        "de": "Feldsperling",
+        "it": "passera mattugia",
+        "fr": "moineau friquet",
+        "es": "gorrión molinero"
+      }
+    },
+    {
+      "id": "noun.green-woodpecker",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐦",
+      "translations": {
+        "en": "green woodpecker",
+        "de": "Grünspecht",
+        "it": "picchio verde",
+        "fr": "pic vert",
+        "es": "pito real europeo"
+      }
+    },
+    {
+      "id": "noun.little-owl",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦉",
+      "translations": {
+        "en": "little owl",
+        "de": "Steinkauz",
+        "it": "civetta",
+        "fr": "chevêche d’Athéna",
+        "es": "mochuelo común"
+      }
+    },
+    {
+      "id": "noun.tawny-owl",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦉",
+      "translations": {
+        "en": "tawny owl",
+        "de": "Waldkauz",
+        "it": "allocco",
+        "fr": "chouette hulotte",
+        "es": "cárabo común"
+      }
+    }
+  ]
+}

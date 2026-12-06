@@ -1,0 +1,739 @@
+{
+  "version": 1,
+  "id": "009-phrase-building-words",
+  "source": {
+    "name": "Little Pages base words for phrase references",
+    "license": "Apache-2.0",
+    "attribution": "Original reviewed five-language dictionary entries with Unicode visual cues. Personal pronouns use dictionary subject forms; generic one differs from the number. New verbs have no generated conjugation tables. Phrase-specific inflection references are reviewed separately."
+  },
+  "concepts": [
+    {
+      "id": "adverb.where",
+      "pos": "adverb",
+      "topic": "grammar",
+      "emoji": "❓",
+      "translations": {
+        "en": "where",
+        "de": "wo",
+        "it": "dove",
+        "fr": "où",
+        "es": "dónde"
+      }
+    },
+    {
+      "id": "adverb.not",
+      "pos": "adverb",
+      "topic": "grammar",
+      "emoji": "🚫",
+      "translations": {
+        "en": "not",
+        "de": "nicht",
+        "it": "non",
+        "fr": "ne… pas",
+        "es": "no"
+      }
+    },
+    {
+      "id": "preposition.of",
+      "pos": "preposition",
+      "topic": "grammar",
+      "emoji": "🔗",
+      "translations": {
+        "en": "of",
+        "de": "von",
+        "it": "di",
+        "fr": "de",
+        "es": "de"
+      }
+    },
+    {
+      "id": "preposition.by",
+      "pos": "preposition",
+      "topic": "grammar",
+      "emoji": "✍️",
+      "translations": {
+        "en": "by",
+        "de": "von",
+        "it": "da",
+        "fr": "par",
+        "es": "por"
+      }
+    },
+    {
+      "id": "conjunction.that",
+      "pos": "conjunction",
+      "topic": "grammar",
+      "emoji": "💬",
+      "translations": {
+        "en": "that",
+        "de": "dass",
+        "it": "che",
+        "fr": "que",
+        "es": "que"
+      }
+    },
+    {
+      "id": "pronoun.it",
+      "pos": "pronoun",
+      "topic": "grammar",
+      "emoji": "📦",
+      "translations": {
+        "en": "it",
+        "de": "es",
+        "it": "esso",
+        "fr": "il",
+        "es": "ello"
+      }
+    },
+    {
+      "id": "pronoun.one",
+      "pos": "pronoun",
+      "topic": "grammar",
+      "emoji": "👤",
+      "translations": {
+        "en": "one",
+        "de": "man",
+        "it": "si",
+        "fr": "on",
+        "es": "uno"
+      }
+    },
+    {
+      "id": "noun.break",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "⏸️",
+      "translations": {
+        "en": "break",
+        "de": "Pause",
+        "it": "pausa",
+        "fr": "pause",
+        "es": "descanso"
+      }
+    },
+    {
+      "id": "noun.favor",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🤲",
+      "translations": {
+        "en": "favor",
+        "de": "Gefallen",
+        "it": "favore",
+        "fr": "faveur",
+        "es": "favor"
+      }
+    },
+    {
+      "id": "noun.attention",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "👀",
+      "translations": {
+        "en": "attention",
+        "de": "Aufmerksamkeit",
+        "it": "attenzione",
+        "fr": "attention",
+        "es": "atención"
+      }
+    },
+    {
+      "id": "noun.caution",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "⚠️",
+      "translations": {
+        "en": "caution",
+        "de": "Vorsicht",
+        "it": "prudenza",
+        "fr": "prudence",
+        "es": "cuidado"
+      }
+    },
+    {
+      "id": "noun.order",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🗂️",
+      "translations": {
+        "en": "order",
+        "de": "Ordnung",
+        "it": "ordine",
+        "fr": "ordre",
+        "es": "orden"
+      }
+    },
+    {
+      "id": "noun.hug",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🫂",
+      "translations": {
+        "en": "hug",
+        "de": "Umarmung",
+        "it": "abbraccio",
+        "fr": "câlin",
+        "es": "abrazo"
+      }
+    },
+    {
+      "id": "noun.help",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🆘",
+      "translations": {
+        "en": "help",
+        "de": "Hilfe",
+        "it": "aiuto",
+        "fr": "aide",
+        "es": "ayuda"
+      }
+    },
+    {
+      "id": "noun.loan",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "📖",
+      "translations": {
+        "en": "loan",
+        "de": "Leihe",
+        "it": "prestito",
+        "fr": "prêt",
+        "es": "préstamo"
+      }
+    },
+    {
+      "id": "verb.do",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "✅",
+      "translations": {
+        "en": "do",
+        "de": "tun",
+        "it": "fare",
+        "fr": "faire",
+        "es": "hacer"
+      }
+    },
+    {
+      "id": "verb.let",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "✋",
+      "translations": {
+        "en": "let",
+        "de": "lassen",
+        "it": "lasciare",
+        "fr": "laisser",
+        "es": "dejar"
+      }
+    },
+    {
+      "id": "verb.tidy-up",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🧺",
+      "translations": {
+        "en": "tidy up",
+        "de": "aufräumen",
+        "it": "mettere in ordine",
+        "fr": "ranger",
+        "es": "recoger"
+      }
+    },
+    {
+      "id": "verb.like",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "👍",
+      "translations": {
+        "en": "like",
+        "de": "mögen",
+        "it": "piacere",
+        "fr": "aimer",
+        "es": "gustar"
+      }
+    },
+    {
+      "id": "verb.please",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "😊",
+      "translations": {
+        "en": "please",
+        "de": "gefallen",
+        "it": "piacere",
+        "fr": "plaire",
+        "es": "agradar"
+      }
+    },
+    {
+      "id": "verb.borrow",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "📚",
+      "translations": {
+        "en": "borrow",
+        "de": "ausleihen",
+        "it": "prendere in prestito",
+        "fr": "emprunter",
+        "es": "pedir prestado"
+      }
+    },
+    {
+      "id": "verb.request",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🙏",
+      "translations": {
+        "en": "request",
+        "de": "bitten",
+        "it": "chiedere",
+        "fr": "demander",
+        "es": "pedir"
+      }
+    },
+    {
+      "id": "verb.lend",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "📖",
+      "translations": {
+        "en": "lend",
+        "de": "verleihen",
+        "it": "prestare",
+        "fr": "prêter",
+        "es": "prestar"
+      }
+    },
+    {
+      "id": "verb.hurt",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🤕",
+      "translations": {
+        "en": "hurt",
+        "de": "wehtun",
+        "it": "fare male",
+        "fr": "faire mal",
+        "es": "doler"
+      }
+    },
+    {
+      "id": "verb.hold",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🤲",
+      "translations": {
+        "en": "hold",
+        "de": "halten",
+        "it": "tenere",
+        "fr": "tenir",
+        "es": "sostener"
+      }
+    },
+    {
+      "id": "adjective.careful",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "⚠️",
+      "translations": {
+        "en": "careful",
+        "de": "vorsichtig",
+        "it": "attento",
+        "fr": "prudent",
+        "es": "cuidadoso"
+      }
+    },
+    {
+      "id": "adjective.good",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "👍",
+      "translations": {
+        "en": "good",
+        "de": "gut",
+        "it": "buono",
+        "fr": "bon",
+        "es": "bueno"
+      }
+    },
+    {
+      "id": "adjective.nice",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🌷",
+      "translations": {
+        "en": "nice",
+        "de": "nett",
+        "it": "piacevole",
+        "fr": "agréable",
+        "es": "agradable"
+      }
+    },
+    {
+      "id": "adjective.done",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "✅",
+      "translations": {
+        "en": "done",
+        "de": "fertig",
+        "it": "finito",
+        "fr": "fini",
+        "es": "acabado"
+      }
+    },
+    {
+      "id": "adverb.more",
+      "pos": "adverb",
+      "topic": "describing",
+      "emoji": "➕",
+      "translations": {
+        "en": "more",
+        "de": "mehr",
+        "it": "più",
+        "fr": "plus",
+        "es": "más"
+      }
+    },
+    {
+      "id": "adverb.badly",
+      "pos": "adverb",
+      "topic": "describing",
+      "emoji": "👎",
+      "translations": {
+        "en": "badly",
+        "de": "schlecht",
+        "it": "male",
+        "fr": "mal",
+        "es": "mal"
+      }
+    },
+    {
+      "id": "adverb.well",
+      "pos": "adverb",
+      "topic": "describing",
+      "emoji": "👍",
+      "translations": {
+        "en": "well",
+        "de": "gut",
+        "it": "bene",
+        "fr": "bien",
+        "es": "bien"
+      }
+    },
+    {
+      "id": "noun.hunger",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🍽️",
+      "translations": {
+        "en": "hunger",
+        "de": "Hunger",
+        "it": "fame",
+        "fr": "faim",
+        "es": "hambre"
+      }
+    },
+    {
+      "id": "noun.thirst",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "💧",
+      "translations": {
+        "en": "thirst",
+        "de": "Durst",
+        "it": "sete",
+        "fr": "soif",
+        "es": "sed"
+      }
+    },
+    {
+      "id": "noun.sleep",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "😴",
+      "translations": {
+        "en": "sleep",
+        "de": "Schlaf",
+        "it": "sonno",
+        "fr": "sommeil",
+        "es": "sueño"
+      }
+    },
+    {
+      "id": "noun.need",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🤲",
+      "translations": {
+        "en": "need",
+        "de": "Bedürfnis",
+        "it": "bisogno",
+        "fr": "besoin",
+        "es": "necesidad"
+      }
+    },
+    {
+      "id": "noun.bathroom",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🛁",
+      "translations": {
+        "en": "bathroom",
+        "de": "Badezimmer",
+        "it": "bagno",
+        "fr": "salle de bains",
+        "es": "baño"
+      }
+    },
+    {
+      "id": "noun.time-occasion",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🔁",
+      "translations": {
+        "en": "time",
+        "de": "Mal",
+        "it": "volta",
+        "fr": "fois",
+        "es": "vez"
+      }
+    },
+    {
+      "id": "noun.day-duration",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🌤️",
+      "translations": {
+        "en": "day",
+        "de": "Tag",
+        "it": "giornata",
+        "fr": "journée",
+        "es": "jornada"
+      }
+    },
+    {
+      "id": "noun.end",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🏁",
+      "translations": {
+        "en": "end",
+        "de": "Ende",
+        "it": "fine",
+        "fr": "fin",
+        "es": "fin"
+      }
+    },
+    {
+      "id": "adverb.home",
+      "pos": "adverb",
+      "topic": "position",
+      "emoji": "🏠",
+      "translations": {
+        "en": "home",
+        "de": "nach Hause",
+        "it": "a casa",
+        "fr": "à la maison",
+        "es": "a casa"
+      }
+    },
+    {
+      "id": "adverb.all",
+      "pos": "adverb",
+      "topic": "describing",
+      "emoji": "✅",
+      "translations": {
+        "en": "all",
+        "de": "ganz",
+        "it": "del tutto",
+        "fr": "tout",
+        "es": "del todo"
+      }
+    },
+    {
+      "id": "verb.join-in",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🙋",
+      "translations": {
+        "en": "join in",
+        "de": "mitmachen",
+        "it": "partecipare",
+        "fr": "participer",
+        "es": "participar"
+      }
+    },
+    {
+      "id": "verb.excuse",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🙏",
+      "translations": {
+        "en": "excuse",
+        "de": "entschuldigen",
+        "it": "scusare",
+        "fr": "excuser",
+        "es": "perdonar"
+      }
+    },
+    {
+      "id": "verb.thank",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🙏",
+      "translations": {
+        "en": "thank",
+        "de": "danken",
+        "it": "ringraziare",
+        "fr": "remercier",
+        "es": "agradecer"
+      }
+    },
+    {
+      "id": "verb.must",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "⚠️",
+      "translations": {
+        "en": "must",
+        "de": "müssen",
+        "it": "dovere",
+        "fr": "devoir",
+        "es": "deber"
+      }
+    },
+    {
+      "id": "verb.put",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🫳",
+      "translations": {
+        "en": "put",
+        "de": "legen / stellen",
+        "it": "mettere",
+        "fr": "mettre",
+        "es": "poner"
+      }
+    },
+    {
+      "id": "verb.put-on",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "👕",
+      "translations": {
+        "en": "put on",
+        "de": "anziehen",
+        "it": "mettersi",
+        "fr": "mettre",
+        "es": "ponerse"
+      }
+    },
+    {
+      "id": "verb.begin",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "▶️",
+      "translations": {
+        "en": "begin",
+        "de": "anfangen",
+        "it": "cominciare",
+        "fr": "débuter",
+        "es": "comenzar"
+      }
+    },
+    {
+      "id": "verb.return-home",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🏠",
+      "translations": {
+        "en": "return home",
+        "de": "nach Hause zurückkehren",
+        "it": "tornare a casa",
+        "fr": "rentrer",
+        "es": "volver a casa"
+      }
+    },
+    {
+      "id": "noun.heat",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "☀️",
+      "translations": {
+        "en": "heat",
+        "de": "Hitze",
+        "it": "calore",
+        "fr": "chaleur",
+        "es": "calor"
+      }
+    },
+    {
+      "id": "preposition.until",
+      "pos": "preposition",
+      "topic": "position",
+      "emoji": "⏳",
+      "translations": {
+        "en": "until",
+        "de": "bis",
+        "it": "fino a",
+        "fr": "jusqu’à",
+        "es": "hasta"
+      }
+    },
+    {
+      "id": "determiner.little",
+      "pos": "determiner",
+      "topic": "grammar",
+      "emoji": "💧",
+      "translations": {
+        "en": "little",
+        "de": "wenig",
+        "it": "poco",
+        "fr": "peu de",
+        "es": "poco"
+      }
+    },
+    {
+      "id": "preposition.toward",
+      "pos": "preposition",
+      "topic": "position",
+      "emoji": "🧭",
+      "translations": {
+        "en": "toward",
+        "de": "zu / nach",
+        "it": "verso",
+        "fr": "vers",
+        "es": "hacia"
+      }
+    },
+    {
+      "id": "verb.shut",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🚪",
+      "translations": {
+        "en": "shut",
+        "de": "zumachen",
+        "it": "chiudere",
+        "fr": "fermer",
+        "es": "cerrar"
+      }
+    },
+    {
+      "id": "noun.apology",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🙇",
+      "translations": {
+        "en": "apology",
+        "de": "Entschuldigung",
+        "it": "scusa",
+        "fr": "excuse",
+        "es": "disculpa"
+      }
+    }
+  ]
+}

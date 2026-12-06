@@ -1,0 +1,538 @@
+{
+  "version": 1,
+  "id": "004-school-kitchen-discoveries",
+  "source": {
+    "name": "Little Pages curated school, kitchen, and everyday discoveries",
+    "license": "Apache-2.0",
+    "attribution": "Original authored five-language vocabulary with Unicode emoji cues; dictionary references used for spelling and sense checks.",
+    "references": [
+      "https://www.treccani.it/vocabolario/falafel/",
+      "https://dictionnaire-academie.fr/article/B0F00224",
+      "https://www.duden.de/rechtschreibung/Schleife_Schlinge",
+      "https://www.treccani.it/vocabolario/portablocco/",
+      "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8365166/planchette-a-pince"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "noun.pen",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🖊️",
+      "translations": {
+        "en": "pen",
+        "de": "Kugelschreiber",
+        "it": "penna",
+        "fr": "stylo",
+        "es": "bolígrafo"
+      }
+    },
+    {
+      "id": "noun.paintbrush",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🖌️",
+      "translations": {
+        "en": "paintbrush",
+        "de": "Pinsel",
+        "it": "pennello",
+        "fr": "pinceau",
+        "es": "pincel"
+      }
+    },
+    {
+      "id": "noun.clipboard",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "📋",
+      "translations": {
+        "en": "clipboard",
+        "de": "Klemmbrett",
+        "it": "portablocco",
+        "fr": "planchette à pince",
+        "es": "portapapeles"
+      }
+    },
+    {
+      "id": "noun.folder",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "📁",
+      "translations": {
+        "en": "folder",
+        "de": "Mappe",
+        "it": "cartella",
+        "fr": "dossier",
+        "es": "carpeta"
+      }
+    },
+    {
+      "id": "noun.mailbox",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "📫",
+      "translations": {
+        "en": "mailbox",
+        "de": "Briefkasten",
+        "it": "cassetta delle lettere",
+        "fr": "boîte aux lettres",
+        "es": "buzón"
+      }
+    },
+    {
+      "id": "noun.newspaper",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "📰",
+      "translations": {
+        "en": "newspaper",
+        "de": "Zeitung",
+        "it": "giornale",
+        "fr": "journal",
+        "es": "periódico"
+      }
+    },
+    {
+      "id": "noun.bookmark",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🔖",
+      "translations": {
+        "en": "bookmark",
+        "de": "Lesezeichen",
+        "it": "segnalibro",
+        "fr": "marque-page",
+        "es": "marcapáginas"
+      }
+    },
+    {
+      "id": "noun.parchment-scroll",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "📜",
+      "translations": {
+        "en": "parchment scroll",
+        "de": "Pergamentrolle",
+        "it": "rotolo di pergamena",
+        "fr": "rouleau de parchemin",
+        "es": "rollo de pergamino"
+      }
+    },
+    {
+      "id": "noun.ribbon-bow",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🎀",
+      "translations": {
+        "en": "ribbon bow",
+        "de": "Schleife",
+        "it": "fiocco",
+        "fr": "nœud",
+        "es": "lazo"
+      }
+    },
+    {
+      "id": "noun.trophy",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🏆",
+      "translations": {
+        "en": "trophy",
+        "de": "Pokal",
+        "it": "trofeo",
+        "fr": "trophée",
+        "es": "trofeo"
+      }
+    },
+    {
+      "id": "noun.medal",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🏅",
+      "translations": {
+        "en": "medal",
+        "de": "Medaille",
+        "it": "medaglia",
+        "fr": "médaille",
+        "es": "medalla"
+      }
+    },
+    {
+      "id": "noun.ticket",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🎟️",
+      "translations": {
+        "en": "ticket",
+        "de": "Eintrittskarte",
+        "it": "biglietto",
+        "fr": "billet",
+        "es": "entrada"
+      }
+    },
+    {
+      "id": "noun.flag",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🚩",
+      "translations": {
+        "en": "flag",
+        "de": "Fahne",
+        "it": "bandiera",
+        "fr": "drapeau",
+        "es": "bandera"
+      }
+    },
+    {
+      "id": "noun.padlock",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🔒",
+      "translations": {
+        "en": "padlock",
+        "de": "Vorhängeschloss",
+        "it": "lucchetto",
+        "fr": "cadenas",
+        "es": "candado"
+      }
+    },
+    {
+      "id": "noun.shield",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🛡️",
+      "translations": {
+        "en": "shield",
+        "de": "Schild",
+        "it": "scudo",
+        "fr": "bouclier",
+        "es": "escudo"
+      }
+    },
+    {
+      "id": "noun.parachute",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🪂",
+      "translations": {
+        "en": "parachute",
+        "de": "Fallschirm",
+        "it": "paracadute",
+        "fr": "parachute",
+        "es": "paracaídas"
+      }
+    },
+    {
+      "id": "noun.goggles",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "🥽",
+      "translations": {
+        "en": "safety goggles",
+        "de": "Schutzbrille",
+        "it": "occhiali protettivi",
+        "fr": "lunettes de protection",
+        "es": "gafas protectoras"
+      }
+    },
+    {
+      "id": "noun.rescue-helmet",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "⛑️",
+      "translations": {
+        "en": "rescue helmet",
+        "de": "Rettungshelm",
+        "it": "casco di soccorso",
+        "fr": "casque de secours",
+        "es": "casco de rescate"
+      }
+    },
+    {
+      "id": "noun.brain",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "🧠",
+      "translations": {
+        "en": "brain",
+        "de": "Gehirn",
+        "it": "cervello",
+        "fr": "cerveau",
+        "es": "cerebro"
+      }
+    },
+    {
+      "id": "noun.bone",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "🦴",
+      "translations": {
+        "en": "bone",
+        "de": "Knochen",
+        "it": "osso",
+        "fr": "os",
+        "es": "hueso"
+      }
+    },
+    {
+      "id": "noun.footprint",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "👣",
+      "translations": {
+        "en": "footprint",
+        "de": "Fußabdruck",
+        "it": "impronta",
+        "fr": "empreinte de pas",
+        "es": "huella"
+      }
+    },
+    {
+      "id": "noun.lung",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "🫁",
+      "translations": {
+        "en": "lung",
+        "de": "Lunge",
+        "it": "polmone",
+        "fr": "poumon",
+        "es": "pulmón"
+      }
+    },
+    {
+      "id": "noun.hiking-boot",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "🥾",
+      "translations": {
+        "en": "hiking boot",
+        "de": "Wanderschuh",
+        "it": "scarpone da trekking",
+        "fr": "chaussure de randonnée",
+        "es": "bota de senderismo"
+      }
+    },
+    {
+      "id": "noun.sneaker",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "👟",
+      "translations": {
+        "en": "sneaker",
+        "de": "Turnschuh",
+        "it": "scarpa da ginnastica",
+        "fr": "basket",
+        "es": "zapatilla deportiva"
+      }
+    },
+    {
+      "id": "noun.chopsticks",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🥢",
+      "translations": {
+        "en": "chopsticks",
+        "de": "Essstäbchen",
+        "it": "bacchette",
+        "fr": "baguettes",
+        "es": "palillos"
+      }
+    },
+    {
+      "id": "noun.teapot",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🫖",
+      "translations": {
+        "en": "teapot",
+        "de": "Teekanne",
+        "it": "teiera",
+        "fr": "théière",
+        "es": "tetera"
+      }
+    },
+    {
+      "id": "noun.frying-pan",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🍳",
+      "translations": {
+        "en": "frying pan",
+        "de": "Bratpfanne",
+        "it": "padella",
+        "fr": "poêle",
+        "es": "sartén"
+      }
+    },
+    {
+      "id": "noun.falafel",
+      "pos": "noun",
+      "topic": "food",
+      "emoji": "🧆",
+      "translations": {
+        "en": "falafel",
+        "de": "Falafel",
+        "it": "falafel",
+        "fr": "falafel",
+        "es": "falafel"
+      }
+    },
+    {
+      "id": "noun.pita",
+      "pos": "noun",
+      "topic": "food",
+      "emoji": "🫓",
+      "translations": {
+        "en": "pita bread",
+        "de": "Pitabrot",
+        "it": "pane pita",
+        "fr": "pain pita",
+        "es": "pan de pita"
+      }
+    },
+    {
+      "id": "noun.cheese-fondue",
+      "pos": "noun",
+      "topic": "food",
+      "emoji": "🫕",
+      "translations": {
+        "en": "cheese fondue",
+        "de": "Käsefondue",
+        "it": "fonduta di formaggio",
+        "fr": "fondue au fromage",
+        "es": "fondue de queso"
+      }
+    },
+    {
+      "id": "noun.caramel-custard",
+      "pos": "noun",
+      "topic": "food",
+      "emoji": "🍮",
+      "translations": {
+        "en": "caramel custard",
+        "de": "Karamellpudding",
+        "it": "crème caramel",
+        "fr": "crème caramel",
+        "es": "flan"
+      }
+    },
+    {
+      "id": "noun.juice-box",
+      "pos": "noun",
+      "topic": "food",
+      "emoji": "🧃",
+      "translations": {
+        "en": "juice box",
+        "de": "Saftkarton",
+        "it": "succo in cartone",
+        "fr": "brique de jus",
+        "es": "caja de zumo"
+      }
+    },
+    {
+      "id": "noun.cup-with-straw",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🥤",
+      "translations": {
+        "en": "cup with a straw",
+        "de": "Becher mit Strohhalm",
+        "it": "bicchiere con cannuccia",
+        "fr": "gobelet avec une paille",
+        "es": "vaso con pajita"
+      }
+    },
+    {
+      "id": "noun.shopping-bag",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🛍️",
+      "translations": {
+        "en": "shopping bag",
+        "de": "Einkaufstasche",
+        "it": "borsa della spesa",
+        "fr": "sac de courses",
+        "es": "bolsa de la compra"
+      }
+    },
+    {
+      "id": "noun.money",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "💰",
+      "translations": {
+        "en": "money",
+        "de": "Geld",
+        "it": "denaro",
+        "fr": "argent",
+        "es": "dinero"
+      }
+    },
+    {
+      "id": "noun.coin",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🪙",
+      "translations": {
+        "en": "coin",
+        "de": "Münze",
+        "it": "moneta",
+        "fr": "pièce de monnaie",
+        "es": "moneda"
+      }
+    },
+    {
+      "id": "noun.credit-card",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "💳",
+      "translations": {
+        "en": "credit card",
+        "de": "Kreditkarte",
+        "it": "carta di credito",
+        "fr": "carte de crédit",
+        "es": "tarjeta de crédito"
+      }
+    },
+    {
+      "id": "noun.receipt",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🧾",
+      "translations": {
+        "en": "receipt",
+        "de": "Kassenbon",
+        "it": "scontrino",
+        "fr": "ticket de caisse",
+        "es": "recibo de compra"
+      }
+    },
+    {
+      "id": "noun.clapperboard",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🎬",
+      "translations": {
+        "en": "clapperboard",
+        "de": "Filmklappe",
+        "it": "ciak",
+        "fr": "clap",
+        "es": "claqueta"
+      }
+    },
+    {
+      "id": "noun.video-camera",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "📹",
+      "translations": {
+        "en": "video camera",
+        "de": "Videokamera",
+        "it": "videocamera",
+        "fr": "caméscope",
+        "es": "videocámara"
+      }
+    }
+  ]
+}

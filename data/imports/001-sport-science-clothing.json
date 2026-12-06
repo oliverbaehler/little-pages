@@ -1,0 +1,531 @@
+{
+  "version": 1,
+  "id": "001-sport-science-clothing",
+  "source": {
+    "name": "Little Pages curated sport, science, and clothing vocabulary",
+    "license": "Apache-2.0",
+    "attribution": "Original five-language curation using Unicode emoji visual cues. Spanish búmeran spelling checked against RAE."
+  },
+  "concepts": [
+    {
+      "id": "noun.scorpion",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦂",
+      "translations": {
+        "en": "scorpion",
+        "de": "Skorpion",
+        "it": "scorpione",
+        "fr": "scorpion",
+        "es": "escorpión"
+      }
+    },
+    {
+      "id": "noun.cockroach",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪳",
+      "translations": {
+        "en": "cockroach",
+        "de": "Kakerlake",
+        "it": "scarafaggio",
+        "fr": "cafard",
+        "es": "cucaracha"
+      }
+    },
+    {
+      "id": "noun.coral",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪸",
+      "translations": {
+        "en": "coral",
+        "de": "Koralle",
+        "it": "corallo",
+        "fr": "corail",
+        "es": "coral"
+      }
+    },
+    {
+      "id": "noun.wing",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🪽",
+      "translations": {
+        "en": "wing",
+        "de": "Flügel",
+        "it": "ala",
+        "fr": "aile",
+        "es": "ala"
+      }
+    },
+    {
+      "id": "noun.spider-web",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🕸️",
+      "translations": {
+        "en": "spider web",
+        "de": "Spinnennetz",
+        "it": "ragnatela",
+        "fr": "toile d’araignée",
+        "es": "telaraña"
+      }
+    },
+    {
+      "id": "noun.basketball",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🏀",
+      "translations": {
+        "en": "basketball",
+        "de": "Basketball",
+        "it": "pallone da pallacanestro",
+        "fr": "ballon de basket",
+        "es": "balón de baloncesto"
+      }
+    },
+    {
+      "id": "noun.tennis-ball",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🎾",
+      "translations": {
+        "en": "tennis ball",
+        "de": "Tennisball",
+        "it": "pallina da tennis",
+        "fr": "balle de tennis",
+        "es": "pelota de tenis"
+      }
+    },
+    {
+      "id": "noun.baseball",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "⚾",
+      "translations": {
+        "en": "baseball",
+        "de": "Baseball",
+        "it": "palla da baseball",
+        "fr": "balle de baseball",
+        "es": "pelota de béisbol"
+      }
+    },
+    {
+      "id": "noun.volleyball",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🏐",
+      "translations": {
+        "en": "volleyball",
+        "de": "Volleyball",
+        "it": "pallone da pallavolo",
+        "fr": "ballon de volley",
+        "es": "balón de voleibol"
+      }
+    },
+    {
+      "id": "noun.rugby-ball",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🏉",
+      "translations": {
+        "en": "rugby ball",
+        "de": "Rugbyball",
+        "it": "pallone da rugby",
+        "fr": "ballon de rugby",
+        "es": "balón de rugby"
+      }
+    },
+    {
+      "id": "noun.badminton-racket",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🏸",
+      "translations": {
+        "en": "badminton racket",
+        "de": "Badmintonschläger",
+        "it": "racchetta da badminton",
+        "fr": "raquette de badminton",
+        "es": "raqueta de bádminton"
+      }
+    },
+    {
+      "id": "noun.hockey-stick",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🏒",
+      "translations": {
+        "en": "hockey stick",
+        "de": "Hockeyschläger",
+        "it": "bastone da hockey",
+        "fr": "crosse de hockey",
+        "es": "palo de hockey"
+      }
+    },
+    {
+      "id": "noun.bowling-pins",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🎳",
+      "translations": {
+        "en": "bowling pins",
+        "de": "Kegel",
+        "it": "birilli",
+        "fr": "quilles",
+        "es": "bolos"
+      }
+    },
+    {
+      "id": "noun.goal",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🥅",
+      "translations": {
+        "en": "goal",
+        "de": "Tor",
+        "it": "porta",
+        "fr": "but",
+        "es": "portería"
+      }
+    },
+    {
+      "id": "noun.boomerang",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🪃",
+      "translations": {
+        "en": "boomerang",
+        "de": "Bumerang",
+        "it": "boomerang",
+        "fr": "boomerang",
+        "es": "búmeran"
+      }
+    },
+    {
+      "id": "noun.skateboard",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🛹",
+      "translations": {
+        "en": "skateboard",
+        "de": "Skateboard",
+        "it": "skateboard",
+        "fr": "skateboard",
+        "es": "monopatín"
+      }
+    },
+    {
+      "id": "noun.sled",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🛷",
+      "translations": {
+        "en": "sled",
+        "de": "Schlitten",
+        "it": "slitta",
+        "fr": "luge",
+        "es": "trineo"
+      }
+    },
+    {
+      "id": "noun.roller-skates",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🛼",
+      "translations": {
+        "en": "roller skates",
+        "de": "Rollschuhe",
+        "it": "pattini a rotelle",
+        "fr": "patins à roulettes",
+        "es": "patines de ruedas"
+      }
+    },
+    {
+      "id": "noun.ice-skate",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "⛸️",
+      "translations": {
+        "en": "ice skate",
+        "de": "Schlittschuh",
+        "it": "pattino da ghiaccio",
+        "fr": "patin à glace",
+        "es": "patín de hielo"
+      }
+    },
+    {
+      "id": "noun.life-ring",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🛟",
+      "translations": {
+        "en": "life ring",
+        "de": "Rettungsring",
+        "it": "salvagente",
+        "fr": "bouée de sauvetage",
+        "es": "aro salvavidas"
+      }
+    },
+    {
+      "id": "noun.fishing-rod",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🎣",
+      "translations": {
+        "en": "fishing rod",
+        "de": "Angelrute",
+        "it": "canna da pesca",
+        "fr": "canne à pêche",
+        "es": "caña de pescar"
+      }
+    },
+    {
+      "id": "noun.diving-mask",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🤿",
+      "translations": {
+        "en": "diving mask",
+        "de": "Tauchmaske",
+        "it": "maschera da sub",
+        "fr": "masque de plongée",
+        "es": "máscara de buceo"
+      }
+    },
+    {
+      "id": "noun.magnifying-glass",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🔍",
+      "translations": {
+        "en": "magnifying glass",
+        "de": "Lupe",
+        "it": "lente d’ingrandimento",
+        "fr": "loupe",
+        "es": "lupa"
+      }
+    },
+    {
+      "id": "noun.telescope",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🔭",
+      "translations": {
+        "en": "telescope",
+        "de": "Teleskop",
+        "it": "telescopio",
+        "fr": "télescope",
+        "es": "telescopio"
+      }
+    },
+    {
+      "id": "noun.microscope",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🔬",
+      "translations": {
+        "en": "microscope",
+        "de": "Mikroskop",
+        "it": "microscopio",
+        "fr": "microscope",
+        "es": "microscopio"
+      }
+    },
+    {
+      "id": "noun.test-tube",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🧪",
+      "translations": {
+        "en": "test tube",
+        "de": "Reagenzglas",
+        "it": "provetta",
+        "fr": "tube à essai",
+        "es": "tubo de ensayo"
+      }
+    },
+    {
+      "id": "noun.thermometer",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🌡️",
+      "translations": {
+        "en": "thermometer",
+        "de": "Thermometer",
+        "it": "termometro",
+        "fr": "thermomètre",
+        "es": "termómetro"
+      }
+    },
+    {
+      "id": "noun.stethoscope",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🩺",
+      "translations": {
+        "en": "stethoscope",
+        "de": "Stethoskop",
+        "it": "stetoscopio",
+        "fr": "stéthoscope",
+        "es": "estetoscopio"
+      }
+    },
+    {
+      "id": "noun.adhesive-bandage",
+      "pos": "noun",
+      "topic": "home",
+      "emoji": "🩹",
+      "translations": {
+        "en": "adhesive bandage",
+        "de": "Pflaster",
+        "it": "cerotto",
+        "fr": "pansement",
+        "es": "tirita"
+      }
+    },
+    {
+      "id": "noun.ballet-shoes",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "🩰",
+      "translations": {
+        "en": "ballet shoes",
+        "de": "Ballettschuhe",
+        "it": "scarpette da danza",
+        "fr": "chaussons de danse",
+        "es": "zapatillas de ballet"
+      }
+    },
+    {
+      "id": "noun.swimsuit",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "🩱",
+      "translations": {
+        "en": "swimsuit",
+        "de": "Badeanzug",
+        "it": "costume da bagno",
+        "fr": "maillot de bain",
+        "es": "bañador"
+      }
+    },
+    {
+      "id": "noun.shorts",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "🩳",
+      "translations": {
+        "en": "shorts",
+        "de": "Shorts",
+        "it": "pantaloncini",
+        "fr": "short",
+        "es": "pantalones cortos"
+      }
+    },
+    {
+      "id": "noun.flip-flop",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "🩴",
+      "translations": {
+        "en": "flip-flop",
+        "de": "Zehentrenner",
+        "it": "infradito",
+        "fr": "tong",
+        "es": "chancla"
+      }
+    },
+    {
+      "id": "noun.tie",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "👔",
+      "translations": {
+        "en": "tie",
+        "de": "Krawatte",
+        "it": "cravatta",
+        "fr": "cravate",
+        "es": "corbata"
+      }
+    },
+    {
+      "id": "noun.coin-purse",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "👛",
+      "translations": {
+        "en": "coin purse",
+        "de": "Portemonnaie",
+        "it": "portamonete",
+        "fr": "porte-monnaie",
+        "es": "monedero"
+      }
+    },
+    {
+      "id": "noun.handbag",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "👜",
+      "translations": {
+        "en": "handbag",
+        "de": "Handtasche",
+        "it": "borsetta",
+        "fr": "sac à main",
+        "es": "bolso"
+      }
+    },
+    {
+      "id": "noun.diamond",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "💎",
+      "translations": {
+        "en": "diamond",
+        "de": "Diamant",
+        "it": "diamante",
+        "fr": "diamant",
+        "es": "diamante"
+      }
+    },
+    {
+      "id": "noun.safety-vest",
+      "pos": "noun",
+      "topic": "people",
+      "emoji": "🦺",
+      "translations": {
+        "en": "safety vest",
+        "de": "Warnweste",
+        "it": "gilet ad alta visibilità",
+        "fr": "gilet de sécurité",
+        "es": "chaleco reflectante"
+      }
+    },
+    {
+      "id": "noun.satellite",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🛰️",
+      "translations": {
+        "en": "satellite",
+        "de": "Satellit",
+        "it": "satellite",
+        "fr": "satellite",
+        "es": "satélite"
+      }
+    },
+    {
+      "id": "noun.shooting-star",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌠",
+      "translations": {
+        "en": "shooting star",
+        "de": "Sternschnuppe",
+        "it": "stella cadente",
+        "fr": "étoile filante",
+        "es": "estrella fugaz"
+      }
+    }
+  ]
+}

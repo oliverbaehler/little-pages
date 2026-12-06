@@ -1,0 +1,536 @@
+{
+  "version": 1,
+  "id": "011-nature-and-outdoor-discoveries",
+  "source": {
+    "name": "Little Pages nature and outdoor discoveries",
+    "license": "Apache-2.0",
+    "attribution": "Original reviewed dictionary-form entries in five languages, with Unicode visual cues. Abstract or specialized nature words use approximate emoji cues. Verbs have no generated conjugation tables. Evergreen/deciduous refer to foliage and wild to plants or animals.",
+    "references": [
+      "https://www.treccani.it/vocabolario/posare/",
+      "https://www.treccani.it/vocabolario/frondoso/",
+      "https://www.treccani.it/vocabolario/caducifoglio/"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "noun.moss",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🍃",
+      "translations": {
+        "en": "moss",
+        "de": "Moos",
+        "it": "muschio",
+        "fr": "mousse",
+        "es": "musgo"
+      }
+    },
+    {
+      "id": "noun.fern",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌿",
+      "translations": {
+        "en": "fern",
+        "de": "Farn",
+        "it": "felce",
+        "fr": "fougère",
+        "es": "helecho"
+      }
+    },
+    {
+      "id": "noun.bark",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🪵",
+      "translations": {
+        "en": "bark",
+        "de": "Rinde",
+        "it": "corteccia",
+        "fr": "écorce",
+        "es": "corteza"
+      }
+    },
+    {
+      "id": "noun.twig",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌿",
+      "translations": {
+        "en": "twig",
+        "de": "Zweig",
+        "it": "rametto",
+        "fr": "brindille",
+        "es": "ramita"
+      }
+    },
+    {
+      "id": "noun.stump",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🪵",
+      "translations": {
+        "en": "stump",
+        "de": "Baumstumpf",
+        "it": "ceppo",
+        "fr": "souche",
+        "es": "tocón"
+      }
+    },
+    {
+      "id": "noun.soil",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🟫",
+      "translations": {
+        "en": "soil",
+        "de": "Boden",
+        "it": "terreno",
+        "fr": "sol",
+        "es": "suelo"
+      }
+    },
+    {
+      "id": "noun.pebble",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🪨",
+      "translations": {
+        "en": "pebble",
+        "de": "Kieselstein",
+        "it": "ciottolo",
+        "fr": "galet",
+        "es": "guijarro"
+      }
+    },
+    {
+      "id": "noun.pine-cone",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌲",
+      "translations": {
+        "en": "pine cone",
+        "de": "Kiefernzapfen",
+        "it": "pigna",
+        "fr": "pomme de pin",
+        "es": "piña"
+      }
+    },
+    {
+      "id": "noun.pond",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌊",
+      "translations": {
+        "en": "pond",
+        "de": "Teich",
+        "it": "stagno",
+        "fr": "étang",
+        "es": "estanque"
+      }
+    },
+    {
+      "id": "noun.stream",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "💧",
+      "translations": {
+        "en": "stream",
+        "de": "Bach",
+        "it": "ruscello",
+        "fr": "ruisseau",
+        "es": "arroyo"
+      }
+    },
+    {
+      "id": "noun.meadow",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌼",
+      "translations": {
+        "en": "meadow",
+        "de": "Wiese",
+        "it": "prato",
+        "fr": "prairie",
+        "es": "prado"
+      }
+    },
+    {
+      "id": "noun.waterfall",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🏞️",
+      "translations": {
+        "en": "waterfall",
+        "de": "Wasserfall",
+        "it": "cascata",
+        "fr": "cascade",
+        "es": "cascada"
+      }
+    },
+    {
+      "id": "noun.valley",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🏞️",
+      "translations": {
+        "en": "valley",
+        "de": "Tal",
+        "it": "valle",
+        "fr": "vallée",
+        "es": "valle"
+      }
+    },
+    {
+      "id": "noun.hill",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "⛰️",
+      "translations": {
+        "en": "hill",
+        "de": "Hügel",
+        "it": "collina",
+        "fr": "colline",
+        "es": "colina"
+      }
+    },
+    {
+      "id": "noun.cave",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🕳️",
+      "translations": {
+        "en": "cave",
+        "de": "Höhle",
+        "it": "grotta",
+        "fr": "grotte",
+        "es": "cueva"
+      }
+    },
+    {
+      "id": "noun.path",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🥾",
+      "translations": {
+        "en": "path",
+        "de": "Pfad",
+        "it": "sentiero",
+        "fr": "sentier",
+        "es": "sendero"
+      }
+    },
+    {
+      "id": "noun.bush",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌿",
+      "translations": {
+        "en": "bush",
+        "de": "Busch",
+        "it": "cespuglio",
+        "fr": "buisson",
+        "es": "arbusto"
+      }
+    },
+    {
+      "id": "noun.hedge",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🌳",
+      "translations": {
+        "en": "hedge",
+        "de": "Hecke",
+        "it": "siepe",
+        "fr": "haie",
+        "es": "seto"
+      }
+    },
+    {
+      "id": "noun.puddle",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "💧",
+      "translations": {
+        "en": "puddle",
+        "de": "Pfütze",
+        "it": "pozzanghera",
+        "fr": "flaque",
+        "es": "charco"
+      }
+    },
+    {
+      "id": "noun.dew",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "💧",
+      "translations": {
+        "en": "dew",
+        "de": "Tau",
+        "it": "rugiada",
+        "fr": "rosée",
+        "es": "rocío"
+      }
+    },
+    {
+      "id": "noun.burrow",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🕳️",
+      "translations": {
+        "en": "burrow",
+        "de": "Bau",
+        "it": "tana",
+        "fr": "terrier",
+        "es": "madriguera"
+      }
+    },
+    {
+      "id": "noun.beehive",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🐝",
+      "translations": {
+        "en": "beehive",
+        "de": "Bienenstock",
+        "it": "alveare",
+        "fr": "ruche",
+        "es": "colmena"
+      }
+    },
+    {
+      "id": "noun.anthill",
+      "pos": "noun",
+      "topic": "nature",
+      "emoji": "🐜",
+      "translations": {
+        "en": "anthill",
+        "de": "Ameisenhaufen",
+        "it": "formicaio",
+        "fr": "fourmilière",
+        "es": "hormiguero"
+      }
+    },
+    {
+      "id": "noun.hoof",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐎",
+      "translations": {
+        "en": "hoof",
+        "de": "Huf",
+        "it": "zoccolo",
+        "fr": "sabot",
+        "es": "pezuña"
+      }
+    },
+    {
+      "id": "verb.sprout",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🌱",
+      "translations": {
+        "en": "sprout",
+        "de": "keimen",
+        "it": "germogliare",
+        "fr": "germer",
+        "es": "germinar"
+      }
+    },
+    {
+      "id": "verb.blossom",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🌸",
+      "translations": {
+        "en": "blossom",
+        "de": "blühen",
+        "it": "fiorire",
+        "fr": "fleurir",
+        "es": "florecer"
+      }
+    },
+    {
+      "id": "verb.graze",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🐄",
+      "translations": {
+        "en": "graze",
+        "de": "weiden",
+        "it": "pascolare",
+        "fr": "brouter",
+        "es": "pacer"
+      }
+    },
+    {
+      "id": "verb.perch",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🐦",
+      "translations": {
+        "en": "perch",
+        "de": "sich niederlassen",
+        "it": "posarsi",
+        "fr": "se percher",
+        "es": "posarse"
+      }
+    },
+    {
+      "id": "verb.flutter",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🦋",
+      "translations": {
+        "en": "flutter",
+        "de": "flattern",
+        "it": "svolazzare",
+        "fr": "voleter",
+        "es": "revolotear"
+      }
+    },
+    {
+      "id": "verb.sniff",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🐕",
+      "translations": {
+        "en": "sniff",
+        "de": "schnüffeln",
+        "it": "annusare",
+        "fr": "renifler",
+        "es": "olfatear"
+      }
+    },
+    {
+      "id": "verb.track",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🔍",
+      "translations": {
+        "en": "track",
+        "de": "Spuren folgen",
+        "it": "seguire le tracce",
+        "fr": "suivre une piste",
+        "es": "seguir un rastro"
+      }
+    },
+    {
+      "id": "verb.rake",
+      "pos": "verb",
+      "topic": "actions",
+      "emoji": "🍂",
+      "translations": {
+        "en": "rake",
+        "de": "harken",
+        "it": "rastrellare",
+        "fr": "ratisser",
+        "es": "rastrillar"
+      }
+    },
+    {
+      "id": "adjective.leafy",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🌳",
+      "translations": {
+        "en": "leafy",
+        "de": "belaubt",
+        "it": "frondoso",
+        "fr": "feuillu",
+        "es": "frondoso"
+      }
+    },
+    {
+      "id": "adjective.muddy",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🥾",
+      "translations": {
+        "en": "muddy",
+        "de": "schlammig",
+        "it": "fangoso",
+        "fr": "boueux",
+        "es": "fangoso"
+      }
+    },
+    {
+      "id": "adjective.damp",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "💧",
+      "translations": {
+        "en": "damp",
+        "de": "feucht",
+        "it": "umido",
+        "fr": "humide",
+        "es": "húmedo"
+      }
+    },
+    {
+      "id": "adjective.shady",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🌳",
+      "translations": {
+        "en": "shady",
+        "de": "schattig",
+        "it": "ombreggiato",
+        "fr": "ombragé",
+        "es": "sombreado"
+      }
+    },
+    {
+      "id": "adjective.wild",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🦊",
+      "translations": {
+        "en": "wild",
+        "de": "wild",
+        "it": "selvatico",
+        "fr": "sauvage",
+        "es": "silvestre"
+      }
+    },
+    {
+      "id": "adjective.evergreen",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🌲",
+      "translations": {
+        "en": "evergreen",
+        "de": "immergrün",
+        "it": "sempreverde",
+        "fr": "à feuillage persistant",
+        "es": "de hoja perenne"
+      }
+    },
+    {
+      "id": "adjective.deciduous",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🍂",
+      "translations": {
+        "en": "deciduous",
+        "de": "laubabwerfend",
+        "it": "caducifoglio",
+        "fr": "à feuilles caduques",
+        "es": "caducifolio"
+      }
+    },
+    {
+      "id": "adjective.spiky",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🦔",
+      "translations": {
+        "en": "spiky",
+        "de": "stachelig",
+        "it": "spinoso",
+        "fr": "épineux",
+        "es": "espinoso"
+      }
+    }
+  ]
+}

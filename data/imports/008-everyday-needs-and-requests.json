@@ -1,0 +1,531 @@
+{
+  "version": 1,
+  "id": "008-everyday-needs-and-requests",
+  "source": {
+    "name": "Little Pages authored everyday needs and polite requests",
+    "license": "Apache-2.0",
+    "attribution": "Original complete, naturally phrased five-language expressions with Unicode visual cues. Requests use the familiar singular form; speaker-gender-dependent phrasing is avoided. These are authored phrases, not generated conjugation or sentence templates."
+  },
+  "concepts": [
+    {
+      "id": "expression.can-you-help",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🙋",
+      "translations": {
+        "en": "Can you help me?",
+        "de": "Kannst du mir helfen?",
+        "it": "Puoi aiutarmi?",
+        "fr": "Peux-tu m’aider ?",
+        "es": "¿Puedes ayudarme?"
+      }
+    },
+    {
+      "id": "expression.may-i-have-water",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "💧",
+      "translations": {
+        "en": "May I have some water?",
+        "de": "Kann ich bitte etwas Wasser haben?",
+        "it": "Posso avere dell’acqua, per favore?",
+        "fr": "Puis-je avoir de l’eau, s’il te plaît ?",
+        "es": "¿Puedo tomar un poco de agua, por favor?"
+      }
+    },
+    {
+      "id": "expression.where-is-toilet",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🚽",
+      "translations": {
+        "en": "Where is the toilet?",
+        "de": "Wo ist die Toilette?",
+        "it": "Dov’è il bagno?",
+        "fr": "Où sont les toilettes ?",
+        "es": "¿Dónde está el baño?"
+      }
+    },
+    {
+      "id": "expression.i-need-break",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "😌",
+      "translations": {
+        "en": "I need a break.",
+        "de": "Ich brauche eine Pause.",
+        "it": "Ho bisogno di una pausa.",
+        "fr": "J’ai besoin d’une pause.",
+        "es": "Necesito un descanso."
+      }
+    },
+    {
+      "id": "expression.im-hungry",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🍽️",
+      "translations": {
+        "en": "I’m hungry.",
+        "de": "Ich habe Hunger.",
+        "it": "Ho fame.",
+        "fr": "J’ai faim.",
+        "es": "Tengo hambre."
+      }
+    },
+    {
+      "id": "expression.im-thirsty",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🥤",
+      "translations": {
+        "en": "I’m thirsty.",
+        "de": "Ich habe Durst.",
+        "it": "Ho sete.",
+        "fr": "J’ai soif.",
+        "es": "Tengo sed."
+      }
+    },
+    {
+      "id": "expression.im-sleepy",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "😴",
+      "translations": {
+        "en": "I’m sleepy.",
+        "de": "Ich bin müde.",
+        "it": "Ho sonno.",
+        "fr": "J’ai sommeil.",
+        "es": "Tengo sueño."
+      }
+    },
+    {
+      "id": "expression.im-cold",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🥶",
+      "translations": {
+        "en": "I’m cold.",
+        "de": "Mir ist kalt.",
+        "it": "Ho freddo.",
+        "fr": "J’ai froid.",
+        "es": "Tengo frío."
+      }
+    },
+    {
+      "id": "expression.im-hot",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🥵",
+      "translations": {
+        "en": "I’m hot.",
+        "de": "Mir ist heiß.",
+        "it": "Ho caldo.",
+        "fr": "J’ai chaud.",
+        "es": "Tengo calor."
+      }
+    },
+    {
+      "id": "expression.that-hurts",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🤕",
+      "translations": {
+        "en": "That hurts.",
+        "de": "Das tut weh.",
+        "it": "Fa male.",
+        "fr": "Ça fait mal.",
+        "es": "Eso duele."
+      }
+    },
+    {
+      "id": "expression.please-wait",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "✋",
+      "translations": {
+        "en": "Please wait.",
+        "de": "Warte bitte.",
+        "it": "Aspetta, per favore.",
+        "fr": "Attends, s’il te plaît.",
+        "es": "Espera, por favor."
+      }
+    },
+    {
+      "id": "expression.speak-more-slowly",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🐢",
+      "translations": {
+        "en": "Please speak more slowly.",
+        "de": "Sprich bitte langsamer.",
+        "it": "Parla più lentamente, per favore.",
+        "fr": "Parle plus lentement, s’il te plaît.",
+        "es": "Habla más despacio, por favor."
+      }
+    },
+    {
+      "id": "expression.i-dont-understand",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🤔",
+      "translations": {
+        "en": "I don’t understand.",
+        "de": "Ich verstehe es nicht.",
+        "it": "Non capisco.",
+        "fr": "Je ne comprends pas.",
+        "es": "No entiendo."
+      }
+    },
+    {
+      "id": "expression.can-i-join",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🙋",
+      "translations": {
+        "en": "Can I join in?",
+        "de": "Kann ich mitmachen?",
+        "it": "Posso partecipare?",
+        "fr": "Est-ce que je peux participer ?",
+        "es": "¿Puedo participar?"
+      }
+    },
+    {
+      "id": "expression.lets-share",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🤝",
+      "translations": {
+        "en": "Let’s share.",
+        "de": "Lass uns teilen.",
+        "it": "Condividiamo.",
+        "fr": "Partageons.",
+        "es": "Vamos a compartir."
+      }
+    },
+    {
+      "id": "expression.lets-tidy-up",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🧺",
+      "translations": {
+        "en": "Let’s tidy up.",
+        "de": "Lass uns aufräumen.",
+        "it": "Mettiamo in ordine.",
+        "fr": "Rangeons.",
+        "es": "Vamos a recoger."
+      }
+    },
+    {
+      "id": "expression.be-careful",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "⚠️",
+      "translations": {
+        "en": "Please be careful.",
+        "de": "Sei bitte vorsichtig.",
+        "it": "Fai attenzione, per favore.",
+        "fr": "Fais attention, s’il te plaît.",
+        "es": "Ten cuidado, por favor."
+      }
+    },
+    {
+      "id": "expression.excuse-me",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🙋",
+      "translations": {
+        "en": "Excuse me.",
+        "de": "Entschuldigung.",
+        "it": "Scusa.",
+        "fr": "Excuse-moi.",
+        "es": "Perdona."
+      }
+    },
+    {
+      "id": "expression.shall-we-start",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "▶️",
+      "translations": {
+        "en": "Shall we start?",
+        "de": "Wollen wir anfangen?",
+        "it": "Cominciamo?",
+        "fr": "On commence ?",
+        "es": "¿Empezamos?"
+      }
+    },
+    {
+      "id": "expression.here-you-are",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🎁",
+      "translations": {
+        "en": "Here you are.",
+        "de": "Bitte schön.",
+        "it": "Ecco qua.",
+        "fr": "Tiens.",
+        "es": "Aquí tienes."
+      }
+    },
+    {
+      "id": "expression.after-you",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🤝",
+      "translations": {
+        "en": "After you.",
+        "de": "Nach dir.",
+        "it": "Dopo di te.",
+        "fr": "Après toi.",
+        "es": "Después de ti."
+      }
+    },
+    {
+      "id": "expression.lets-try-again",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🔄",
+      "translations": {
+        "en": "Let’s try again.",
+        "de": "Versuchen wir es noch einmal.",
+        "it": "Proviamo di nuovo.",
+        "fr": "Essayons encore une fois.",
+        "es": "Vamos a intentarlo otra vez."
+      }
+    },
+    {
+      "id": "expression.all-done",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "✅",
+      "translations": {
+        "en": "All done.",
+        "de": "Fertig.",
+        "it": "Finito.",
+        "fr": "C’est fini.",
+        "es": "Ya está."
+      }
+    },
+    {
+      "id": "expression.i-need-toilet",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🚽",
+      "translations": {
+        "en": "I need the toilet.",
+        "de": "Ich muss auf die Toilette.",
+        "it": "Devo andare in bagno.",
+        "fr": "J’ai besoin d’aller aux toilettes.",
+        "es": "Necesito ir al baño."
+      }
+    },
+    {
+      "id": "expression.stop-please",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "✋",
+      "translations": {
+        "en": "Stop, please.",
+        "de": "Stopp, bitte.",
+        "it": "Fermati, per favore.",
+        "fr": "Arrête, s’il te plaît.",
+        "es": "Para, por favor."
+      }
+    },
+    {
+      "id": "expression.borrow-book",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "📚",
+      "translations": {
+        "en": "Can I borrow a book?",
+        "de": "Kann ich ein Buch ausleihen?",
+        "it": "Posso prendere in prestito un libro?",
+        "fr": "Puis-je emprunter un livre ?",
+        "es": "¿Puedo pedir prestado un libro?"
+      }
+    },
+    {
+      "id": "expression.have-hug",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🤗",
+      "translations": {
+        "en": "Can I have a hug?",
+        "de": "Kannst du mich umarmen?",
+        "it": "Posso avere un abbraccio?",
+        "fr": "Est-ce que je peux avoir un câlin ?",
+        "es": "¿Me das un abrazo?"
+      }
+    },
+    {
+      "id": "expression.thanks-for-help",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🙏",
+      "translations": {
+        "en": "Thank you for your help.",
+        "de": "Danke für deine Hilfe.",
+        "it": "Grazie per il tuo aiuto.",
+        "fr": "Merci pour ton aide.",
+        "es": "Gracias por tu ayuda."
+      }
+    },
+    {
+      "id": "expression.see-you-later",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "👋",
+      "translations": {
+        "en": "See you later.",
+        "de": "Bis später.",
+        "it": "A dopo.",
+        "fr": "À tout à l’heure.",
+        "es": "Hasta luego."
+      }
+    },
+    {
+      "id": "expression.have-nice-day",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "☀️",
+      "translations": {
+        "en": "Have a nice day.",
+        "de": "Schönen Tag noch.",
+        "it": "Buona giornata.",
+        "fr": "Bonne journée.",
+        "es": "Que tengas un buen día."
+      }
+    },
+    {
+      "id": "expression.have-nice-weekend",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "📆",
+      "translations": {
+        "en": "Have a nice weekend.",
+        "de": "Schönes Wochenende.",
+        "it": "Buon fine settimana.",
+        "fr": "Bon week-end.",
+        "es": "Que tengas un buen fin de semana."
+      }
+    },
+    {
+      "id": "expression.is-this-your-bag",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "👜",
+      "translations": {
+        "en": "Is this your bag?",
+        "de": "Ist das deine Tasche?",
+        "it": "È tua questa borsa?",
+        "fr": "Est-ce que c’est ton sac ?",
+        "es": "¿Es esta tu bolsa?"
+      }
+    },
+    {
+      "id": "expression.close-the-door",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🚪",
+      "translations": {
+        "en": "Please close the door.",
+        "de": "Mach bitte die Tür zu.",
+        "it": "Chiudi la porta, per favore.",
+        "fr": "Ferme la porte, s’il te plaît.",
+        "es": "Cierra la puerta, por favor."
+      }
+    },
+    {
+      "id": "expression.wash-your-hands",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🧼",
+      "translations": {
+        "en": "Please wash your hands.",
+        "de": "Wasch dir bitte die Hände.",
+        "it": "Lavati le mani, per favore.",
+        "fr": "Lave-toi les mains, s’il te plaît.",
+        "es": "Lávate las manos, por favor."
+      }
+    },
+    {
+      "id": "expression.put-on-your-shoes",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "👟",
+      "translations": {
+        "en": "Please put on your shoes.",
+        "de": "Zieh bitte deine Schuhe an.",
+        "it": "Mettiti le scarpe, per favore.",
+        "fr": "Mets tes chaussures, s’il te plaît.",
+        "es": "Ponte los zapatos, por favor."
+      }
+    },
+    {
+      "id": "expression.lets-go-outside",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🌳",
+      "translations": {
+        "en": "Let’s go outside.",
+        "de": "Lass uns nach draußen gehen.",
+        "it": "Andiamo fuori.",
+        "fr": "Allons dehors.",
+        "es": "Vamos afuera."
+      }
+    },
+    {
+      "id": "expression.lets-go-home",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🏠",
+      "translations": {
+        "en": "Let’s go home.",
+        "de": "Lass uns nach Hause gehen.",
+        "it": "Andiamo a casa.",
+        "fr": "Rentrons à la maison.",
+        "es": "Vamos a casa."
+      }
+    },
+    {
+      "id": "expression.i-like-this",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "👍",
+      "translations": {
+        "en": "I like this.",
+        "de": "Das gefällt mir.",
+        "it": "Questo mi piace.",
+        "fr": "Ça me plaît.",
+        "es": "Esto me gusta."
+      }
+    },
+    {
+      "id": "expression.i-dont-like-this",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "👎",
+      "translations": {
+        "en": "I don’t like this.",
+        "de": "Das gefällt mir nicht.",
+        "it": "Non mi piace.",
+        "fr": "Ça ne me plaît pas.",
+        "es": "No me gusta."
+      }
+    },
+    {
+      "id": "expression.i-can-do-it",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "💪",
+      "translations": {
+        "en": "I can do it.",
+        "de": "Ich kann das.",
+        "it": "Ce la faccio.",
+        "fr": "Je peux le faire.",
+        "es": "Puedo hacerlo."
+      }
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "id": "023-small-and-world-mammals",
+  "source": {
+    "name": "Little Pages small mammals and world wildlife",
+    "license": "Apache-2.0",
+    "attribution": "Original five-language animal labels and original SVG teaching drawings in dist/animal-art.js. References support spelling, sense, and representative visible-feature review; definitions and third-party pictures are not copied. Drawings are simplified examples, including representative adult or male plumage where appropriate. Emoji are fallback category cues.",
+    "references": [
+      "https://www.zoopraha.cz/en/help-us/zoo-adoption/7559-list-of-animals-for-adoption",
+      "https://technical-regulation-information-system.ec.europa.eu/es/notification/25282/text/D/ES",
+      "https://oktodon.org/wp-content/uploads/2024/03/LOctodon-degus-en-association.pdf"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "noun.aardvark",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐾",
+      "translations": {
+        "en": "aardvark",
+        "de": "Erdferkel",
+        "it": "oritteropo",
+        "fr": "oryctérope",
+        "es": "cerdo hormiguero"
+      }
+    },
+    {
+      "id": "noun.pangolin",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐾",
+      "translations": {
+        "en": "pangolin",
+        "de": "Schuppentier",
+        "it": "pangolino",
+        "fr": "pangolin",
+        "es": "pangolín"
+      }
+    },
+    {
+      "id": "noun.okapi",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦒",
+      "translations": {
+        "en": "okapi",
+        "de": "Okapi",
+        "it": "okapi",
+        "fr": "okapi",
+        "es": "okapi"
+      }
+    },
+    {
+      "id": "noun.zebu",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐂",
+      "translations": {
+        "en": "zebu",
+        "de": "Zebu",
+        "it": "zebù",
+        "fr": "zébu",
+        "es": "cebú"
+      }
+    },
+    {
+      "id": "noun.guanaco",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦙",
+      "translations": {
+        "en": "guanaco",
+        "de": "Guanako",
+        "it": "guanaco",
+        "fr": "guanaco",
+        "es": "guanaco"
+      }
+    },
+    {
+      "id": "noun.vicuna",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦙",
+      "translations": {
+        "en": "vicuña",
+        "de": "Vikunja",
+        "it": "vigogna",
+        "fr": "vigogne",
+        "es": "vicuña"
+      }
+    },
+    {
+      "id": "noun.dingo",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐕",
+      "translations": {
+        "en": "dingo",
+        "de": "Dingo",
+        "it": "dingo",
+        "fr": "dingo",
+        "es": "dingo"
+      }
+    },
+    {
+      "id": "noun.chinchilla",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐭",
+      "translations": {
+        "en": "chinchilla",
+        "de": "Chinchilla",
+        "it": "cincillà",
+        "fr": "chinchilla",
+        "es": "chinchilla"
+      }
+    },
+    {
+      "id": "noun.jerboa",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐭",
+      "translations": {
+        "en": "jerboa",
+        "de": "Springmaus",
+        "it": "gerboa",
+        "fr": "gerboise",
+        "es": "jerbo"
+      }
+    },
+    {
+      "id": "noun.gerbil",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐭",
+      "translations": {
+        "en": "gerbil",
+        "de": "Rennmaus",
+        "it": "gerbillo",
+        "fr": "gerbille",
+        "es": "gerbillo"
+      }
+    },
+    {
+      "id": "noun.degu",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐭",
+      "translations": {
+        "en": "degu",
+        "de": "Degu",
+        "it": "degù",
+        "fr": "octodon",
+        "es": "degú"
+      }
+    },
+    {
+      "id": "noun.sugar-glider",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐾",
+      "translations": {
+        "en": "sugar glider",
+        "de": "Kurzkopfgleitbeutler",
+        "it": "petauro dello zucchero",
+        "fr": "phalanger volant",
+        "es": "petauro del azúcar"
+      }
+    },
+    {
+      "id": "noun.flying-squirrel",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐿️",
+      "translations": {
+        "en": "flying squirrel",
+        "de": "Gleithörnchen",
+        "it": "scoiattolo volante",
+        "fr": "écureuil volant",
+        "es": "ardilla voladora"
+      }
+    },
+    {
+      "id": "noun.opossum",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐾",
+      "translations": {
+        "en": "opossum",
+        "de": "Opossum",
+        "it": "opossum",
+        "fr": "opossum",
+        "es": "zarigüeya"
+      }
+    },
+    {
+      "id": "noun.raccoon-dog",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐾",
+      "translations": {
+        "en": "raccoon dog",
+        "de": "Marderhund",
+        "it": "cane procione",
+        "fr": "chien viverrin",
+        "es": "perro mapache"
+      }
+    },
+    {
+      "id": "noun.fennec",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦊",
+      "translations": {
+        "en": "fennec",
+        "de": "Fennek",
+        "it": "fennec",
+        "fr": "fennec",
+        "es": "fénec"
+      }
+    },
+    {
+      "id": "noun.arctic-fox",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🦊",
+      "translations": {
+        "en": "arctic fox",
+        "de": "Polarfuchs",
+        "it": "volpe artica",
+        "fr": "renard polaire",
+        "es": "zorro ártico"
+      }
+    },
+    {
+      "id": "noun.snow-leopard",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐆",
+      "translations": {
+        "en": "snow leopard",
+        "de": "Schneeleopard",
+        "it": "leopardo delle nevi",
+        "fr": "panthère des neiges",
+        "es": "leopardo de las nieves"
+      }
+    },
+    {
+      "id": "noun.bobcat",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐈",
+      "translations": {
+        "en": "bobcat",
+        "de": "Rotluchs",
+        "it": "lince rossa",
+        "fr": "lynx roux",
+        "es": "lince rojo"
+      }
+    },
+    {
+      "id": "noun.binturong",
+      "pos": "noun",
+      "topic": "animals",
+      "emoji": "🐾",
+      "translations": {
+        "en": "binturong",
+        "de": "Binturong",
+        "it": "binturong",
+        "fr": "binturong",
+        "es": "binturong"
+      }
+    }
+  ]
+}

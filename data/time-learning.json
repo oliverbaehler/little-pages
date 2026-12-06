@@ -1,0 +1,3018 @@
+{
+  "version": 1,
+  "source": {
+    "name": "Little Pages calendar and clock activities",
+    "license": "Apache-2.0",
+    "attribution": "Original curated activity sequences, authored twelve-hour time readings, reviewed base-word links, and original vector clock. Calendar names reuse existing concept IDs. Other time-phrase words remain explicitly unlinked. Readings are teaching examples; German regional alternatives and AM/PM are outside this beginner activity.",
+    "references": [
+      "https://learnenglishkids.britishcouncil.org/how-tell-time?page=0",
+      "https://goethebrasilia.org.br/de/blog/horarios-parte-ii-como-falar-as-horas-corretamente-em-alemao/",
+      "https://pressbooks.uiowa.edu/piacere/chapter/lora/",
+      "https://apprendre.tv5monde.com/fr/aides/grammaire-dire-lheure",
+      "https://www.open.edu/openlearn/mod/oucontent/view.php?id=108292&section=3"
+    ]
+  },
+  "calendarSequences": {
+    "weekdays": [
+      "noun.monday",
+      "noun.tuesday",
+      "noun.wednesday",
+      "noun.thursday",
+      "noun.friday",
+      "noun.saturday",
+      "noun.sunday"
+    ],
+    "months": [
+      "noun.january",
+      "noun.february",
+      "noun.march",
+      "noun.april",
+      "noun.may",
+      "noun.june",
+      "noun.july",
+      "noun.august",
+      "noun.september",
+      "noun.october",
+      "noun.november",
+      "noun.december"
+    ]
+  },
+  "clockReadings": [
+    {
+      "id": "1:00",
+      "hour": 1,
+      "minute": 0,
+      "translations": {
+        "en": {
+          "text": "one o’clock",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.one"
+            }
+          ]
+        },
+        "de": {
+          "text": "ein Uhr",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.one"
+            }
+          ]
+        },
+        "it": {
+          "text": "l’una",
+          "links": [
+            {
+              "start": 2,
+              "end": 5,
+              "wordId": "numeral.one"
+            }
+          ]
+        },
+        "fr": {
+          "text": "une heure",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.one"
+            },
+            {
+              "start": 4,
+              "end": 9,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "la una en punto",
+          "links": [
+            {
+              "start": 3,
+              "end": 6,
+              "wordId": "numeral.one"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1:15",
+      "hour": 1,
+      "minute": 15,
+      "translations": {
+        "en": {
+          "text": "quarter past one",
+          "links": [
+            {
+              "start": 13,
+              "end": 16,
+              "wordId": "numeral.one"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel nach eins",
+          "links": [
+            {
+              "start": 13,
+              "end": 17,
+              "wordId": "numeral.one"
+            }
+          ]
+        },
+        "it": {
+          "text": "l’una e un quarto",
+          "links": [
+            {
+              "start": 2,
+              "end": 5,
+              "wordId": "numeral.one"
+            }
+          ]
+        },
+        "fr": {
+          "text": "une heure et quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.one"
+            },
+            {
+              "start": 4,
+              "end": 9,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "la una y cuarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 6,
+              "wordId": "numeral.one"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1:30",
+      "hour": 1,
+      "minute": 30,
+      "translations": {
+        "en": {
+          "text": "half past one",
+          "links": [
+            {
+              "start": 10,
+              "end": 13,
+              "wordId": "numeral.one"
+            }
+          ]
+        },
+        "de": {
+          "text": "halb zwei",
+          "links": [
+            {
+              "start": 5,
+              "end": 9,
+              "wordId": "numeral.two"
+            }
+          ]
+        },
+        "it": {
+          "text": "l’una e mezza",
+          "links": [
+            {
+              "start": 2,
+              "end": 5,
+              "wordId": "numeral.one"
+            }
+          ]
+        },
+        "fr": {
+          "text": "une heure et demie",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.one"
+            },
+            {
+              "start": 4,
+              "end": 9,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "la una y media",
+          "links": [
+            {
+              "start": 3,
+              "end": 6,
+              "wordId": "numeral.one"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1:45",
+      "hour": 1,
+      "minute": 45,
+      "translations": {
+        "en": {
+          "text": "quarter to two",
+          "links": [
+            {
+              "start": 11,
+              "end": 14,
+              "wordId": "numeral.two"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel vor zwei",
+          "links": [
+            {
+              "start": 12,
+              "end": 16,
+              "wordId": "numeral.two"
+            }
+          ]
+        },
+        "it": {
+          "text": "le due meno un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 6,
+              "wordId": "numeral.two"
+            }
+          ]
+        },
+        "fr": {
+          "text": "deux heures moins le quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.two"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las dos menos cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 7,
+              "wordId": "numeral.two"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2:00",
+      "hour": 2,
+      "minute": 0,
+      "translations": {
+        "en": {
+          "text": "two o’clock",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.two"
+            }
+          ]
+        },
+        "de": {
+          "text": "zwei Uhr",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.two"
+            }
+          ]
+        },
+        "it": {
+          "text": "le due",
+          "links": [
+            {
+              "start": 3,
+              "end": 6,
+              "wordId": "numeral.two"
+            }
+          ]
+        },
+        "fr": {
+          "text": "deux heures",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.two"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las dos en punto",
+          "links": [
+            {
+              "start": 4,
+              "end": 7,
+              "wordId": "numeral.two"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2:15",
+      "hour": 2,
+      "minute": 15,
+      "translations": {
+        "en": {
+          "text": "quarter past two",
+          "links": [
+            {
+              "start": 13,
+              "end": 16,
+              "wordId": "numeral.two"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel nach zwei",
+          "links": [
+            {
+              "start": 13,
+              "end": 17,
+              "wordId": "numeral.two"
+            }
+          ]
+        },
+        "it": {
+          "text": "le due e un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 6,
+              "wordId": "numeral.two"
+            }
+          ]
+        },
+        "fr": {
+          "text": "deux heures et quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.two"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las dos y cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 7,
+              "wordId": "numeral.two"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2:30",
+      "hour": 2,
+      "minute": 30,
+      "translations": {
+        "en": {
+          "text": "half past two",
+          "links": [
+            {
+              "start": 10,
+              "end": 13,
+              "wordId": "numeral.two"
+            }
+          ]
+        },
+        "de": {
+          "text": "halb drei",
+          "links": [
+            {
+              "start": 5,
+              "end": 9,
+              "wordId": "numeral.three"
+            }
+          ]
+        },
+        "it": {
+          "text": "le due e mezza",
+          "links": [
+            {
+              "start": 3,
+              "end": 6,
+              "wordId": "numeral.two"
+            }
+          ]
+        },
+        "fr": {
+          "text": "deux heures et demie",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.two"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las dos y media",
+          "links": [
+            {
+              "start": 4,
+              "end": 7,
+              "wordId": "numeral.two"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2:45",
+      "hour": 2,
+      "minute": 45,
+      "translations": {
+        "en": {
+          "text": "quarter to three",
+          "links": [
+            {
+              "start": 11,
+              "end": 16,
+              "wordId": "numeral.three"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel vor drei",
+          "links": [
+            {
+              "start": 12,
+              "end": 16,
+              "wordId": "numeral.three"
+            }
+          ]
+        },
+        "it": {
+          "text": "le tre meno un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 6,
+              "wordId": "numeral.three"
+            }
+          ]
+        },
+        "fr": {
+          "text": "trois heures moins le quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 5,
+              "wordId": "numeral.three"
+            },
+            {
+              "start": 6,
+              "end": 12,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las tres menos cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.three"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "3:00",
+      "hour": 3,
+      "minute": 0,
+      "translations": {
+        "en": {
+          "text": "three o’clock",
+          "links": [
+            {
+              "start": 0,
+              "end": 5,
+              "wordId": "numeral.three"
+            }
+          ]
+        },
+        "de": {
+          "text": "drei Uhr",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.three"
+            }
+          ]
+        },
+        "it": {
+          "text": "le tre",
+          "links": [
+            {
+              "start": 3,
+              "end": 6,
+              "wordId": "numeral.three"
+            }
+          ]
+        },
+        "fr": {
+          "text": "trois heures",
+          "links": [
+            {
+              "start": 0,
+              "end": 5,
+              "wordId": "numeral.three"
+            },
+            {
+              "start": 6,
+              "end": 12,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las tres en punto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.three"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "3:15",
+      "hour": 3,
+      "minute": 15,
+      "translations": {
+        "en": {
+          "text": "quarter past three",
+          "links": [
+            {
+              "start": 13,
+              "end": 18,
+              "wordId": "numeral.three"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel nach drei",
+          "links": [
+            {
+              "start": 13,
+              "end": 17,
+              "wordId": "numeral.three"
+            }
+          ]
+        },
+        "it": {
+          "text": "le tre e un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 6,
+              "wordId": "numeral.three"
+            }
+          ]
+        },
+        "fr": {
+          "text": "trois heures et quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 5,
+              "wordId": "numeral.three"
+            },
+            {
+              "start": 6,
+              "end": 12,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las tres y cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.three"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "3:30",
+      "hour": 3,
+      "minute": 30,
+      "translations": {
+        "en": {
+          "text": "half past three",
+          "links": [
+            {
+              "start": 10,
+              "end": 15,
+              "wordId": "numeral.three"
+            }
+          ]
+        },
+        "de": {
+          "text": "halb vier",
+          "links": [
+            {
+              "start": 5,
+              "end": 9,
+              "wordId": "numeral.four"
+            }
+          ]
+        },
+        "it": {
+          "text": "le tre e mezza",
+          "links": [
+            {
+              "start": 3,
+              "end": 6,
+              "wordId": "numeral.three"
+            }
+          ]
+        },
+        "fr": {
+          "text": "trois heures et demie",
+          "links": [
+            {
+              "start": 0,
+              "end": 5,
+              "wordId": "numeral.three"
+            },
+            {
+              "start": 6,
+              "end": 12,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las tres y media",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.three"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "3:45",
+      "hour": 3,
+      "minute": 45,
+      "translations": {
+        "en": {
+          "text": "quarter to four",
+          "links": [
+            {
+              "start": 11,
+              "end": 15,
+              "wordId": "numeral.four"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel vor vier",
+          "links": [
+            {
+              "start": 12,
+              "end": 16,
+              "wordId": "numeral.four"
+            }
+          ]
+        },
+        "it": {
+          "text": "le quattro meno un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 10,
+              "wordId": "numeral.four"
+            }
+          ]
+        },
+        "fr": {
+          "text": "quatre heures moins le quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 6,
+              "wordId": "numeral.four"
+            },
+            {
+              "start": 7,
+              "end": 13,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las cuatro menos cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 10,
+              "wordId": "numeral.four"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "4:00",
+      "hour": 4,
+      "minute": 0,
+      "translations": {
+        "en": {
+          "text": "four o’clock",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.four"
+            }
+          ]
+        },
+        "de": {
+          "text": "vier Uhr",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.four"
+            }
+          ]
+        },
+        "it": {
+          "text": "le quattro",
+          "links": [
+            {
+              "start": 3,
+              "end": 10,
+              "wordId": "numeral.four"
+            }
+          ]
+        },
+        "fr": {
+          "text": "quatre heures",
+          "links": [
+            {
+              "start": 0,
+              "end": 6,
+              "wordId": "numeral.four"
+            },
+            {
+              "start": 7,
+              "end": 13,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las cuatro en punto",
+          "links": [
+            {
+              "start": 4,
+              "end": 10,
+              "wordId": "numeral.four"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "4:15",
+      "hour": 4,
+      "minute": 15,
+      "translations": {
+        "en": {
+          "text": "quarter past four",
+          "links": [
+            {
+              "start": 13,
+              "end": 17,
+              "wordId": "numeral.four"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel nach vier",
+          "links": [
+            {
+              "start": 13,
+              "end": 17,
+              "wordId": "numeral.four"
+            }
+          ]
+        },
+        "it": {
+          "text": "le quattro e un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 10,
+              "wordId": "numeral.four"
+            }
+          ]
+        },
+        "fr": {
+          "text": "quatre heures et quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 6,
+              "wordId": "numeral.four"
+            },
+            {
+              "start": 7,
+              "end": 13,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las cuatro y cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 10,
+              "wordId": "numeral.four"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "4:30",
+      "hour": 4,
+      "minute": 30,
+      "translations": {
+        "en": {
+          "text": "half past four",
+          "links": [
+            {
+              "start": 10,
+              "end": 14,
+              "wordId": "numeral.four"
+            }
+          ]
+        },
+        "de": {
+          "text": "halb fünf",
+          "links": [
+            {
+              "start": 5,
+              "end": 9,
+              "wordId": "numeral.five"
+            }
+          ]
+        },
+        "it": {
+          "text": "le quattro e mezza",
+          "links": [
+            {
+              "start": 3,
+              "end": 10,
+              "wordId": "numeral.four"
+            }
+          ]
+        },
+        "fr": {
+          "text": "quatre heures et demie",
+          "links": [
+            {
+              "start": 0,
+              "end": 6,
+              "wordId": "numeral.four"
+            },
+            {
+              "start": 7,
+              "end": 13,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las cuatro y media",
+          "links": [
+            {
+              "start": 4,
+              "end": 10,
+              "wordId": "numeral.four"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "4:45",
+      "hour": 4,
+      "minute": 45,
+      "translations": {
+        "en": {
+          "text": "quarter to five",
+          "links": [
+            {
+              "start": 11,
+              "end": 15,
+              "wordId": "numeral.five"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel vor fünf",
+          "links": [
+            {
+              "start": 12,
+              "end": 16,
+              "wordId": "numeral.five"
+            }
+          ]
+        },
+        "it": {
+          "text": "le cinque meno un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 9,
+              "wordId": "numeral.five"
+            }
+          ]
+        },
+        "fr": {
+          "text": "cinq heures moins le quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.five"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las cinco menos cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 9,
+              "wordId": "numeral.five"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "5:00",
+      "hour": 5,
+      "minute": 0,
+      "translations": {
+        "en": {
+          "text": "five o’clock",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.five"
+            }
+          ]
+        },
+        "de": {
+          "text": "fünf Uhr",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.five"
+            }
+          ]
+        },
+        "it": {
+          "text": "le cinque",
+          "links": [
+            {
+              "start": 3,
+              "end": 9,
+              "wordId": "numeral.five"
+            }
+          ]
+        },
+        "fr": {
+          "text": "cinq heures",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.five"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las cinco en punto",
+          "links": [
+            {
+              "start": 4,
+              "end": 9,
+              "wordId": "numeral.five"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "5:15",
+      "hour": 5,
+      "minute": 15,
+      "translations": {
+        "en": {
+          "text": "quarter past five",
+          "links": [
+            {
+              "start": 13,
+              "end": 17,
+              "wordId": "numeral.five"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel nach fünf",
+          "links": [
+            {
+              "start": 13,
+              "end": 17,
+              "wordId": "numeral.five"
+            }
+          ]
+        },
+        "it": {
+          "text": "le cinque e un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 9,
+              "wordId": "numeral.five"
+            }
+          ]
+        },
+        "fr": {
+          "text": "cinq heures et quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.five"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las cinco y cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 9,
+              "wordId": "numeral.five"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "5:30",
+      "hour": 5,
+      "minute": 30,
+      "translations": {
+        "en": {
+          "text": "half past five",
+          "links": [
+            {
+              "start": 10,
+              "end": 14,
+              "wordId": "numeral.five"
+            }
+          ]
+        },
+        "de": {
+          "text": "halb sechs",
+          "links": [
+            {
+              "start": 5,
+              "end": 10,
+              "wordId": "numeral.six"
+            }
+          ]
+        },
+        "it": {
+          "text": "le cinque e mezza",
+          "links": [
+            {
+              "start": 3,
+              "end": 9,
+              "wordId": "numeral.five"
+            }
+          ]
+        },
+        "fr": {
+          "text": "cinq heures et demie",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.five"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las cinco y media",
+          "links": [
+            {
+              "start": 4,
+              "end": 9,
+              "wordId": "numeral.five"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "5:45",
+      "hour": 5,
+      "minute": 45,
+      "translations": {
+        "en": {
+          "text": "quarter to six",
+          "links": [
+            {
+              "start": 11,
+              "end": 14,
+              "wordId": "numeral.six"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel vor sechs",
+          "links": [
+            {
+              "start": 12,
+              "end": 17,
+              "wordId": "numeral.six"
+            }
+          ]
+        },
+        "it": {
+          "text": "le sei meno un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 6,
+              "wordId": "numeral.six"
+            }
+          ]
+        },
+        "fr": {
+          "text": "six heures moins le quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.six"
+            },
+            {
+              "start": 4,
+              "end": 10,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las seis menos cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.six"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "6:00",
+      "hour": 6,
+      "minute": 0,
+      "translations": {
+        "en": {
+          "text": "six o’clock",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.six"
+            }
+          ]
+        },
+        "de": {
+          "text": "sechs Uhr",
+          "links": [
+            {
+              "start": 0,
+              "end": 5,
+              "wordId": "numeral.six"
+            }
+          ]
+        },
+        "it": {
+          "text": "le sei",
+          "links": [
+            {
+              "start": 3,
+              "end": 6,
+              "wordId": "numeral.six"
+            }
+          ]
+        },
+        "fr": {
+          "text": "six heures",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.six"
+            },
+            {
+              "start": 4,
+              "end": 10,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las seis en punto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.six"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "6:15",
+      "hour": 6,
+      "minute": 15,
+      "translations": {
+        "en": {
+          "text": "quarter past six",
+          "links": [
+            {
+              "start": 13,
+              "end": 16,
+              "wordId": "numeral.six"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel nach sechs",
+          "links": [
+            {
+              "start": 13,
+              "end": 18,
+              "wordId": "numeral.six"
+            }
+          ]
+        },
+        "it": {
+          "text": "le sei e un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 6,
+              "wordId": "numeral.six"
+            }
+          ]
+        },
+        "fr": {
+          "text": "six heures et quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.six"
+            },
+            {
+              "start": 4,
+              "end": 10,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las seis y cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.six"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "6:30",
+      "hour": 6,
+      "minute": 30,
+      "translations": {
+        "en": {
+          "text": "half past six",
+          "links": [
+            {
+              "start": 10,
+              "end": 13,
+              "wordId": "numeral.six"
+            }
+          ]
+        },
+        "de": {
+          "text": "halb sieben",
+          "links": [
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "numeral.seven"
+            }
+          ]
+        },
+        "it": {
+          "text": "le sei e mezza",
+          "links": [
+            {
+              "start": 3,
+              "end": 6,
+              "wordId": "numeral.six"
+            }
+          ]
+        },
+        "fr": {
+          "text": "six heures et demie",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.six"
+            },
+            {
+              "start": 4,
+              "end": 10,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las seis y media",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.six"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "6:45",
+      "hour": 6,
+      "minute": 45,
+      "translations": {
+        "en": {
+          "text": "quarter to seven",
+          "links": [
+            {
+              "start": 11,
+              "end": 16,
+              "wordId": "numeral.seven"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel vor sieben",
+          "links": [
+            {
+              "start": 12,
+              "end": 18,
+              "wordId": "numeral.seven"
+            }
+          ]
+        },
+        "it": {
+          "text": "le sette meno un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 8,
+              "wordId": "numeral.seven"
+            }
+          ]
+        },
+        "fr": {
+          "text": "sept heures moins le quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.seven"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las siete menos cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 9,
+              "wordId": "numeral.seven"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "7:00",
+      "hour": 7,
+      "minute": 0,
+      "translations": {
+        "en": {
+          "text": "seven o’clock",
+          "links": [
+            {
+              "start": 0,
+              "end": 5,
+              "wordId": "numeral.seven"
+            }
+          ]
+        },
+        "de": {
+          "text": "sieben Uhr",
+          "links": [
+            {
+              "start": 0,
+              "end": 6,
+              "wordId": "numeral.seven"
+            }
+          ]
+        },
+        "it": {
+          "text": "le sette",
+          "links": [
+            {
+              "start": 3,
+              "end": 8,
+              "wordId": "numeral.seven"
+            }
+          ]
+        },
+        "fr": {
+          "text": "sept heures",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.seven"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las siete en punto",
+          "links": [
+            {
+              "start": 4,
+              "end": 9,
+              "wordId": "numeral.seven"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "7:15",
+      "hour": 7,
+      "minute": 15,
+      "translations": {
+        "en": {
+          "text": "quarter past seven",
+          "links": [
+            {
+              "start": 13,
+              "end": 18,
+              "wordId": "numeral.seven"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel nach sieben",
+          "links": [
+            {
+              "start": 13,
+              "end": 19,
+              "wordId": "numeral.seven"
+            }
+          ]
+        },
+        "it": {
+          "text": "le sette e un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 8,
+              "wordId": "numeral.seven"
+            }
+          ]
+        },
+        "fr": {
+          "text": "sept heures et quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.seven"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las siete y cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 9,
+              "wordId": "numeral.seven"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "7:30",
+      "hour": 7,
+      "minute": 30,
+      "translations": {
+        "en": {
+          "text": "half past seven",
+          "links": [
+            {
+              "start": 10,
+              "end": 15,
+              "wordId": "numeral.seven"
+            }
+          ]
+        },
+        "de": {
+          "text": "halb acht",
+          "links": [
+            {
+              "start": 5,
+              "end": 9,
+              "wordId": "numeral.eight"
+            }
+          ]
+        },
+        "it": {
+          "text": "le sette e mezza",
+          "links": [
+            {
+              "start": 3,
+              "end": 8,
+              "wordId": "numeral.seven"
+            }
+          ]
+        },
+        "fr": {
+          "text": "sept heures et demie",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.seven"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las siete y media",
+          "links": [
+            {
+              "start": 4,
+              "end": 9,
+              "wordId": "numeral.seven"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "7:45",
+      "hour": 7,
+      "minute": 45,
+      "translations": {
+        "en": {
+          "text": "quarter to eight",
+          "links": [
+            {
+              "start": 11,
+              "end": 16,
+              "wordId": "numeral.eight"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel vor acht",
+          "links": [
+            {
+              "start": 12,
+              "end": 16,
+              "wordId": "numeral.eight"
+            }
+          ]
+        },
+        "it": {
+          "text": "le otto meno un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 7,
+              "wordId": "numeral.eight"
+            }
+          ]
+        },
+        "fr": {
+          "text": "huit heures moins le quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.eight"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las ocho menos cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.eight"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "8:00",
+      "hour": 8,
+      "minute": 0,
+      "translations": {
+        "en": {
+          "text": "eight o’clock",
+          "links": [
+            {
+              "start": 0,
+              "end": 5,
+              "wordId": "numeral.eight"
+            }
+          ]
+        },
+        "de": {
+          "text": "acht Uhr",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.eight"
+            }
+          ]
+        },
+        "it": {
+          "text": "le otto",
+          "links": [
+            {
+              "start": 3,
+              "end": 7,
+              "wordId": "numeral.eight"
+            }
+          ]
+        },
+        "fr": {
+          "text": "huit heures",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.eight"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las ocho en punto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.eight"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "8:15",
+      "hour": 8,
+      "minute": 15,
+      "translations": {
+        "en": {
+          "text": "quarter past eight",
+          "links": [
+            {
+              "start": 13,
+              "end": 18,
+              "wordId": "numeral.eight"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel nach acht",
+          "links": [
+            {
+              "start": 13,
+              "end": 17,
+              "wordId": "numeral.eight"
+            }
+          ]
+        },
+        "it": {
+          "text": "le otto e un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 7,
+              "wordId": "numeral.eight"
+            }
+          ]
+        },
+        "fr": {
+          "text": "huit heures et quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.eight"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las ocho y cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.eight"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "8:30",
+      "hour": 8,
+      "minute": 30,
+      "translations": {
+        "en": {
+          "text": "half past eight",
+          "links": [
+            {
+              "start": 10,
+              "end": 15,
+              "wordId": "numeral.eight"
+            }
+          ]
+        },
+        "de": {
+          "text": "halb neun",
+          "links": [
+            {
+              "start": 5,
+              "end": 9,
+              "wordId": "numeral.nine"
+            }
+          ]
+        },
+        "it": {
+          "text": "le otto e mezza",
+          "links": [
+            {
+              "start": 3,
+              "end": 7,
+              "wordId": "numeral.eight"
+            }
+          ]
+        },
+        "fr": {
+          "text": "huit heures et demie",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.eight"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las ocho y media",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.eight"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "8:45",
+      "hour": 8,
+      "minute": 45,
+      "translations": {
+        "en": {
+          "text": "quarter to nine",
+          "links": [
+            {
+              "start": 11,
+              "end": 15,
+              "wordId": "numeral.nine"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel vor neun",
+          "links": [
+            {
+              "start": 12,
+              "end": 16,
+              "wordId": "numeral.nine"
+            }
+          ]
+        },
+        "it": {
+          "text": "le nove meno un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 7,
+              "wordId": "numeral.nine"
+            }
+          ]
+        },
+        "fr": {
+          "text": "neuf heures moins le quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.nine"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las nueve menos cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 9,
+              "wordId": "numeral.nine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9:00",
+      "hour": 9,
+      "minute": 0,
+      "translations": {
+        "en": {
+          "text": "nine o’clock",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.nine"
+            }
+          ]
+        },
+        "de": {
+          "text": "neun Uhr",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.nine"
+            }
+          ]
+        },
+        "it": {
+          "text": "le nove",
+          "links": [
+            {
+              "start": 3,
+              "end": 7,
+              "wordId": "numeral.nine"
+            }
+          ]
+        },
+        "fr": {
+          "text": "neuf heures",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.nine"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las nueve en punto",
+          "links": [
+            {
+              "start": 4,
+              "end": 9,
+              "wordId": "numeral.nine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9:15",
+      "hour": 9,
+      "minute": 15,
+      "translations": {
+        "en": {
+          "text": "quarter past nine",
+          "links": [
+            {
+              "start": 13,
+              "end": 17,
+              "wordId": "numeral.nine"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel nach neun",
+          "links": [
+            {
+              "start": 13,
+              "end": 17,
+              "wordId": "numeral.nine"
+            }
+          ]
+        },
+        "it": {
+          "text": "le nove e un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 7,
+              "wordId": "numeral.nine"
+            }
+          ]
+        },
+        "fr": {
+          "text": "neuf heures et quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.nine"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las nueve y cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 9,
+              "wordId": "numeral.nine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9:30",
+      "hour": 9,
+      "minute": 30,
+      "translations": {
+        "en": {
+          "text": "half past nine",
+          "links": [
+            {
+              "start": 10,
+              "end": 14,
+              "wordId": "numeral.nine"
+            }
+          ]
+        },
+        "de": {
+          "text": "halb zehn",
+          "links": [
+            {
+              "start": 5,
+              "end": 9,
+              "wordId": "numeral.ten"
+            }
+          ]
+        },
+        "it": {
+          "text": "le nove e mezza",
+          "links": [
+            {
+              "start": 3,
+              "end": 7,
+              "wordId": "numeral.nine"
+            }
+          ]
+        },
+        "fr": {
+          "text": "neuf heures et demie",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.nine"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las nueve y media",
+          "links": [
+            {
+              "start": 4,
+              "end": 9,
+              "wordId": "numeral.nine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9:45",
+      "hour": 9,
+      "minute": 45,
+      "translations": {
+        "en": {
+          "text": "quarter to ten",
+          "links": [
+            {
+              "start": 11,
+              "end": 14,
+              "wordId": "numeral.ten"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel vor zehn",
+          "links": [
+            {
+              "start": 12,
+              "end": 16,
+              "wordId": "numeral.ten"
+            }
+          ]
+        },
+        "it": {
+          "text": "le dieci meno un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 8,
+              "wordId": "numeral.ten"
+            }
+          ]
+        },
+        "fr": {
+          "text": "dix heures moins le quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.ten"
+            },
+            {
+              "start": 4,
+              "end": 10,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las diez menos cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.ten"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "10:00",
+      "hour": 10,
+      "minute": 0,
+      "translations": {
+        "en": {
+          "text": "ten o’clock",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.ten"
+            }
+          ]
+        },
+        "de": {
+          "text": "zehn Uhr",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.ten"
+            }
+          ]
+        },
+        "it": {
+          "text": "le dieci",
+          "links": [
+            {
+              "start": 3,
+              "end": 8,
+              "wordId": "numeral.ten"
+            }
+          ]
+        },
+        "fr": {
+          "text": "dix heures",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.ten"
+            },
+            {
+              "start": 4,
+              "end": 10,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las diez en punto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.ten"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "10:15",
+      "hour": 10,
+      "minute": 15,
+      "translations": {
+        "en": {
+          "text": "quarter past ten",
+          "links": [
+            {
+              "start": 13,
+              "end": 16,
+              "wordId": "numeral.ten"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel nach zehn",
+          "links": [
+            {
+              "start": 13,
+              "end": 17,
+              "wordId": "numeral.ten"
+            }
+          ]
+        },
+        "it": {
+          "text": "le dieci e un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 8,
+              "wordId": "numeral.ten"
+            }
+          ]
+        },
+        "fr": {
+          "text": "dix heures et quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.ten"
+            },
+            {
+              "start": 4,
+              "end": 10,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las diez y cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.ten"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "10:30",
+      "hour": 10,
+      "minute": 30,
+      "translations": {
+        "en": {
+          "text": "half past ten",
+          "links": [
+            {
+              "start": 10,
+              "end": 13,
+              "wordId": "numeral.ten"
+            }
+          ]
+        },
+        "de": {
+          "text": "halb elf",
+          "links": [
+            {
+              "start": 5,
+              "end": 8,
+              "wordId": "numeral.eleven"
+            }
+          ]
+        },
+        "it": {
+          "text": "le dieci e mezza",
+          "links": [
+            {
+              "start": 3,
+              "end": 8,
+              "wordId": "numeral.ten"
+            }
+          ]
+        },
+        "fr": {
+          "text": "dix heures et demie",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.ten"
+            },
+            {
+              "start": 4,
+              "end": 10,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las diez y media",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.ten"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "10:45",
+      "hour": 10,
+      "minute": 45,
+      "translations": {
+        "en": {
+          "text": "quarter to eleven",
+          "links": [
+            {
+              "start": 11,
+              "end": 17,
+              "wordId": "numeral.eleven"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel vor elf",
+          "links": [
+            {
+              "start": 12,
+              "end": 15,
+              "wordId": "numeral.eleven"
+            }
+          ]
+        },
+        "it": {
+          "text": "le undici meno un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 9,
+              "wordId": "numeral.eleven"
+            }
+          ]
+        },
+        "fr": {
+          "text": "onze heures moins le quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.eleven"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las once menos cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.eleven"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "11:00",
+      "hour": 11,
+      "minute": 0,
+      "translations": {
+        "en": {
+          "text": "eleven o’clock",
+          "links": [
+            {
+              "start": 0,
+              "end": 6,
+              "wordId": "numeral.eleven"
+            }
+          ]
+        },
+        "de": {
+          "text": "elf Uhr",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.eleven"
+            }
+          ]
+        },
+        "it": {
+          "text": "le undici",
+          "links": [
+            {
+              "start": 3,
+              "end": 9,
+              "wordId": "numeral.eleven"
+            }
+          ]
+        },
+        "fr": {
+          "text": "onze heures",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.eleven"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las once en punto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.eleven"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "11:15",
+      "hour": 11,
+      "minute": 15,
+      "translations": {
+        "en": {
+          "text": "quarter past eleven",
+          "links": [
+            {
+              "start": 13,
+              "end": 19,
+              "wordId": "numeral.eleven"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel nach elf",
+          "links": [
+            {
+              "start": 13,
+              "end": 16,
+              "wordId": "numeral.eleven"
+            }
+          ]
+        },
+        "it": {
+          "text": "le undici e un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 9,
+              "wordId": "numeral.eleven"
+            }
+          ]
+        },
+        "fr": {
+          "text": "onze heures et quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.eleven"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las once y cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.eleven"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "11:30",
+      "hour": 11,
+      "minute": 30,
+      "translations": {
+        "en": {
+          "text": "half past eleven",
+          "links": [
+            {
+              "start": 10,
+              "end": 16,
+              "wordId": "numeral.eleven"
+            }
+          ]
+        },
+        "de": {
+          "text": "halb zwölf",
+          "links": [
+            {
+              "start": 5,
+              "end": 10,
+              "wordId": "numeral.twelve"
+            }
+          ]
+        },
+        "it": {
+          "text": "le undici e mezza",
+          "links": [
+            {
+              "start": 3,
+              "end": 9,
+              "wordId": "numeral.eleven"
+            }
+          ]
+        },
+        "fr": {
+          "text": "onze heures et demie",
+          "links": [
+            {
+              "start": 0,
+              "end": 4,
+              "wordId": "numeral.eleven"
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las once y media",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.eleven"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "11:45",
+      "hour": 11,
+      "minute": 45,
+      "translations": {
+        "en": {
+          "text": "quarter to twelve",
+          "links": [
+            {
+              "start": 11,
+              "end": 17,
+              "wordId": "numeral.twelve"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel vor zwölf",
+          "links": [
+            {
+              "start": 12,
+              "end": 17,
+              "wordId": "numeral.twelve"
+            }
+          ]
+        },
+        "it": {
+          "text": "le dodici meno un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 9,
+              "wordId": "numeral.twelve"
+            }
+          ]
+        },
+        "fr": {
+          "text": "douze heures moins le quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 5,
+              "wordId": "numeral.twelve"
+            },
+            {
+              "start": 6,
+              "end": 12,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las doce menos cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.twelve"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "12:00",
+      "hour": 12,
+      "minute": 0,
+      "translations": {
+        "en": {
+          "text": "twelve o’clock",
+          "links": [
+            {
+              "start": 0,
+              "end": 6,
+              "wordId": "numeral.twelve"
+            }
+          ]
+        },
+        "de": {
+          "text": "zwölf Uhr",
+          "links": [
+            {
+              "start": 0,
+              "end": 5,
+              "wordId": "numeral.twelve"
+            }
+          ]
+        },
+        "it": {
+          "text": "le dodici",
+          "links": [
+            {
+              "start": 3,
+              "end": 9,
+              "wordId": "numeral.twelve"
+            }
+          ]
+        },
+        "fr": {
+          "text": "douze heures",
+          "links": [
+            {
+              "start": 0,
+              "end": 5,
+              "wordId": "numeral.twelve"
+            },
+            {
+              "start": 6,
+              "end": 12,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las doce en punto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.twelve"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "12:15",
+      "hour": 12,
+      "minute": 15,
+      "translations": {
+        "en": {
+          "text": "quarter past twelve",
+          "links": [
+            {
+              "start": 13,
+              "end": 19,
+              "wordId": "numeral.twelve"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel nach zwölf",
+          "links": [
+            {
+              "start": 13,
+              "end": 18,
+              "wordId": "numeral.twelve"
+            }
+          ]
+        },
+        "it": {
+          "text": "le dodici e un quarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 9,
+              "wordId": "numeral.twelve"
+            }
+          ]
+        },
+        "fr": {
+          "text": "douze heures et quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 5,
+              "wordId": "numeral.twelve"
+            },
+            {
+              "start": 6,
+              "end": 12,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las doce y cuarto",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.twelve"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "12:30",
+      "hour": 12,
+      "minute": 30,
+      "translations": {
+        "en": {
+          "text": "half past twelve",
+          "links": [
+            {
+              "start": 10,
+              "end": 16,
+              "wordId": "numeral.twelve"
+            }
+          ]
+        },
+        "de": {
+          "text": "halb eins",
+          "links": [
+            {
+              "start": 5,
+              "end": 9,
+              "wordId": "numeral.one"
+            }
+          ]
+        },
+        "it": {
+          "text": "le dodici e mezza",
+          "links": [
+            {
+              "start": 3,
+              "end": 9,
+              "wordId": "numeral.twelve"
+            }
+          ]
+        },
+        "fr": {
+          "text": "douze heures et demie",
+          "links": [
+            {
+              "start": 0,
+              "end": 5,
+              "wordId": "numeral.twelve"
+            },
+            {
+              "start": 6,
+              "end": 12,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "las doce y media",
+          "links": [
+            {
+              "start": 4,
+              "end": 8,
+              "wordId": "numeral.twelve"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "12:45",
+      "hour": 12,
+      "minute": 45,
+      "translations": {
+        "en": {
+          "text": "quarter to one",
+          "links": [
+            {
+              "start": 11,
+              "end": 14,
+              "wordId": "numeral.one"
+            }
+          ]
+        },
+        "de": {
+          "text": "Viertel vor eins",
+          "links": [
+            {
+              "start": 12,
+              "end": 16,
+              "wordId": "numeral.one"
+            }
+          ]
+        },
+        "it": {
+          "text": "l’una meno un quarto",
+          "links": [
+            {
+              "start": 2,
+              "end": 5,
+              "wordId": "numeral.one"
+            }
+          ]
+        },
+        "fr": {
+          "text": "une heure moins le quart",
+          "links": [
+            {
+              "start": 0,
+              "end": 3,
+              "wordId": "numeral.one"
+            },
+            {
+              "start": 4,
+              "end": 9,
+              "wordId": "noun.hour"
+            }
+          ]
+        },
+        "es": {
+          "text": "la una menos cuarto",
+          "links": [
+            {
+              "start": 3,
+              "end": 6,
+              "wordId": "numeral.one"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

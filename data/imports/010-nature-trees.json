@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "id": "010-nature-trees",
+  "source": {
+    "name": "Little Pages nature matching vocabulary",
+    "license": "Apache-2.0",
+    "attribution": "Original five-language tree entries and original SVG teaching drawings. Leaf features checked against RHS Schools and Kew; labels name the tree rather than its fruit. Illustrations are simplified examples.",
+    "references": ["https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/how-to-identify-trees-by-their-leaves", "https://www.kew.org/plants/ginkgo-tree"]
+  },
+  "concepts": [
+    {"id":"noun.oak","pos":"noun","topic":"nature","emoji":"🌳","translations":{"en":"oak","de":"Eiche","it":"quercia","fr":"chêne","es":"roble"}},
+    {"id":"noun.maple","pos":"noun","topic":"nature","emoji":"🍁","translations":{"en":"maple","de":"Ahorn","it":"acero","fr":"érable","es":"arce"}},
+    {"id":"noun.birch","pos":"noun","topic":"nature","emoji":"🌳","translations":{"en":"birch","de":"Birke","it":"betulla","fr":"bouleau","es":"abedul"}},
+    {"id":"noun.beech","pos":"noun","topic":"nature","emoji":"🌳","translations":{"en":"beech","de":"Buche","it":"faggio","fr":"hêtre","es":"haya"}},
+    {"id":"noun.horse-chestnut","pos":"noun","topic":"nature","emoji":"🌳","translations":{"en":"horse chestnut","de":"Rosskastanie","it":"ippocastano","fr":"marronnier d’Inde","es":"castaño de Indias"}},
+    {"id":"noun.ginkgo","pos":"noun","topic":"nature","emoji":"🌳","translations":{"en":"ginkgo","de":"Ginkgo","it":"ginco","fr":"ginkgo","es":"ginkgo"}}
+  ]
+}

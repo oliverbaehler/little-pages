@@ -1,0 +1,531 @@
+{
+  "version": 1,
+  "id": "003-time-numbers-conversation",
+  "source": {
+    "name": "Little Pages curated time, number words, and conversation",
+    "license": "Apache-2.0",
+    "attribution": "Original authored five-language vocabulary and conversational phrases with Unicode emoji cues. Number activities retain their existing beginner ranges."
+  },
+  "concepts": [
+    {
+      "id": "noun.second",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "⏱️",
+      "translations": {
+        "en": "second",
+        "de": "Sekunde",
+        "it": "secondo",
+        "fr": "seconde",
+        "es": "segundo"
+      }
+    },
+    {
+      "id": "noun.minute",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "⏲️",
+      "translations": {
+        "en": "minute",
+        "de": "Minute",
+        "it": "minuto",
+        "fr": "minute",
+        "es": "minuto"
+      }
+    },
+    {
+      "id": "noun.hour",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🕐",
+      "translations": {
+        "en": "hour",
+        "de": "Stunde",
+        "it": "ora",
+        "fr": "heure",
+        "es": "hora"
+      }
+    },
+    {
+      "id": "noun.day",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "📆",
+      "translations": {
+        "en": "day",
+        "de": "Tag",
+        "it": "giorno",
+        "fr": "jour",
+        "es": "día"
+      }
+    },
+    {
+      "id": "noun.week",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🗓️",
+      "translations": {
+        "en": "week",
+        "de": "Woche",
+        "it": "settimana",
+        "fr": "semaine",
+        "es": "semana"
+      }
+    },
+    {
+      "id": "noun.month",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "📅",
+      "translations": {
+        "en": "month",
+        "de": "Monat",
+        "it": "mese",
+        "fr": "mois",
+        "es": "mes"
+      }
+    },
+    {
+      "id": "noun.year",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "📅",
+      "translations": {
+        "en": "year",
+        "de": "Jahr",
+        "it": "anno",
+        "fr": "année",
+        "es": "año"
+      }
+    },
+    {
+      "id": "noun.morning",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🌅",
+      "translations": {
+        "en": "morning",
+        "de": "Morgen",
+        "it": "mattina",
+        "fr": "matin",
+        "es": "mañana"
+      }
+    },
+    {
+      "id": "noun.noon",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "☀️",
+      "translations": {
+        "en": "noon",
+        "de": "Mittag",
+        "it": "mezzogiorno",
+        "fr": "midi",
+        "es": "mediodía"
+      }
+    },
+    {
+      "id": "noun.afternoon",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🌇",
+      "translations": {
+        "en": "afternoon",
+        "de": "Nachmittag",
+        "it": "pomeriggio",
+        "fr": "après-midi",
+        "es": "tarde"
+      }
+    },
+    {
+      "id": "noun.evening",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🌆",
+      "translations": {
+        "en": "evening",
+        "de": "Abend",
+        "it": "sera",
+        "fr": "soir",
+        "es": "tarde"
+      }
+    },
+    {
+      "id": "noun.midnight",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🌌",
+      "translations": {
+        "en": "midnight",
+        "de": "Mitternacht",
+        "it": "mezzanotte",
+        "fr": "minuit",
+        "es": "medianoche"
+      }
+    },
+    {
+      "id": "noun.sunrise",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🌅",
+      "translations": {
+        "en": "sunrise",
+        "de": "Sonnenaufgang",
+        "it": "alba",
+        "fr": "lever du soleil",
+        "es": "amanecer"
+      }
+    },
+    {
+      "id": "noun.sunset",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🌇",
+      "translations": {
+        "en": "sunset",
+        "de": "Sonnenuntergang",
+        "it": "tramonto",
+        "fr": "coucher du soleil",
+        "es": "atardecer"
+      }
+    },
+    {
+      "id": "noun.birthday",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🎂",
+      "translations": {
+        "en": "birthday",
+        "de": "Geburtstag",
+        "it": "compleanno",
+        "fr": "anniversaire",
+        "es": "cumpleaños"
+      }
+    },
+    {
+      "id": "noun.party",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🎉",
+      "translations": {
+        "en": "party",
+        "de": "Feier",
+        "it": "festa",
+        "fr": "fête",
+        "es": "fiesta"
+      }
+    },
+    {
+      "id": "noun.music",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🎶",
+      "translations": {
+        "en": "music",
+        "de": "Musik",
+        "it": "musica",
+        "fr": "musique",
+        "es": "música"
+      }
+    },
+    {
+      "id": "noun.song",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🎵",
+      "translations": {
+        "en": "song",
+        "de": "Lied",
+        "it": "canzone",
+        "fr": "chanson",
+        "es": "canción"
+      }
+    },
+    {
+      "id": "noun.sound",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🔊",
+      "translations": {
+        "en": "sound",
+        "de": "Ton",
+        "it": "suono",
+        "fr": "son",
+        "es": "sonido"
+      }
+    },
+    {
+      "id": "noun.silence",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "🤫",
+      "translations": {
+        "en": "silence",
+        "de": "Stille",
+        "it": "silenzio",
+        "fr": "silence",
+        "es": "silencio"
+      }
+    },
+    {
+      "id": "noun.question",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "❓",
+      "translations": {
+        "en": "question",
+        "de": "Frage",
+        "it": "domanda",
+        "fr": "question",
+        "es": "pregunta"
+      }
+    },
+    {
+      "id": "noun.answer",
+      "pos": "noun",
+      "topic": "everyday",
+      "emoji": "💬",
+      "translations": {
+        "en": "answer",
+        "de": "Antwort",
+        "it": "risposta",
+        "fr": "réponse",
+        "es": "respuesta"
+      }
+    },
+    {
+      "id": "numeral.thirty",
+      "pos": "numeral",
+      "topic": "numbers",
+      "emoji": "🔢",
+      "translations": {
+        "en": "thirty",
+        "de": "dreißig",
+        "it": "trenta",
+        "fr": "trente",
+        "es": "treinta"
+      }
+    },
+    {
+      "id": "numeral.forty",
+      "pos": "numeral",
+      "topic": "numbers",
+      "emoji": "🔢",
+      "translations": {
+        "en": "forty",
+        "de": "vierzig",
+        "it": "quaranta",
+        "fr": "quarante",
+        "es": "cuarenta"
+      }
+    },
+    {
+      "id": "numeral.fifty",
+      "pos": "numeral",
+      "topic": "numbers",
+      "emoji": "🔢",
+      "translations": {
+        "en": "fifty",
+        "de": "fünfzig",
+        "it": "cinquanta",
+        "fr": "cinquante",
+        "es": "cincuenta"
+      }
+    },
+    {
+      "id": "numeral.sixty",
+      "pos": "numeral",
+      "topic": "numbers",
+      "emoji": "🔢",
+      "translations": {
+        "en": "sixty",
+        "de": "sechzig",
+        "it": "sessanta",
+        "fr": "soixante",
+        "es": "sesenta"
+      }
+    },
+    {
+      "id": "numeral.seventy",
+      "pos": "numeral",
+      "topic": "numbers",
+      "emoji": "🔢",
+      "translations": {
+        "en": "seventy",
+        "de": "siebzig",
+        "it": "settanta",
+        "fr": "soixante-dix",
+        "es": "setenta"
+      }
+    },
+    {
+      "id": "numeral.eighty",
+      "pos": "numeral",
+      "topic": "numbers",
+      "emoji": "🔢",
+      "translations": {
+        "en": "eighty",
+        "de": "achtzig",
+        "it": "ottanta",
+        "fr": "quatre-vingts",
+        "es": "ochenta"
+      }
+    },
+    {
+      "id": "numeral.ninety",
+      "pos": "numeral",
+      "topic": "numbers",
+      "emoji": "🔢",
+      "translations": {
+        "en": "ninety",
+        "de": "neunzig",
+        "it": "novanta",
+        "fr": "quatre-vingt-dix",
+        "es": "noventa"
+      }
+    },
+    {
+      "id": "numeral.hundred",
+      "pos": "numeral",
+      "topic": "numbers",
+      "emoji": "🔢",
+      "translations": {
+        "en": "hundred",
+        "de": "hundert",
+        "it": "cento",
+        "fr": "cent",
+        "es": "cien"
+      }
+    },
+    {
+      "id": "adjective.first",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🥇",
+      "translations": {
+        "en": "first",
+        "de": "erste",
+        "it": "primo",
+        "fr": "premier",
+        "es": "primero"
+      }
+    },
+    {
+      "id": "adjective.second",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🥈",
+      "translations": {
+        "en": "second",
+        "de": "zweite",
+        "it": "secondo",
+        "fr": "deuxième",
+        "es": "segundo"
+      }
+    },
+    {
+      "id": "adjective.third",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🥉",
+      "translations": {
+        "en": "third",
+        "de": "dritte",
+        "it": "terzo",
+        "fr": "troisième",
+        "es": "tercero"
+      }
+    },
+    {
+      "id": "adjective.last",
+      "pos": "adjective",
+      "topic": "describing",
+      "emoji": "🏁",
+      "translations": {
+        "en": "last",
+        "de": "letzte",
+        "it": "ultimo",
+        "fr": "dernier",
+        "es": "último"
+      }
+    },
+    {
+      "id": "expression.how-are-you",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🙂",
+      "translations": {
+        "en": "How are you?",
+        "de": "Wie geht es dir?",
+        "it": "Come stai?",
+        "fr": "Comment vas-tu ?",
+        "es": "¿Cómo estás?"
+      }
+    },
+    {
+      "id": "expression.whats-your-name",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🙋",
+      "translations": {
+        "en": "What’s your name?",
+        "de": "Wie heißt du?",
+        "it": "Come ti chiami?",
+        "fr": "Comment t’appelles-tu ?",
+        "es": "¿Cómo te llamas?"
+      }
+    },
+    {
+      "id": "expression.my-name-is",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🙋",
+      "translations": {
+        "en": "My name is…",
+        "de": "Ich heiße…",
+        "it": "Mi chiamo…",
+        "fr": "Je m’appelle…",
+        "es": "Me llamo…"
+      }
+    },
+    {
+      "id": "expression.i-dont-know",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🤷",
+      "translations": {
+        "en": "I don’t know.",
+        "de": "Ich weiß es nicht.",
+        "it": "Non lo so.",
+        "fr": "Je ne sais pas.",
+        "es": "No lo sé."
+      }
+    },
+    {
+      "id": "expression.i-understand",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "💡",
+      "translations": {
+        "en": "I understand.",
+        "de": "Ich verstehe.",
+        "it": "Capisco.",
+        "fr": "Je comprends.",
+        "es": "Entiendo."
+      }
+    },
+    {
+      "id": "expression.please-repeat",
+      "pos": "expression",
+      "topic": "everyday",
+      "emoji": "🔁",
+      "translations": {
+        "en": "Please say it again.",
+        "de": "Sag es bitte noch einmal.",
+        "it": "Ripetilo, per favore.",
+        "fr": "Répète, s’il te plaît.",
+        "es": "Repítelo, por favor."
+      }
+    }
+  ]
+}
